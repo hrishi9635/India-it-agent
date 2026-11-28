@@ -826,7 +826,7 @@
  "Persistent": {
   "results_found": false,
   "results_date": null,
-  "headline": "Persistent Systems has not released its Q2 FY27 financial results yet",
+  "headline": "Persistent Systems has not yet released its Q2 FY27 financial results",
   "metrics": {
    "revenue_inr_cr": null,
    "revenue_usd_m": null,
@@ -859,24 +859,16 @@
   "ai_signals": null,
   "management_view": null,
   "sentiment": "Neutral",
-  "sentiment_reason": "No results or guidance disclosed in the available sources",
+  "sentiment_reason": "No results or guidance disclosed yet",
   "missing": [
-   "results_date",
-   "revenue_inr_cr",
-   "revenue_usd_m",
-   "revenue_growth_yoy_pct",
-   "cc_growth_qoq_pct",
-   "cc_growth_yoy_pct",
-   "net_profit_inr_cr",
-   "net_profit_growth_yoy_pct",
-   "operating_margin_pct",
-   "deal_wins_usd_bn",
+   "revenue",
+   "net profit",
+   "operating margin",
+   "deal wins",
    "headcount",
-   "net_headcount_change",
-   "attrition_pct",
-   "dividend_per_share_inr",
-   "guidance",
-   "media_vertical revenue share and growth"
+   "dividend",
+   "media vertical share and growth",
+   "guidance details"
   ],
   "unverified_dropped": [],
   "sources": [
@@ -891,18 +883,18 @@
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Persistent",
-  "analysed_at": "2026-11-28T19:32:54+00:00"
+  "analysed_at": "2026-11-28T21:52:31+00:00"
  },
  "Mphasis": {
   "results_found": false,
   "results_date": "2026-11-06",
-  "headline": "Mphasis posted 17.4% YoY revenue growth and 19.6% YoY net profit rise in Q2 FY27, driven by AI‑led deal wins",
+  "headline": "Mphasis posted a 17.4% YoY revenue rise to ₹4,580.93 cr and a 19.6% YoY net profit jump to ₹561.13 cr in Q2 FY27",
   "metrics": {
    "revenue_inr_cr": 4580.93,
    "revenue_usd_m": 486,
    "revenue_growth_yoy_pct": 17.4,
    "cc_growth_qoq_pct": 3.3,
-   "cc_growth_yoy_pct": 9.7,
+   "cc_growth_yoy_pct": null,
    "net_profit_inr_cr": 561.13,
    "net_profit_growth_yoy_pct": 19.6,
    "operating_margin_pct": 14.8,
@@ -912,20 +904,25 @@
    "attrition_pct": null,
    "dividend_per_share_inr": null
   },
-  "guidance": "Management expects FY27 revenue growth to be at the upper end of its earlier guidance of high single‑digits to low double‑digits and reiterates its EBIT margin target of 14.75‑15.75%",
+  "guidance": "Management expects FY27 revenue growth to be at the upper end of its earlier guidance of high single‑digits to low double‑digits.",
   "guidance_change": "retained",
   "highlights": [
-   "Revenue rose 4.5% sequentially and 17.4% YoY",
-   "Net profit increased 14.6% sequentially and 19.6% YoY",
-   "Constant‑currency revenue grew 3.3% QoQ, the highest sequential CC growth in years",
-   "EBITDA rose 4.5% to ₹831 cr; EBIT margin held at 14.8%",
-   "Total contract value reached $466 bn, with 66% AI‑led"
+   "Constant‑currency revenue grew 3.3% sequentially, the highest QoQ CC growth in years.",
+   "EBIT margin held steady at 14.8%, within the target range.",
+   "Other income surged 78% YoY, boosting net profit.",
+   "Total contract value (TCV) reached $466 million, with ~66% AI‑led.",
+   "Technology, Media & Telecom segment led growth, especially telecom and device engineering."
   ],
   "risks": [
-   "Macroeconomic uncertainty could temper client spending",
-   "AI‑driven cybersecurity spending may fluctuate with broader tech cycles"
+   "Macro‑economic slowdown could temper IT spending.",
+   "High reliance on AI‑led deals may face pricing pressure."
   ],
-  "verticals": [],
+  "verticals": [
+   {
+    "name": "Technology, Media & Telecom",
+    "note": "growth led by telecom and device engineering"
+   }
+  ],
   "media_vertical": {
    "name": "Technology, Media & Telecom",
    "revenue_share_pct": null,
@@ -934,18 +931,26 @@
    "growth_cc_yoy_pct": null,
    "commentary": null
   },
-  "megep_mentions": [],
-  "ai_signals": "AI‑led deals accounted for 66% of new TCV wins and the company highlighted rising cybersecurity spend as clients respond to AI‑driven threats",
-  "management_view": "Management said the first half of FY27 laid a strong foundation and expects the momentum to continue in the second half",
+  "megep_mentions": [
+   {
+    "domain": "Telecom",
+    "note": "TMT growth driven by telecom and device engineering"
+   },
+   {
+    "domain": "AI",
+    "note": "66% of Q2 TCV was AI‑led"
+   }
+  ],
+  "ai_signals": "AI‑led deals accounted for about two‑thirds of the quarter’s $466 m TCV, highlighting strong AI demand.",
+  "management_view": "Management said the first half laid a strong foundation and expects the momentum to continue into H2 FY27.",
   "sentiment": "Positive",
-  "sentiment_reason": "Strong revenue and profit growth, robust AI‑driven deal pipeline, and upbeat FY guidance",
+  "sentiment_reason": "Strong revenue and profit growth, solid margin, and upbeat FY guidance.",
   "missing": [
-   "headcount",
-   "net_headcount_change",
-   "attrition_pct",
-   "dividend_per_share_inr",
-   "verticals details",
-   "media_vertical revenue share and growth"
+   "headcount figures",
+   "net headcount change",
+   "attrition",
+   "dividend per share",
+   "media vertical revenue share and growth percentages"
   ],
   "unverified_dropped": [],
   "sources": [
@@ -978,16 +983,23 @@
     "official": false
    },
    {
-    "title": "Mphasis revenue grows 17.4% YoY to ₹45,809 million in Q2 FY27",
-    "link": "https://www.investywise.com/mphasis-announces-q2-fy27-financial-results/",
-    "source": "investywise.com",
-    "published": "2026-11-05T10:12:00+00:00",
+    "title": "Mphasis Revenue grew 4.5% QoQ and 17.4% YoY in Q2 FY27",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOFlyY0twQzJtR0k3QjRNRU9UMm9KSERVSTZVdXd6Njd4OHVzY2hiaEp2X0p2Mk5tYnFVSFp1MWU4N2dzcy1MNEg1T1J1MC1FTkZUNHFlZ01ZRkd3a3E2cm9UcGlqLU5JSFBhUHpYcUYtcW9NaFFIVFB3aEU2R3REMExiYmtQWWZ0aTFBbw?oc=5",
+    "source": "India Technology News",
+    "published": "2026-11-06T08:00:00+00:00",
+    "official": false
+   },
+   {
+    "title": "Mphasis TMT growth is led by telecom and device engineering",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaFp4MTNpNm0yWGpRTHBKTmF5eUdmT245LTVRcWFKMzBlYkNrVEZqdXRFMl96czhXSTFja1VvZkpDYldtWTUtTWNQNkRtQmdPdXVBSXp1cmo1T0FDSjl0WHJCUVNBckY2OXpkRTdKS09rWkUyQnlMTU8xNE9aNHhkY29OWUdkUTZkYWpiN0x4QkhjYWVTTWRISDAxcGVYaUpNbkIyYlRSR3lNNVZDa2VjNC1POGZPRkdWWWo4?oc=5",
+    "source": "Multibagg AI",
+    "published": "2026-11-09T08:00:00+00:00",
     "official": false
    }
   ],
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Mphasis",
-  "analysed_at": "2026-11-28T19:33:50+00:00"
+  "analysed_at": "2026-11-28T21:53:23+00:00"
  }
 }
