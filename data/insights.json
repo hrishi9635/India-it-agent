@@ -825,12 +825,12 @@
  },
  "Persistent": {
   "results_found": false,
-  "results_date": null,
-  "headline": "Persistent Systems has not disclosed Q2 FY27 financial results in the available sources.",
+  "results_date": "2026-11-06",
+  "headline": "Persistent Systems posted consolidated revenue of Rs 4,663.90 crore in Q2 FY27, up 30.25% YoY",
   "metrics": {
    "revenue_inr_cr": null,
    "revenue_usd_m": null,
-   "revenue_growth_yoy_pct": null,
+   "revenue_growth_yoy_pct": 30.25,
    "cc_growth_qoq_pct": null,
    "cc_growth_yoy_pct": null,
    "net_profit_inr_cr": null,
@@ -844,7 +844,9 @@
   },
   "guidance": null,
   "guidance_change": "none",
-  "highlights": [],
+  "highlights": [
+   "Consolidated revenue rose to Rs 4,663.90 crore, a 30.25% YoY increase"
+  ],
   "risks": [],
   "verticals": [],
   "media_vertical": {
@@ -858,12 +860,10 @@
   "megep_mentions": [],
   "ai_signals": null,
   "management_view": null,
-  "sentiment": "Neutral",
-  "sentiment_reason": "No financial results were reported in the sources.",
+  "sentiment": "Positive",
+  "sentiment_reason": "Strong YoY revenue growth",
   "missing": [
-   "revenue_inr_cr",
    "revenue_usd_m",
-   "revenue_growth_yoy_pct",
    "cc_growth_qoq_pct",
    "cc_growth_yoy_pct",
    "net_profit_inr_cr",
@@ -875,59 +875,68 @@
    "attrition_pct",
    "dividend_per_share_inr",
    "guidance",
-   "media_vertical details"
+   "media_vertical.revenue_share_pct",
+   "media_vertical.growth_qoq_pct",
+   "media_vertical.growth_yoy_pct",
+   "media_vertical.growth_cc_yoy_pct",
+   "verticals",
+   "megep_mentions",
+   "ai_signals",
+   "management_view"
   ],
-  "unverified_dropped": [],
+  "unverified_dropped": [
+   "revenue_inr_cr"
+  ],
   "sources": [
    {
-    "title": "Persistent Systems Q2 FY27: Date and Outlook",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWjRGQXFBd0RpY2ZGVXZXSVdIaXVjS3JvNjMwZndLVDFTVmw2WHBGcUFyRkZKYVlxTUtIVE80Y3JsQVZwUElQMWN3ZUxfRU1Td1UyQ3V1THBYbVFmUHlPSWNBX3pVeHd3RlVYdE13UkpWdTd1REJXdkVFREhBazcwSVdUeGxuVXo0Qmt0bU5B?oc=5",
-    "source": "Univest",
-    "published": "2026-11-21T08:00:00+00:00",
+    "title": "Persistent Consolidated September 2026 Net Sales at Rs 4,663.90 crore, up 30.25% Y-o-Y",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQVhldzNmczVGSEFpMmR0R1VrcTkwRVBaczdnMXJnSjBsbFJqTVNWZ2pEMXFZY0RaU3pVZWhzNHktZGZTbjdVSjNPd0FTTzhpeXdBQWdENkF0dGpQZi1EVl9fbFZ1U2VyNmFha096R0tibWIxdFItenZQOTIydTFtOEk2SXc1SHV3YWlOVUVvenZ6YmMwbVRRR1hVZ2VKRGF2amxIUjNBYWl1aFVRYWYta3lEWTJsNWFDb2lpdlpvSWF5bEJMcjRtRG50Si1lU3J4OU42UXpiVkFLODRKOGplai00Z9IB6AFBVV95cUxPRENOc0JLYTI2aDFBTnc1VjZJdnItYzFVSE9XZHEwUm9NS1lKR0NyQlZjeU15WEpNNjZvcWJTVWJDS1NlZnMyLXh6RXNLeEdUUkxmaWc1Y0pKS19LUDdnYjZqelRpTndVczlZZmJEbDd0c05ER01udFBSNnRLMHN2bGpzVmNfVHNtSmp6UTA4SG5qaW13dDI1M1ZrMmNFeG94UXUxMk1HRW10RDJJYUJIYmJ3UnpVVDU1RzVhUDJaRXI5ejYyaFczdGMwdTlmc0IySU9yV0lDWl9MTk1VY1F0anowWEw2QUM0?oc=5",
+    "source": "Moneycontrol.com",
+    "published": "2026-11-06T08:00:00+00:00",
     "official": false
    }
   ],
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Persistent",
-  "analysed_at": "2026-11-30T21:30:36+00:00"
+  "analysed_at": "2026-12-01T00:59:32+00:00"
  },
  "Mphasis": {
   "results_found": false,
-  "results_date": "2026-11-05",
-  "headline": "Mphasis posted 17.4% YoY revenue growth and 19.6% YoY net profit rise in Q2 FY27, driven by AI‑led deals",
+  "results_date": "2026-11-06",
+  "headline": "Mphasis posted 17.4% YoY revenue growth and a 19.6% rise in net profit in Q2 FY27, driven by AI‑led deals worth $466 million",
   "metrics": {
    "revenue_inr_cr": 4580.93,
-   "revenue_usd_m": 486,
+   "revenue_usd_m": null,
    "revenue_growth_yoy_pct": 17.4,
-   "cc_growth_qoq_pct": 3.3,
+   "cc_growth_qoq_pct": 4.5,
    "cc_growth_yoy_pct": null,
    "net_profit_inr_cr": 561.13,
    "net_profit_growth_yoy_pct": 19.6,
-   "operating_margin_pct": 14.8,
+   "operating_margin_pct": null,
    "deal_wins_usd_bn": 0.466,
    "headcount": null,
    "net_headcount_change": null,
    "attrition_pct": null,
    "dividend_per_share_inr": null
   },
-  "guidance": "Management expects FY27 revenue growth to be at the upper end of its earlier guidance of high single‑digits to low double‑digits and reiterates its EBIT margin target of 14.75‑15.75%",
-  "guidance_change": "retained",
+  "guidance": "Mphasis raised its FY27 growth outlook after reporting 9.2% dollar‑revenue growth in Q2.",
+  "guidance_change": "raised",
   "highlights": [
-   "Revenue rose 17.4% YoY and 3.3% QoQ in constant‑currency terms",
-   "Net profit increased 19.6% YoY and 14.6% sequentially",
-   "EBIT margin held steady at 14.8%",
-   "AI‑led deals represented 66% of new TCV wins, totaling $466 bn",
-   "EBITDA and EBIT grew about 4.5% QoQ"
+   "Revenue rose 17.4% YoY to Rs 4,580.93 cr.",
+   "Net profit increased 19.6% YoY to Rs 561.13 cr.",
+   "AI‑led contracts contributed $466 million, 66% of new deals.",
+   "Quarter‑over‑quarter revenue grew 4.5% on a constant‑currency basis.",
+   "TMT segment growth was led by telecom and device engineering."
   ],
   "risks": [
-   "Macroeconomic uncertainty could temper client spending",
-   "AI‑driven security threats may affect cost structures"
+   "Macroeconomic uncertainty could temper client spending.",
+   "Intensifying competition in AI‑driven services."
   ],
   "verticals": [
    {
     "name": "Technology, Media & Telecom",
-    "note": "Growth led by telecom and device‑engineering deals"
+    "note": "Growth led by telecom and device engineering"
    }
   ],
   "media_vertical": {
@@ -936,40 +945,88 @@
    "growth_qoq_pct": null,
    "growth_yoy_pct": null,
    "growth_cc_yoy_pct": null,
-   "commentary": "TMT growth is led by telecom and device‑engineering segments"
+   "commentary": "TMT growth is led by telecom and device engineering."
   },
   "megep_mentions": [
    {
     "domain": "Telecom",
-    "note": "Strong TMT growth driven by telecom and device‑engineering deals"
+    "note": "TMT growth led by telecom and device engineering"
    }
   ],
-  "ai_signals": "AI‑led deals accounted for 66% of new TCV wins, with $466 million of AI‑focused contracts in the quarter",
-  "management_view": "Management said the first half laid a strong foundation and expects the momentum to continue in the second half",
+  "ai_signals": "AI‑led deals accounted for $466 million (66% of new contracts) and boosted revenue growth.",
+  "management_view": "Management said AI‑driven threats are driving higher cybersecurity spending and fueling strong deal wins.",
   "sentiment": "Positive",
-  "sentiment_reason": "Robust revenue and profit growth plus high AI deal share indicate strong performance",
+  "sentiment_reason": "Strong top‑line and profit growth, plus sizable AI‑related deal wins.",
   "missing": [
-   "headcount",
-   "net_headcount_change",
-   "attrition_pct",
-   "dividend_per_share_inr",
-   "revenue_share_pct for media vertical",
-   "cc_growth_yoy_pct"
+   "operating margin",
+   "revenue in USD",
+   "constant‑currency YoY growth",
+   "headcount and attrition data",
+   "dividend per share"
   ],
   "unverified_dropped": [],
   "sources": [
    {
-    "title": "Mphasis shares jump 8% after Q2 results; FY27 revenue growth seen at upper end of guidance",
-    "link": "https://www.cnbctv18.com/market/mphasis-share-price-jumps-q2-results-fy27-revenue-growth-seen-at-upper-end-of-guidance-20028664.htm",
-    "source": "cnbctv18.com",
-    "published": "2026-11-05T21:43:00+00:00",
+    "title": "Q2 results: Mphasis profit climbs as AI-led deal wins hit $466 million, pipeline reaches record high",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQajdiRFNoNGs0WGx5d000WE5EaEpNUlVLMjgwZE5remxXeS1PNm92OVpfRUxIWHB0eFZqckU3bDNaVW9LOWdQRmdjVndGaDVWZFBKY01ZdEpBb2cwZzJXU2Foc19TdVNfMkJLdEFMSkRSZkQ5SE5Fa3BxbmNQUGthYmJRNXZZSnRVWGlCLVFBelFNd1Uzcks0aWNFYU9iMUlmakNNb0pfc01uSFBoQ1RrV19vaHplZE9hSjcwM2lfRVDSAcYBQVVfeXFMT1RaZmhORHBFQ0ozbnBpcFJRVTh6dnpHTnNEQVZVVll6R3U4QUhNU1VwUFAtcm9tVzFIa1JXRTVKVElpOUJ0SUlITjZDRDBwS2k3T0d3bU9EdXZJVDhTZ0d6QmJmTXd2S09GLUFDbkM3QUlYUzRaWFRoVE9jSkpzNFVtV3JvSXlYR2xNQnRHLUtBcUhMWEZaSHJvVFdkQWpjbW5ubjBPU3M5WjNxOUtJYUFPUUFuUU5MUzZPY0FwOEsteGpzQjl3?oc=5",
+    "source": "CNBC TV18",
+    "published": "2026-11-06T08:00:00+00:00",
     "official": false
    },
    {
-    "title": "Mphasis Shares Jump 5% As Q2 Profit, Revenue Post Strong Growth",
-    "link": "https://www.businessworld.in/article/mphasis-shares-jump-5-as-q2-profit-revenue-post-strong-growth-632361",
-    "source": "businessworld.in",
-    "published": "2026-11-05T16:00:00+00:00",
+    "title": "Mphasis Revenue grew 4.5% QoQ and 17.4% YoY in Q2 FY27",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOFlyY0twQzJtR0k3QjRNRU9UMm9KSERVSTZVdXd6Njd4OHVzY2hiaEp2X0p2Mk5tYnFVSFp1MWU4N2dzcy1MNEg1T1J1MC1FTkZUNHFlZ01ZRkd3a3E2cm9UcGlqLU5JSFBhUHpYcUYtcW9NaFFIVFB3aEU2R3REMExiYmtQWWZ0aTFBbw?oc=5",
+    "source": "India Technology News",
+    "published": "2026-11-06T08:00:00+00:00",
+    "official": false
+   },
+   {
+    "title": "Mphasis Q2 Results FY27: Revenue Rises 17.4% to Rs 4,580.93 Cr, PAT Rs 561.13 Cr",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DbFBUUWhqMmoxbmNUVU1jakRqRVg1MHVKUVZRMWlFMUx0S1A3bXIzVmRFbnpQYUFQVmVUelhIblFpQ19XcTlDamZIZlBwVkZ0ZkV1VVAxVm96ODY0RTdhaWE5SXB3VHpwdTFPSF9QMA?oc=5",
+    "source": "Univest",
+    "published": "2026-11-06T08:00:00+00:00",
+    "official": false
+   },
+   {
+    "title": "Mphasis posts 19.6% growth in Q2 profit at Rs 561.1 crore",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTUFpdE9UWV9BNTBxbko5T05Ed1E2ZjVQd0c1V2otVVh5MTJkTnJveVM1cERSNHR0aWtSTHQ2QmxPZkxVMXNRdEkycHQ1V05USl9YdnpmME90T0RtRVZmbkxUQjlfbU9aT1NjbEpYRTY3Q2NIcHJUenlyVzE5eXdGX2NtSUxSSHRjMU04SHFRSkFhcVVoTlFHa05tTFZIQURLd1RaYmF2WUMtZkk4b191T1REX2NOTnQ3aWo5a2RzNWlGdHd6cm50di05OEfSAdIBQVVfeXFMTUZGZUttbjNOLVdsYkw5UnE4QkVyY2JmVFBxNDVBbWQxX2w3Tm1LT1ctaU83STdJVUxhZ0ZSYUZ0V08yeEdZRjFLdXJTc1JyaTlfNFY4VHRRTUFMV1dkclpXUkVjNzhCemJNUDEwYlk1UURzdTFLa1QxcnVmMVppX3Rtd004Sm9FY0piVHNwTmpoOXFEYVF4Slp2dkZta3RxUWpaZHJMU2NreWQtbGxjX3NOeVpSTVpZY3hJOUlQT05IZ042UnZTNTFrX2pXTm4zSUpR?oc=5",
+    "source": "The Economic Times",
+    "published": "2026-11-07T08:00:00+00:00",
+    "official": false
+   },
+   {
+    "title": "Mphasis Q2 profit climbs 14.6% sequentially to Rs 561 crore",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSG9JN2RaVk9zdExfMWtHUzBZbEM3aUItUkwzQjdxajQ5Y1FWV0l3N0w1SGo2S3pFOXQ0UV9veEhEc0oyckx6a3BPQUU3QXdvemRsT1pENDZmUXVEYWhrUkI4Z3dnbDNIaWRuLUp1eGJVT21UeDhrZjRrTGRTelFWN2h6ZDBBczFmcTdDQ25Zb3hxLTlxX0pja19lVG5ESHRkd19oM1oya3VIVjFLOFNUQ3pBTUNva2Vyc1HSAcABQVVfeXFMUG9ENC16NjREbDNvcV9namM2Tmw3XzF5QV93WUU2WEVDVFdScUVjQmlVY05xMGtldjBvVjg1V3RsanVrZ2VCYlhBQUNaUGIzdWpYSzZtZVljV3I1VXlwVlBydHk4WkJHbGloTVNLWjhkWnB4Z0Q0cVVzQUlMSG41WUp3bEVkTWI2YnJOU3RCak16Sy12Y09rb0NHdFpiQjU4MGRQSE1xdWxDdm56em5LOS1ENHZvenR3dDBFWlZOYnFi?oc=5",
+    "source": "The Financial Express",
+    "published": "2026-11-06T08:00:00+00:00",
+    "official": false
+   },
+   {
+    "title": "Mphasis Q2 Net Profit Rises 19.6% to ₹561 Crore; Revenue Grows 17.4%",
+    "link": "https://www.dqindia.com/news/mphasis-q2-fy27-net-profit-revenue-growth-12789160",
+    "source": "dqindia.com",
+    "published": "2026-11-06T01:29:00+00:00",
+    "official": false
+   },
+   {
+    "title": "Mphasis revenue grows 17.4% YoY to ₹45,809 million in Q2 FY27",
+    "link": "https://www.investywise.com/mphasis-announces-q2-fy27-financial-results/",
+    "source": "investywise.com",
+    "published": "2026-11-05T10:12:00+00:00",
+    "official": false
+   },
+   {
+    "title": "Mphasis says new $466 million Q2 contracts were 66% AI-led",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUE41MzEtejZWSFlHTlBpc1J4Q0NIWFhlRnlwbkVDVk53WlhTOTRsdFJFbi14UVNSQkFwMWlCSzd0dWJQbFluUUJkNEo4S2JnVE1tU2J2b3dTdnMtalNfcUxlSWpyRnVJYjQ3Rkt0Q1hwbkZEYWJRUnFOZmJpM1FFbW5mSUMxY0pENmduUFNNamVWbXNrczJ1MUtoU3NuQzk1dlo3LWRIcE5vMWJX?oc=5",
+    "source": "Multibagg AI",
+    "published": "2026-11-05T08:00:00+00:00",
+    "official": false
+   },
+   {
+    "title": "Mphasis Raises FY27 Growth Outlook After 9.2% Dollar Revenue Growth in Q2",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU1UwMDE1MEZaekdmaVFhSXllRFRrSGhSN2lzVldycjd2b2prQ0F1OU04WTVhczNPbkNscW50ajRNaEhCMHh5SVphUDZrbjJBbDdWcEZWQ184YWE1RUhLeUJMS1UwS0xTZjB6YU5fNzFVU2dqZ2F5U0t6c3ZnXzJPYTZVcFlhclRISEczcFhOVV9fUUVGSnZjTnBQNm02ODZjWk44akxteVU0T0t3UVE?oc=5",
+    "source": "Analytics India Magazine",
+    "published": "2026-11-10T08:00:00+00:00",
     "official": false
    },
    {
@@ -980,16 +1037,16 @@
     "official": false
    },
    {
-    "title": "Mphasis Q2 Net Profit Rises 19.6% to ₹561 Crore; Revenue Grows 17.4%",
-    "link": "https://www.dqindia.com/news/mphasis-q2-fy27-net-profit-revenue-growth-12789160",
-    "source": "dqindia.com",
-    "published": "2026-11-06T01:29:00+00:00",
+    "title": "India's Mphasis says clients boost cybersecurity spending as AI-driven threats rise",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNLTR3c1pqUmI2b1RKWnRxSS03dUs5QkRERk1aeV9FQS1Mc013SDJQVGcyYTdlMmEwWG1EcXRZWUo0Z0dTUmVvdU5QN05PRXJkUnl3N2pjdHFVck9uMVRpQTVTVzdhSm02cWhiTzV6TU96YzVCdWxENXkwaUdQcDBRREdJTjhkU21SZldsTUNEUFBnOGIwUWZOOWJoaUdHQ200WEtkcEJCcU5aRElTOHh6Ni1XUkQwTnRkb3ZpajlMZlB2SUpWb0I3cS1qNUs?oc=5",
+    "source": "Reuters",
+    "published": "2026-11-15T08:00:00+00:00",
     "official": false
    }
   ],
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Mphasis",
-  "analysed_at": "2026-11-30T21:31:31+00:00"
+  "analysed_at": "2026-12-01T01:00:26+00:00"
  }
 }
