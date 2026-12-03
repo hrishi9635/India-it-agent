@@ -826,7 +826,7 @@
  "Persistent": {
   "results_found": false,
   "results_date": null,
-  "headline": "Persistent Systems has not disclosed its Q2 FY27 financial results in the provided sources",
+  "headline": "Persistent Systems has not yet released its Q2 FY27 financial results",
   "metrics": {
    "revenue_inr_cr": null,
    "revenue_usd_m": null,
@@ -859,12 +859,24 @@
   "ai_signals": null,
   "management_view": null,
   "sentiment": "Neutral",
-  "sentiment_reason": "No results data available to assess sentiment",
+  "sentiment_reason": "No results data available yet",
   "missing": [
-   "actual Q2 FY27 revenue, profit, margins, growth rates, headcount, dividend, guidance, media vertical share and growth"
+   "revenue",
+   "net profit",
+   "operating margin",
+   "headcount",
+   "dividend",
+   "media vertical share and growth"
   ],
   "unverified_dropped": [],
   "sources": [
+   {
+    "title": "Persistent Systems Q2 FY27: Date and Outlook",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWjRGQXFBd0RpY2ZGVXZXSVdIaXVjS3JvNjMwZndLVDFTVmw2WHBGcUFyRkZKYVlxTUtIVE80Y3JsQVZwUElQMWN3ZUxfRU1Td1UyQ3V1THBYbVFmUHlPSWNBX3pVeHd3RlVYdE13UkpWdTd1REJXdkVFREhBazcwSVdUeGxuVXo0Qmt0bU5B?oc=5",
+    "source": "Univest",
+    "published": "2026-11-21T08:00:00+00:00",
+    "official": false
+   },
    {
     "title": "Persistent Systems Q2 FY27: Date and Outlook",
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWjRGQXFBd0RpY2ZGVXZXSVdIaXVjS3JvNjMwZndLVDFTVmw2WHBGcUFyRkZKYVlxTUtIVE80Y3JsQVZwUElQMWN3ZUxfRU1Td1UyQ3V1THBYbVFmUHlPSWNBX3pVeHd3RlVYdE13UkpWdTd1REJXdkVFREhBazcwSVdUeGxuVXo0Qmt0bU5B?oc=5",
@@ -876,7 +888,7 @@
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Persistent",
-  "analysed_at": "2026-12-03T14:27:56+00:00"
+  "analysed_at": "2026-12-03T16:49:04+00:00"
  },
  "Mphasis": {
   "results_found": true,
