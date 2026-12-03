@@ -7,7 +7,7 @@
   "press": null,
   "next_results_date": null,
   "error": "NSE TCS: HTTPError 403 Client Error: Forbidden for url: https://www.nseindia.in/api/corporate-annou",
-  "checked_at": "2026-12-03T16:48",
+  "checked_at": "2026-12-03T19:04",
   "quarter": "Q2 FY27"
  },
  "Infosys": {
@@ -18,7 +18,7 @@
   "press": null,
   "next_results_date": null,
   "error": "BSE: HTTPError 403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/An; NSE INFY: HTTPError 403 Client Error: Forbidden for url: https://www.nseindia.in/api/corporate-annou",
-  "checked_at": "2026-12-03T16:48",
+  "checked_at": "2026-12-03T19:04",
   "quarter": "Q2 FY27"
  },
  "HCLTech": {
@@ -29,7 +29,7 @@
   "press": null,
   "next_results_date": null,
   "error": "BSE: HTTPError 403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/An; NSE HCLTECH: HTTPError 403 Client Error: Forbidden for url: https://www.nseindia.in/api/corporate-annou",
-  "checked_at": "2026-12-03T16:48",
+  "checked_at": "2026-12-03T19:04",
   "quarter": "Q2 FY27"
  },
  "Wipro": {
@@ -40,7 +40,7 @@
   "press": null,
   "next_results_date": null,
   "error": "BSE: HTTPError 403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/An; NSE WIPRO: HTTPError 403 Client Error: Forbidden for url: https://www.nseindia.in/api/corporate-annou",
-  "checked_at": "2026-12-03T16:48",
+  "checked_at": "2026-12-03T19:04",
   "quarter": "Q2 FY27"
  },
  "LTM": {
@@ -51,7 +51,7 @@
   "press": null,
   "next_results_date": null,
   "error": "BSE: HTTPError 403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/An; NSE LTM: HTTPError 403 Client Error: Forbidden for url: https://www.nseindia.in/api/corporate-annou; NSE LTIM: HTTPError 403 Client Error: Forbidden for url: https://www.nseindia.in/api/corporate-annou",
-  "checked_at": "2026-12-03T16:48",
+  "checked_at": "2026-12-03T19:04",
   "quarter": "Q2 FY27"
  },
  "Tech Mahindra": {
@@ -62,7 +62,7 @@
   "press": null,
   "next_results_date": null,
   "error": "BSE: HTTPError 403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/An; NSE TECHM: HTTPError 403 Client Error: Forbidden for url: https://www.nseindia.in/api/corporate-annou",
-  "checked_at": "2026-12-03T16:48",
+  "checked_at": "2026-12-03T19:04",
   "quarter": "Q2 FY27"
  },
  "OFSS": {
@@ -73,7 +73,7 @@
   "press": null,
   "next_results_date": null,
   "error": "BSE: HTTPError 403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/An; NSE OFSS: HTTPError 403 Client Error: Forbidden for url: https://www.nseindia.in/api/corporate-annou",
-  "checked_at": "2026-12-03T16:48",
+  "checked_at": "2026-12-03T19:04",
   "quarter": "Q2 FY27"
  },
  "Persistent": {
@@ -84,7 +84,7 @@
   "press": null,
   "next_results_date": null,
   "error": "BSE: HTTPError 403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/An; NSE PERSISTENT: HTTPError 403 Client Error: Forbidden for url: https://www.nseindia.in/api/corporate-annou",
-  "checked_at": "2026-12-03T16:48",
+  "checked_at": "2026-12-03T19:04",
   "quarter": "Q2 FY27"
  },
  "Coforge": {
@@ -95,7 +95,7 @@
   "press": null,
   "next_results_date": null,
   "error": "BSE: HTTPError 403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/An; NSE COFORGE: HTTPError 403 Client Error: Forbidden for url: https://www.nseindia.in/api/corporate-annou",
-  "checked_at": "2026-12-03T16:48",
+  "checked_at": "2026-12-03T19:04",
   "quarter": "Q2 FY27"
  },
  "Mphasis": {
@@ -106,7 +106,7 @@
   "press": null,
   "next_results_date": null,
   "error": "BSE: HTTPError 403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/An; NSE MPHASIS: HTTPError 403 Client Error: Forbidden for url: https://www.nseindia.in/api/corporate-annou",
-  "checked_at": "2026-12-03T16:48",
+  "checked_at": "2026-12-03T19:04",
   "quarter": "Q2 FY27"
  }
 }
