@@ -826,7 +826,7 @@
  "Persistent": {
   "results_found": false,
   "results_date": null,
-  "headline": "Persistent Systems has not disclosed its Q2 FY27 financial results in the available sources",
+  "headline": "Persistent Systems has not disclosed its Q2 FY27 financial results in the provided sources",
   "metrics": {
    "revenue_inr_cr": null,
    "revenue_usd_m": null,
@@ -859,25 +859,9 @@
   "ai_signals": null,
   "management_view": null,
   "sentiment": "Neutral",
-  "sentiment_reason": "No results data were provided in the sources",
+  "sentiment_reason": "No results data available to assess sentiment",
   "missing": [
-   "revenue_inr_cr",
-   "revenue_usd_m",
-   "revenue_growth_yoy_pct",
-   "cc_growth_qoq_pct",
-   "cc_growth_yoy_pct",
-   "net_profit_inr_cr",
-   "net_profit_growth_yoy_pct",
-   "operating_margin_pct",
-   "deal_wins_usd_bn",
-   "headcount",
-   "net_headcount_change",
-   "attrition_pct",
-   "dividend_per_share_inr",
-   "guidance",
-   "highlights",
-   "risks",
-   "media_vertical details"
+   "actual Q2 FY27 revenue, profit, margins, growth rates, headcount, dividend, guidance, media vertical share and growth"
   ],
   "unverified_dropped": [],
   "sources": [
@@ -892,20 +876,20 @@
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Persistent",
-  "analysed_at": "2026-12-03T10:19:55+00:00"
+  "analysed_at": "2026-12-03T14:27:56+00:00"
  },
  "Mphasis": {
-  "results_found": false,
+  "results_found": true,
   "results_date": "2026-11-05",
-  "headline": "Mphasis posts 4.5% sequential revenue rise and 19.6% YoY profit jump in Q2 FY27, lifts FY27 growth guidance",
+  "headline": "Mphasis posted 4.5% sequential revenue growth and a 14.6% rise in net profit, raising FY27 revenue guidance to low double‑digits",
   "metrics": {
-   "revenue_inr_cr": 4580.93,
+   "revenue_inr_cr": 4580.9,
    "revenue_usd_m": 486,
-   "revenue_growth_yoy_pct": 17.4,
+   "revenue_growth_yoy_pct": 9.7,
    "cc_growth_qoq_pct": 3.3,
-   "cc_growth_yoy_pct": 9.7,
-   "net_profit_inr_cr": 561.13,
-   "net_profit_growth_yoy_pct": 19.6,
+   "cc_growth_yoy_pct": null,
+   "net_profit_inr_cr": 561.1,
+   "net_profit_growth_yoy_pct": null,
    "operating_margin_pct": 14.8,
    "deal_wins_usd_bn": 0.466,
    "headcount": null,
@@ -913,18 +897,19 @@
    "attrition_pct": null,
    "dividend_per_share_inr": null
   },
-  "guidance": "Revenue growth guidance raised to low double digits for FY27",
+  "guidance": "Revenue growth guidance raised to low double‑digits for FY27",
   "guidance_change": "raised",
   "highlights": [
-   "Revenue rose 4.5% sequentially and 17.4% YoY to ₹4,580.9 cr",
-   "Net profit increased 14.6% sequentially and 19.6% YoY to ₹561.1 cr",
-   "Constant‑currency revenue grew 3.3% QoQ and 9.7% YoY",
-   "EBIT margin held steady at 14.8%",
-   "AI‑led deals accounted for 66% of new TCV, pipeline 71% AI‑focused"
+   "Revenue rose 4.5% sequentially (3.3% CC)",
+   "Net profit increased 14.6% sequentially to ₹561 cr",
+   "EBIT margin held at 14.8%",
+   "TCV of $466 mn, 66% AI‑led",
+   "Management upgraded FY27 revenue outlook"
   ],
   "risks": [
-   "Margin pressure and cash‑flow conversion concerns",
-   "Macro‑economic uncertainty affecting client decision cycles"
+   "Margin pressure despite higher revenue",
+   "Cash‑flow conversion timing remains a concern",
+   "Macro‑economic uncertainty affecting deal cycles"
   ],
   "verticals": [],
   "media_vertical": {
@@ -936,16 +921,18 @@
    "commentary": null
   },
   "megep_mentions": [],
-  "ai_signals": "AI‑led deals made up 66% of new TCV and 71% of the pipeline, driving growth",
-  "management_view": "Management said the strong H1 foundation will sustain momentum into H2",
+  "ai_signals": "71% of pipeline and 66% of Q2 TCV are AI‑led, driving growth focus on AI platform",
+  "management_view": "Management sees strong sequential growth and raised full‑year revenue guidance, emphasizing AI‑led deals",
   "sentiment": "Positive",
-  "sentiment_reason": "Robust revenue and profit growth, raised guidance, and strong AI deal pipeline",
+  "sentiment_reason": "Sequential revenue and profit beat, guidance upgrade and robust AI pipeline",
   "missing": [
+   "cc_growth_yoy_pct",
+   "revenue_share_pct",
    "headcount",
    "net_headcount_change",
    "attrition_pct",
    "dividend_per_share_inr",
-   "media vertical revenue share and growth"
+   "vertical breakdown"
   ],
   "unverified_dropped": [],
   "sources": [
@@ -957,23 +944,23 @@
     "official": false
    },
    {
-    "title": "Mphasis Shares Jump 5% As Q2 Profit, Revenue Post Strong Growth",
-    "link": "https://www.businessworld.in/article/mphasis-shares-jump-5-as-q2-profit-revenue-post-strong-growth-632361",
-    "source": "businessworld.in",
-    "published": "2026-11-05T16:00:00+00:00",
-    "official": false
-   },
-   {
     "title": "Mphasis Q2 Results: Revenue Growth Guidance Raised to Low Double Digits",
     "link": "https://www.whalesbook.com/corporate-news/English/technology/Mphasis-Q2-Results-Revenue-Growth-Guidance-Raised-to-Low-Double-Digits/6af19270c6c6dccbb918e15d",
     "source": "whalesbook.com",
     "published": "2026-12-02T10:52:00+00:00",
+    "official": false
+   },
+   {
+    "title": "Mphasis Q2 Net Profit Rises 19.6% to ₹561 Crore; Revenue Grows 17.4%",
+    "link": "https://www.dqindia.com/news/mphasis-q2-fy27-net-profit-revenue-growth-12789160",
+    "source": "dqindia.com",
+    "published": "2026-11-06T01:29:00+00:00",
     "official": false
    }
   ],
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Mphasis",
-  "analysed_at": "2026-12-03T10:20:49+00:00"
+  "analysed_at": "2026-12-03T14:28:51+00:00"
  }
 }
