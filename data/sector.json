@@ -1,10 +1,10 @@
 {
- "headline": "Indian IT services showed mixed revenue growth, with a few firms posting strong AI‑driven gains while others slowed.",
- "summary": "Revenue growth ranged from modest (Infosys 1.5% YoY) to very high (Coforge 53.6% YoY). AI contributed noticeably, lifting profit margins at HCLTech and TCS. Guidance was trimmed at Infosys but raised at Coforge and Mphasis. Overall operating margins stayed stable around mid‑teens to low‑mid‑20s.",
+ "headline": "AI-driven growth lifts top performers while legacy players see modest revenue gains.",
+ "summary": "Coforge posted a 53.6% YoY revenue surge, the strongest among peers. Infosys and Wipro showed the weakest top‑line growth, under 2% YoY. Most firms highlighted AI contributions, but only a few disclosed concrete AI revenue figures. Guidance ranges remain narrow, with many companies keeping outlook unchanged.",
  "themes": [
   {
-   "title": "AI‑driven revenue boost",
-   "detail": "AI revenue grew double‑digit percentages at several firms, supporting profit expansion.",
+   "title": "AI as a growth catalyst",
+   "detail": "Infosys, HCLTech, TCS and Mphasis all cited AI revenue or AI‑led deals as key drivers of profit and margin expansion.",
    "companies": [
     "Infosys",
     "HCLTech",
@@ -13,84 +13,65 @@
    ]
   },
   {
-   "title": "Margin resilience",
-   "detail": "Operating margins remained solid, with most companies above 15% and no major compression.",
+   "title": "Margin stability",
+   "detail": "Operating margins stayed broadly steady, with TCS at 24% and HCLTech improving to 18.2% YoY.",
    "companies": [
     "TCS",
-    "HCLTech",
-    "Coforge",
-    "OFSS"
-   ]
-  },
-  {
-   "title": "Guidance adjustments",
-   "detail": "Infosys cut FY27 revenue guidance, while Coforge and Mphasis raised theirs.",
-   "companies": [
-    "Infosys",
-    "Coforge",
-    "Mphasis"
+    "HCLTech"
    ]
   }
  ],
  "leaders": [
   {
    "company": "Coforge",
-   "why": "Revenue surged 53.6% YoY and EBIT margin guidance was raised to 16%."
-  },
-  {
-   "company": "TCS",
-   "why": "Consistent double‑digit growth and strong AI revenue crossing 10% of total."
+   "why": "Revenue grew 53.6% YoY and EBIT margin guidance was raised to 16%."
   }
  ],
  "laggards": [
   {
    "company": "Infosys",
-   "why": "Revenue growth slowed to 1.5% YoY and FY27 guidance was trimmed."
-  },
-  {
-   "company": "OFSS",
-   "why": "Revenue growth only 7% YoY and a sharp QoQ decline of 39%."
+   "why": "Revenue growth slowed to 1.5% YoY and FY27 guidance was cut to 1‑2%."
   }
  ],
  "domain_outlook": [
   {
    "domain": "Media & broadcasting",
    "signal": "Not enough data",
-   "note": "No company mentioned media or broadcasting themes."
+   "note": "No company mentioned activities in this segment."
   },
   {
    "domain": "Entertainment & streaming",
    "signal": "Not enough data",
-   "note": "No explicit references to entertainment or streaming."
+   "note": "No explicit references in the reports."
   },
   {
    "domain": "Gaming",
    "signal": "Not enough data",
-   "note": "Gaming was not discussed in any report."
+   "note": "No gaming‑related mentions were found."
   },
   {
    "domain": "Education",
    "signal": "Not enough data",
-   "note": "No education‑related mentions."
+   "note": "No education‑focused initiatives reported."
   },
   {
    "domain": "Publishing",
    "signal": "Not enough data",
-   "note": "Publishing was not covered."
+   "note": "No publishing activities disclosed."
   },
   {
    "domain": "Telecom",
    "signal": "Not enough data",
-   "note": "Telecom themes were absent."
+   "note": "Telecom sector was not referenced in the summaries."
   }
  ],
  "watch_next": [
-  "AI revenue share trends across the sector",
-  "Mid‑quarter guidance revisions",
-  "Impact of headcount changes on margins",
-  "Deal win pipelines, especially AI‑led",
-  "Quarter‑on‑quarter revenue growth patterns"
+  "AI revenue breakdown for each major player",
+  "Any revision to FY27 guidance, especially from Infosys and HCLTech",
+  "Margin trends as AI spend scales",
+  "Deal win volumes in the AI‑led services market",
+  "Impact of headcount changes on cost structures"
  ],
  "quarter": "Q2 FY27",
- "written_at": "2026-12-05T17:19:14+00:00"
+ "written_at": "2026-12-05T19:54:32+00:00"
 }

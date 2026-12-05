@@ -826,7 +826,7 @@
  "Persistent": {
   "results_found": false,
   "results_date": null,
-  "headline": "Q2 FY27 results for Persistent Systems have not been announced yet",
+  "headline": "Persistent Systems has not yet released its Q2 FY27 financial results.",
   "metrics": {
    "revenue_inr_cr": null,
    "revenue_usd_m": null,
@@ -844,8 +844,15 @@
   },
   "guidance": null,
   "guidance_change": "unknown",
-  "highlights": [],
-  "risks": [],
+  "highlights": [
+   "Persistent announced an AI engineering program with Microsoft Foundry.",
+   "The company is hosting an investor meet on December 8, 2026.",
+   "Analysts note consistent sales growth over the past five years."
+  ],
+  "risks": [
+   "Potential cyber‑security incident involving a US law firm.",
+   "Uncertainty around Q2 FY27 results pending official filing."
+  ],
   "verticals": [],
   "media_vertical": {
    "name": "Software, Hi-Tech & Emerging Industries",
@@ -856,38 +863,12 @@
    "commentary": null
   },
   "megep_mentions": [],
-  "ai_signals": null,
+  "ai_signals": "Persistent launched an AI engineering program in partnership with Microsoft.",
   "management_view": null,
-  "sentiment": null,
-  "sentiment_reason": null,
+  "sentiment": "Neutral",
+  "sentiment_reason": "No actual results released; only forward‑looking announcements.",
   "missing": [
-   "revenue_inr_cr",
-   "revenue_usd_m",
-   "revenue_growth_yoy_pct",
-   "cc_growth_qoq_pct",
-   "cc_growth_yoy_pct",
-   "net_profit_inr_cr",
-   "net_profit_growth_yoy_pct",
-   "operating_margin_pct",
-   "deal_wins_usd_bn",
-   "headcount",
-   "net_headcount_change",
-   "attrition_pct",
-   "dividend_per_share_inr",
-   "guidance",
-   "guidance_change",
-   "highlights",
-   "risks",
-   "verticals",
-   "media_vertical.revenue_share_pct",
-   "media_vertical.growth_qoq_pct",
-   "media_vertical.growth_yoy_pct",
-   "media_vertical.growth_cc_yoy_pct",
-   "media_vertical.commentary",
-   "megep_mentions",
-   "ai_signals",
-   "management_view",
-   "sentiment"
+   "revenue, profit, margins, headcount, dividend, media segment share and growth"
   ],
   "unverified_dropped": [],
   "sources": [
@@ -902,21 +883,21 @@
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Persistent",
-  "analysed_at": "2026-12-05T17:17:53+00:00"
+  "analysed_at": "2026-12-05T19:53:13+00:00"
  },
  "Mphasis": {
   "results_found": false,
   "results_date": "2026-11-06",
-  "headline": "Mphasis posted strong Q2 FY27 results with revenue up 4.5% QoQ and net profit rising 14.6% sequentially, prompting a raise in FY27 revenue guidance.",
+  "headline": "Mphasis posted 4.5% sequential revenue growth and a 14.6% rise in net profit in Q2 FY27, prompting an upgrade to low‑double‑digit FY27 revenue guidance.",
   "metrics": {
-   "revenue_inr_cr": 4580.9,
-   "revenue_usd_m": 486,
-   "revenue_growth_yoy_pct": 9.7,
-   "cc_growth_qoq_pct": 3.3,
+   "revenue_inr_cr": 4580.93,
+   "revenue_usd_m": null,
+   "revenue_growth_yoy_pct": 17.4,
+   "cc_growth_qoq_pct": 4.5,
    "cc_growth_yoy_pct": null,
-   "net_profit_inr_cr": 561.1,
+   "net_profit_inr_cr": 561.13,
    "net_profit_growth_yoy_pct": 19.6,
-   "operating_margin_pct": 14.8,
+   "operating_margin_pct": null,
    "deal_wins_usd_bn": 0.466,
    "headcount": null,
    "net_headcount_change": null,
@@ -926,15 +907,15 @@
   "guidance": "FY27 revenue growth guidance raised to low double digits.",
   "guidance_change": "raised",
   "highlights": [
-   "Revenue rose 4.5% QoQ to ₹4,580.9 cr, the highest sequential constant‑currency growth in years.",
-   "Net profit increased 14.6% sequentially to ₹561.1 cr.",
-   "EBIT margin held steady at 14.8%, within the target band.",
-   "New TCV of $466 m, with about 66% AI‑led deals.",
-   "Management upgraded FY27 revenue outlook to the upper end of guidance."
+   "Revenue rose 4.5% QoQ and 17.4% YoY to ₹4,580.93 cr.",
+   "Net profit increased 14.6% sequentially to ₹561.13 cr (19.6% YoY).",
+   "New TCV of $466 m, with 71% of pipeline AI‑led.",
+   "Management reaffirmed EBIT margin target band of 14.7% while focusing on AI‑led growth.",
+   "FY27 revenue outlook upgraded to low double‑digit growth."
   ],
   "risks": [
-   "Margin expansion remains limited as focus stays on growth.",
-   "Dependence on AI‑led pipeline may face client decision‑cycle delays."
+   "Margin expansion remains limited as focus stays on growth over profitability.",
+   "Dependence on AI‑led deals may face pricing pressure if client budgets tighten."
   ],
   "verticals": [],
   "media_vertical": {
@@ -946,29 +927,44 @@
    "commentary": null
   },
   "megep_mentions": [],
-  "ai_signals": "71% of the record‑high pipeline is AI‑led and 66% of new TCV wins are AI‑driven.",
-  "management_view": "Management is confident that the AI‑centric 'Tria' platform will sustain growth, prompting a higher FY27 revenue outlook.",
+  "ai_signals": "71% of the record‑high pipeline is AI‑led and $466 m of new TCV in Q2 came from AI projects.",
+  "management_view": "Management is prioritising AI‑driven growth and sees the strong pipeline as justification for raising FY27 revenue guidance.",
   "sentiment": "Positive",
-  "sentiment_reason": "Strong sequential revenue and profit growth plus an upgraded FY27 guidance.",
+  "sentiment_reason": "Strong sequential revenue and profit growth plus upgraded guidance.",
   "missing": [
+   "operating margin percentage",
+   "revenue share of Technology, Media & Telecom segment",
    "headcount and attrition data",
-   "media segment revenue share and growth",
    "dividend per share"
   ],
   "unverified_dropped": [],
   "sources": [
    {
-    "title": "Mphasis shares jump 8% after Q2 results; FY27 revenue growth seen at upper end of guidance",
-    "link": "https://www.cnbctv18.com/market/mphasis-share-price-jumps-q2-results-fy27-revenue-growth-seen-at-upper-end-of-guidance-20028664.htm",
-    "source": "cnbctv18.com",
-    "published": "2026-11-05T21:43:00+00:00",
-    "official": false
-   },
-   {
     "title": "Mphasis Q2 Results: Revenue Growth Guidance Raised to Low Double Digits",
     "link": "https://www.whalesbook.com/corporate-news/English/technology/Mphasis-Q2-Results-Revenue-Growth-Guidance-Raised-to-Low-Double-Digits/6af19270c6c6dccbb918e15d",
     "source": "whalesbook.com",
     "published": "2026-12-02T10:52:00+00:00",
+    "official": false
+   },
+   {
+    "title": "Mphasis Q2 profit climbs 14.6% sequentially to Rs 561 crore",
+    "link": "https://www.financialexpress.com/business/industry-mphasis-q2-profit-climbs-14-6-sequentially-to-rs-561-crore-4378907/",
+    "source": "financialexpress.com",
+    "published": "2026-11-06T09:43:00+00:00",
+    "official": false
+   },
+   {
+    "title": "Mphasis Revenue grew 4.5% QoQ and 17.4% YoY in Q2 FY27",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOFlyY0twQzJtR0k3QjRNRU9UMm9KSERVSTZVdXd6Njd4OHVzY2hiaEp2X0p2Mk5tYnFVSFp1MWU4N2dzcy1MNEg1T1J1MC1FTkZUNHFlZ01ZRkd3a3E2cm9UcGlqLU5JSFBhUHpYcUYtcW9NaFFIVFB3aEU2R3REMExiYmtQWWZ0aTFBbw?oc=5",
+    "source": "India Technology News",
+    "published": "2026-11-06T08:00:00+00:00",
+    "official": false
+   },
+   {
+    "title": "Mphasis Q2 FY27 Profit Reaches ₹561.13 Crore, Revenue Climbs 4.5% Sequentially To ₹4,580.93 Crore",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWTg0VC1ESER1NlU2RC05RENUanNyTFlXWmlGM2JPaHhCTU1Lc2VzS2NJNWF2SjRfcnQzcTB0cUkxX2swUnpvYjA5WlFRSXpMc3h3cFphd3pWdmJYVWJjd0gzb3RCLUVvVkRJV25LbTBqcUhmWVdqZ191ZWlzc0JWSXZMcVRQSXFRNlJiaTl6VXdnam9TZmRiZENEd09vN0dTazJBa2syZ1lBeEhfcHc0aTJDVU1EUE1MUkpZMFJ0RjZkejFYVUVKMDRB0gHPAUFVX3lxTE9mYlc5eE9sa3VNXzdxTVlGSDNMY3hDN2p0YkEzX25jYUZmcEsxc3daRHB4aU1RTl8yVHJiS3Vfc3NKUGYwMm9QRlVCcUhmQ0xMVDRoN0o4ZWFqTkpiVzNVSDNHVkdjNlVKbHRUT3Q0VlZLWlpWcmFvNWVyeG8ycG10a2ZlWTlLQ2dyOFc4YWI4TjFIbDVqSGZvY1NUYXI3bUxybVAzUFlPUVVSNlVFNFgxWTU3ZFNJSm16X2RoY2hzSTN6TjVxZXhPZjdlSC1ZRQ?oc=5",
+    "source": "Free Press Journal",
+    "published": "2026-11-06T08:00:00+00:00",
     "official": false
    },
    {
@@ -982,6 +978,6 @@
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Mphasis",
-  "analysed_at": "2026-12-05T17:18:47+00:00"
+  "analysed_at": "2026-12-05T19:54:05+00:00"
  }
 }
