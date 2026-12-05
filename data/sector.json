@@ -1,36 +1,55 @@
 {
- "headline": "AI-driven growth lifts top performers while legacy players see modest revenue gains.",
- "summary": "Coforge posted a 53.6% YoY revenue surge, the strongest among peers. Infosys and Wipro showed the weakest top‑line growth, under 2% YoY. Most firms highlighted AI contributions, but only a few disclosed concrete AI revenue figures. Guidance ranges remain narrow, with many companies keeping outlook unchanged.",
+ "headline": "Quarterly growth was mixed, with a few firms posting strong top‑line gains while the sector‑wide revenue outlook was trimmed.",
+ "summary": "Coforge delivered the fastest revenue expansion at 53.6% YoY, driven by AI‑led deals. Mid‑tier players such as LTM, Tech Mahindra and HCLTech posted double‑digit growth, but Infosys slowed to 1.5% and cut its FY27 guidance. Profit growth was uneven; HCLTech and Mphasis saw double‑digit profit jumps, whereas Infosys and Wipro reported modest or declining earnings. AI revenue contributions were highlighted across most companies, but few disclosed absolute figures.",
  "themes": [
   {
-   "title": "AI as a growth catalyst",
-   "detail": "Infosys, HCLTech, TCS and Mphasis all cited AI revenue or AI‑led deals as key drivers of profit and margin expansion.",
+   "title": "AI‑driven revenue",
+   "detail": "Most firms cited AI as a key growth driver, with Infosys reporting a 29% AI revenue rise and HCLTech noting $219 m AI revenue.",
    "companies": [
     "Infosys",
+    "LTM",
     "HCLTech",
     "TCS",
     "Mphasis"
    ]
   },
   {
-   "title": "Margin stability",
-   "detail": "Operating margins stayed broadly steady, with TCS at 24% and HCLTech improving to 18.2% YoY.",
+   "title": "Guidance tightening",
+   "detail": "Infosys cut FY27 revenue guidance to 1‑2%; HCLTech introduced a modest 2.5‑4% range, and Wipro gave a flat‑to‑slight‑down outlook for Q3.",
+   "companies": [
+    "Infosys",
+    "HCLTech",
+    "Wipro"
+   ]
+  },
+  {
+   "title": "Margin dynamics",
+   "detail": "Operating margins stayed strong at the top end (TCS 24%, Infosys 21%) while lower‑margin players like OFSS posted a 47.8% margin due to its niche mix.",
    "companies": [
     "TCS",
-    "HCLTech"
+    "Infosys",
+    "OFSS"
    ]
   }
  ],
  "leaders": [
   {
    "company": "Coforge",
-   "why": "Revenue grew 53.6% YoY and EBIT margin guidance was raised to 16%."
+   "why": "53.6% YoY revenue growth and raised EBIT margin guidance to 16%."
+  },
+  {
+   "company": "Mphasis",
+   "why": "Revenue up 17.4% YoY and profit jumped 19.6% with AI‑led pipeline."
   }
  ],
  "laggards": [
   {
    "company": "Infosys",
-   "why": "Revenue growth slowed to 1.5% YoY and FY27 guidance was cut to 1‑2%."
+   "why": "Revenue growth slowed to 1.5% YoY and FY27 guidance was cut."
+  },
+  {
+   "company": "Wipro",
+   "why": "Revenue grew 9.1% but profit fell 1.9% YoY and guidance is flat."
   }
  ],
  "domain_outlook": [
@@ -52,26 +71,26 @@
   {
    "domain": "Education",
    "signal": "Not enough data",
-   "note": "No education‑focused initiatives reported."
+   "note": "No education‑focused deals or projects disclosed."
   },
   {
    "domain": "Publishing",
    "signal": "Not enough data",
-   "note": "No publishing activities disclosed."
+   "note": "No publishing sector activity reported."
   },
   {
    "domain": "Telecom",
-   "signal": "Not enough data",
-   "note": "Telecom sector was not referenced in the summaries."
+   "signal": "Mixed",
+   "note": "AI‑led services are gaining traction, but no specific telecom revenue figures were provided."
   }
  ],
  "watch_next": [
-  "AI revenue breakdown for each major player",
-  "Any revision to FY27 guidance, especially from Infosys and HCLTech",
-  "Margin trends as AI spend scales",
-  "Deal win volumes in the AI‑led services market",
-  "Impact of headcount changes on cost structures"
+  "Whether Infosys raises its FY27 guidance after Q3 results",
+  "AI revenue disclosures from TCS and HCLTech",
+  "Margin trends at lower‑margin players like OFSS",
+  "Impact of AI‑driven pipeline on LTM and Tech Mahindra",
+  "Wipro's profit recovery and headcount changes"
  ],
  "quarter": "Q2 FY27",
- "written_at": "2026-12-05T19:54:32+00:00"
+ "written_at": "2026-12-05T22:02:16+00:00"
 }
