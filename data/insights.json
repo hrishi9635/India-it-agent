@@ -826,7 +826,7 @@
  "Persistent": {
   "results_found": false,
   "results_date": null,
-  "headline": "Persistent Systems has not yet released its Q2 FY27 financial results",
+  "headline": "Persistent Systems has not released its Q2 FY27 financial results in the available sources",
   "metrics": {
    "revenue_inr_cr": null,
    "revenue_usd_m": null,
@@ -859,8 +859,9 @@
   "ai_signals": null,
   "management_view": null,
   "sentiment": "Neutral",
-  "sentiment_reason": "No results data available yet",
+  "sentiment_reason": "No actual results were reported, only outlook references",
   "missing": [
+   "results_date",
    "revenue_inr_cr",
    "revenue_usd_m",
    "revenue_growth_yoy_pct",
@@ -875,14 +876,9 @@
    "attrition_pct",
    "dividend_per_share_inr",
    "guidance",
-   "media_vertical.revenue_share_pct",
-   "media_vertical.growth_qoq_pct",
-   "media_vertical.growth_yoy_pct",
-   "media_vertical.growth_cc_yoy_pct",
-   "media_vertical.commentary",
-   "megep_mentions",
-   "ai_signals",
-   "management_view"
+   "highlights",
+   "risks",
+   "media_vertical revenue share and growth"
   ],
   "unverified_dropped": [],
   "sources": [
@@ -897,12 +893,12 @@
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Persistent",
-  "analysed_at": "2026-12-06T19:53:29+00:00"
+  "analysed_at": "2026-12-06T22:03:08+00:00"
  },
  "Mphasis": {
   "results_found": false,
   "results_date": "2026-11-07",
-  "headline": "Mphasis posted a 19.6% jump in Q2 FY27 profit to Rs 561.1 cr on 11.3% YoY revenue growth and raised FY27 revenue guidance to low double‑digits",
+  "headline": "Mphasis posted a 19.6% jump in Q2 FY27 profit to Rs 561.1 cr, prompting a raise in FY27 revenue guidance to low‑double‑digit growth",
   "metrics": {
    "revenue_inr_cr": null,
    "revenue_usd_m": null,
@@ -910,7 +906,7 @@
    "cc_growth_qoq_pct": null,
    "cc_growth_yoy_pct": null,
    "net_profit_inr_cr": 561.1,
-   "net_profit_growth_yoy_pct": 19.6,
+   "net_profit_growth_yoy_pct": null,
    "operating_margin_pct": null,
    "deal_wins_usd_bn": null,
    "headcount": null,
@@ -918,21 +914,25 @@
    "attrition_pct": null,
    "dividend_per_share_inr": null
   },
-  "guidance": "FY27 revenue growth guidance raised to low double‑digit range",
+  "guidance": "Management raised FY27 revenue growth guidance to low double‑digit range after strong Q2 performance",
   "guidance_change": "raised",
   "highlights": [
-   "Revenue grew 11.3% YoY, the strongest sequential growth in three years",
-   "Net profit rose 19.6% YoY to Rs 561.1 cr",
-   "EPS increased 14.6% sequentially to Rs 29.4",
-   "AI‑led pipeline now accounts for 71% of new deals, with $466 m new TCV in Q2",
-   "Management reaffirmed its EBIT margin target band of 14.7%"
+   "Profit rose 19.6% YoY to Rs 561.1 cr",
+   "Revenue grew about 11.3% YoY according to analysts",
+   "Guidance lifted to low‑double‑digit FY27 revenue growth",
+   "71% of the record pipeline is AI‑led, with $466 m new TCV in Q2",
+   "EBIT margin target band of 14.7% reaffirmed"
   ],
   "risks": [
-   "Margin expansion remains limited as focus stays on AI growth",
-   "Cash‑flow conversion timing under investor scrutiny",
-   "Macroeconomic uncertainty could affect deal cycles"
+   "Cash‑flow conversion timing remains a concern",
+   "Margin expansion may be limited as focus stays on AI‑led growth"
   ],
-  "verticals": [],
+  "verticals": [
+   {
+    "name": "Banking & Financial Services",
+    "note": "Key driver of the 11.3% revenue YoY increase"
+   }
+  ],
   "media_vertical": {
    "name": "Technology, Media & Telecom",
    "revenue_share_pct": null,
@@ -942,20 +942,33 @@
    "commentary": null
   },
   "megep_mentions": [],
-  "ai_signals": "71% of the record‑high pipeline is AI‑led and AI projects are driving talent deployment and new contract value",
-  "management_view": "Management is confident about growth, raising FY27 revenue guidance after strong Q2 performance",
+  "ai_signals": "AI‑led deals now constitute 71% of the pipeline and are driving new contract value, but pricing pressure from AI‑related market noise is noted",
+  "management_view": "Management is prioritising AI‑driven growth over immediate margin expansion, confident in the upgraded revenue outlook",
   "sentiment": "Positive",
-  "sentiment_reason": "Profit and revenue growth beat expectations and guidance was upgraded",
+  "sentiment_reason": "Strong profit beat and upgraded guidance outweigh margin and cash‑flow concerns",
   "missing": [
-   "revenue amount in INR or USD",
-   "constant‑currency QoQ and YoY growth",
-   "operating margin",
-   "deal wins in USD",
-   "headcount and attrition data",
-   "media vertical revenue share and growth"
+   "revenue_inr_cr",
+   "revenue_usd_m",
+   "cc_growth_qoq_pct",
+   "cc_growth_yoy_pct",
+   "net_profit_growth_yoy_pct",
+   "operating_margin_pct",
+   "deal_wins_usd_bn",
+   "headcount",
+   "net_headcount_change",
+   "attrition_pct",
+   "dividend_per_share_inr",
+   "media_vertical revenue share and growth"
   ],
   "unverified_dropped": [],
   "sources": [
+   {
+    "title": "Mphasis Q2 Results: Revenue Growth Guidance Raised to Low Double Digits",
+    "link": "https://www.whalesbook.com/corporate-news/English/technology/Mphasis-Q2-Results-Revenue-Growth-Guidance-Raised-to-Low-Double-Digits/6af19270c6c6dccbb918e15d",
+    "source": "whalesbook.com",
+    "published": "2026-12-02T10:52:00+00:00",
+    "official": false
+   },
    {
     "title": "Mphasis’ Revenue Grows 11% YoY, but Is Its Growth Still Too Dependent on Banking and Financial Services?",
     "link": "https://tradebrains.in/indian-markets/mphasis-revenue-grows-11-yoy-but-is-its-growth-still-too-dependent-on-banking-and-financial-services-12789683",
@@ -969,18 +982,11 @@
     "source": "The Economic Times",
     "published": "2026-11-07T08:00:00+00:00",
     "official": false
-   },
-   {
-    "title": "Mphasis Q2 Results: Revenue Growth Guidance Raised to Low Double Digits",
-    "link": "https://www.whalesbook.com/corporate-news/English/technology/Mphasis-Q2-Results-Revenue-Growth-Guidance-Raised-to-Low-Double-Digits/6af19270c6c6dccbb918e15d",
-    "source": "whalesbook.com",
-    "published": "2026-12-02T10:52:00+00:00",
-    "official": false
    }
   ],
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Mphasis",
-  "analysed_at": "2026-12-06T19:54:25+00:00"
+  "analysed_at": "2026-12-06T22:04:03+00:00"
  }
 }
