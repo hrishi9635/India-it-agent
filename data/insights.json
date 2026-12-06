@@ -859,9 +859,8 @@
   "ai_signals": null,
   "management_view": null,
   "sentiment": "Neutral",
-  "sentiment_reason": "No actual results were reported, only outlook references",
+  "sentiment_reason": "No financial results were reported, so no positive or negative tone can be inferred",
   "missing": [
-   "results_date",
    "revenue_inr_cr",
    "revenue_usd_m",
    "revenue_growth_yoy_pct",
@@ -878,7 +877,7 @@
    "guidance",
    "highlights",
    "risks",
-   "media_vertical revenue share and growth"
+   "media_vertical details"
   ],
   "unverified_dropped": [],
   "sources": [
@@ -893,12 +892,12 @@
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Persistent",
-  "analysed_at": "2026-12-06T22:03:08+00:00"
+  "analysed_at": "2026-12-06T23:35:52+00:00"
  },
  "Mphasis": {
   "results_found": false,
   "results_date": "2026-11-07",
-  "headline": "Mphasis posted a 19.6% jump in Q2 FY27 profit to Rs 561.1 cr, prompting a raise in FY27 revenue guidance to low‑double‑digit growth",
+  "headline": "Mphasis posted a 19.6% rise in Q2 FY27 profit to Rs 561.1 crore",
   "metrics": {
    "revenue_inr_cr": null,
    "revenue_usd_m": null,
@@ -906,7 +905,7 @@
    "cc_growth_qoq_pct": null,
    "cc_growth_yoy_pct": null,
    "net_profit_inr_cr": 561.1,
-   "net_profit_growth_yoy_pct": null,
+   "net_profit_growth_yoy_pct": 19.6,
    "operating_margin_pct": null,
    "deal_wins_usd_bn": null,
    "headcount": null,
@@ -914,25 +913,19 @@
    "attrition_pct": null,
    "dividend_per_share_inr": null
   },
-  "guidance": "Management raised FY27 revenue growth guidance to low double‑digit range after strong Q2 performance",
+  "guidance": "FY27 revenue growth guidance raised to low double digits",
   "guidance_change": "raised",
   "highlights": [
-   "Profit rose 19.6% YoY to Rs 561.1 cr",
-   "Revenue grew about 11.3% YoY according to analysts",
-   "Guidance lifted to low‑double‑digit FY27 revenue growth",
-   "71% of the record pipeline is AI‑led, with $466 m new TCV in Q2",
-   "EBIT margin target band of 14.7% reaffirmed"
+   "Profit grew 19.6% YoY to Rs 561.1 crore",
+   "Revenue grew about 11.3% YoY",
+   "Management raised FY27 revenue growth outlook to low double digits",
+   "AI-led deals now represent 71% of the pipeline"
   ],
   "risks": [
-   "Cash‑flow conversion timing remains a concern",
-   "Margin expansion may be limited as focus stays on AI‑led growth"
+   "Margin expansion remains limited as focus shifts to AI growth",
+   "Cash‑flow conversion timing uncertain"
   ],
-  "verticals": [
-   {
-    "name": "Banking & Financial Services",
-    "note": "Key driver of the 11.3% revenue YoY increase"
-   }
-  ],
+  "verticals": [],
   "media_vertical": {
    "name": "Technology, Media & Telecom",
    "revenue_share_pct": null,
@@ -942,31 +935,25 @@
    "commentary": null
   },
   "megep_mentions": [],
-  "ai_signals": "AI‑led deals now constitute 71% of the pipeline and are driving new contract value, but pricing pressure from AI‑related market noise is noted",
-  "management_view": "Management is prioritising AI‑driven growth over immediate margin expansion, confident in the upgraded revenue outlook",
+  "ai_signals": "71% of the record‑high pipeline is AI‑led and AI deals are driving growth",
+  "management_view": "Management is confident that AI‑led opportunities will sustain higher revenue growth, even if margin expansion is slower",
   "sentiment": "Positive",
-  "sentiment_reason": "Strong profit beat and upgraded guidance outweigh margin and cash‑flow concerns",
+  "sentiment_reason": "Strong profit growth and upgraded revenue guidance",
   "missing": [
-   "revenue_inr_cr",
-   "revenue_usd_m",
-   "cc_growth_qoq_pct",
-   "cc_growth_yoy_pct",
-   "net_profit_growth_yoy_pct",
-   "operating_margin_pct",
-   "deal_wins_usd_bn",
-   "headcount",
-   "net_headcount_change",
-   "attrition_pct",
-   "dividend_per_share_inr",
-   "media_vertical revenue share and growth"
+   "Revenue amount in INR",
+   "Revenue amount in USD",
+   "Operating margin",
+   "Deal wins value",
+   "Headcount figures",
+   "Media vertical revenue share and growth"
   ],
   "unverified_dropped": [],
   "sources": [
    {
-    "title": "Mphasis Q2 Results: Revenue Growth Guidance Raised to Low Double Digits",
-    "link": "https://www.whalesbook.com/corporate-news/English/technology/Mphasis-Q2-Results-Revenue-Growth-Guidance-Raised-to-Low-Double-Digits/6af19270c6c6dccbb918e15d",
-    "source": "whalesbook.com",
-    "published": "2026-12-02T10:52:00+00:00",
+    "title": "Mphasis posts 19.6% growth in Q2 profit at Rs 561.1 crore",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTUFpdE9UWV9BNTBxbko5T05Ed1E2ZjVQd0c1V2otVVh5MTJkTnJveVM1cERSNHR0aWtSTHQ2QmxPZkxVMXNRdEkycHQ1V05USl9YdnpmME90T0RtRVZmbkxUQjlfbU9aT1NjbEpYRTY3Q2NIcHJUenlyVzE5eXdGX2NtSUxSSHRjMU04SHFRSkFhcVVoTlFHa05tTFZIQURLd1RaYmF2WUMtZkk4b191T1REX2NOTnQ3aWo5a2RzNWlGdHd6cm50di05OEfSAdIBQVVfeXFMTUZGZUttbjNOLVdsYkw5UnE4QkVyY2JmVFBxNDVBbWQxX2w3Tm1LT1ctaU83STdJVUxhZ0ZSYUZ0V08yeEdZRjFLdXJTc1JyaTlfNFY4VHRRTUFMV1dkclpXUkVjNzhCemJNUDEwYlk1UURzdTFLa1QxcnVmMVppX3Rtd004Sm9FY0piVHNwTmpoOXFEYVF4Slp2dkZta3RxUWpaZHJMU2NreWQtbGxjX3NOeVpSTVpZY3hJOUlQT05IZ042UnZTNTFrX2pXTm4zSUpR?oc=5",
+    "source": "The Economic Times",
+    "published": "2026-11-07T08:00:00+00:00",
     "official": false
    },
    {
@@ -977,16 +964,16 @@
     "official": false
    },
    {
-    "title": "Mphasis posts 19.6% growth in Q2 profit at Rs 561.1 crore",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTUFpdE9UWV9BNTBxbko5T05Ed1E2ZjVQd0c1V2otVVh5MTJkTnJveVM1cERSNHR0aWtSTHQ2QmxPZkxVMXNRdEkycHQ1V05USl9YdnpmME90T0RtRVZmbkxUQjlfbU9aT1NjbEpYRTY3Q2NIcHJUenlyVzE5eXdGX2NtSUxSSHRjMU04SHFRSkFhcVVoTlFHa05tTFZIQURLd1RaYmF2WUMtZkk4b191T1REX2NOTnQ3aWo5a2RzNWlGdHd6cm50di05OEfSAdIBQVVfeXFMTUZGZUttbjNOLVdsYkw5UnE4QkVyY2JmVFBxNDVBbWQxX2w3Tm1LT1ctaU83STdJVUxhZ0ZSYUZ0V08yeEdZRjFLdXJTc1JyaTlfNFY4VHRRTUFMV1dkclpXUkVjNzhCemJNUDEwYlk1UURzdTFLa1QxcnVmMVppX3Rtd004Sm9FY0piVHNwTmpoOXFEYVF4Slp2dkZta3RxUWpaZHJMU2NreWQtbGxjX3NOeVpSTVpZY3hJOUlQT05IZ042UnZTNTFrX2pXTm4zSUpR?oc=5",
-    "source": "The Economic Times",
-    "published": "2026-11-07T08:00:00+00:00",
+    "title": "Mphasis Q2 Results: Revenue Growth Guidance Raised to Low Double Digits",
+    "link": "https://www.whalesbook.com/corporate-news/English/technology/Mphasis-Q2-Results-Revenue-Growth-Guidance-Raised-to-Low-Double-Digits/6af19270c6c6dccbb918e15d",
+    "source": "whalesbook.com",
+    "published": "2026-12-02T10:52:00+00:00",
     "official": false
    }
   ],
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Mphasis",
-  "analysed_at": "2026-12-06T22:04:03+00:00"
+  "analysed_at": "2026-12-06T23:36:46+00:00"
  }
 }
