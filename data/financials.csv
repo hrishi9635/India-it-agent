@@ -9,19 +9,19 @@ Coforge,COFORGE.NS,2025-06-30,Q1 FY26,operating_income,411.6,Yahoo Finance
 Coforge,COFORGE.NS,2025-06-30,Q1 FY26,revenue,3704.4,Yahoo Finance
 Coforge,COFORGE.NS,2025-09-30,Q2 FY26,operating_income,587.0,Yahoo Finance
 Coforge,COFORGE.NS,2025-09-30,Q2 FY26,revenue,4016.4,Yahoo Finance
-Coforge,COFORGE.NS,2025-12-31,Q3 FY26,ebitda,596.5,Yahoo Finance
+Coforge,COFORGE.NS,2025-12-31,Q3 FY26,ebitda,744.1,Yahoo Finance
 Coforge,COFORGE.NS,2025-12-31,Q3 FY26,net_income,250.2,Yahoo Finance
 Coforge,COFORGE.NS,2025-12-31,Q3 FY26,operating_income,559.4,Yahoo Finance
 Coforge,COFORGE.NS,2025-12-31,Q3 FY26,revenue,4188.1,Yahoo Finance
-Coforge,COFORGE.NS,2026-03-31,Q4 FY26,ebitda,845.0,Yahoo Finance
+Coforge,COFORGE.NS,2026-03-31,Q4 FY26,ebitda,898.6,Yahoo Finance
 Coforge,COFORGE.NS,2026-03-31,Q4 FY26,net_income,612.3,Yahoo Finance
 Coforge,COFORGE.NS,2026-03-31,Q4 FY26,operating_income,736.8,Yahoo Finance
 Coforge,COFORGE.NS,2026-03-31,Q4 FY26,revenue,4450.4,Yahoo Finance
-Coforge,COFORGE.NS,2026-06-30,Q1 FY27,ebitda,1029.8,Yahoo Finance
+Coforge,COFORGE.NS,2026-06-30,Q1 FY27,ebitda,1084.8,Yahoo Finance
 Coforge,COFORGE.NS,2026-06-30,Q1 FY27,net_income,518.6,Yahoo Finance
 Coforge,COFORGE.NS,2026-06-30,Q1 FY27,operating_income,882.2,Yahoo Finance
 Coforge,COFORGE.NS,2026-06-30,Q1 FY27,revenue,5527.7,Yahoo Finance
-Coforge,COFORGE.NS,2026-09-30,Q2 FY27,ebitda,1191.9,Yahoo Finance
+Coforge,COFORGE.NS,2026-09-30,Q2 FY27,ebitda,1247.6,Yahoo Finance
 Coforge,COFORGE.NS,2026-09-30,Q2 FY27,net_income,588.1,NSE results filing (read by the agent)
 Coforge,COFORGE.NS,2026-09-30,Q2 FY27,operating_income,987.3,NSE results filing (read by the agent)
 Coforge,COFORGE.NS,2026-09-30,Q2 FY27,revenue,6170.8,NSE results filing (read by the agent)
@@ -42,7 +42,7 @@ HCLTech,HCLTECH.NS,2025-06-30,Q1 FY26,revenue,30349,HCLTech Q2 FY26 investor rel
 HCLTech,,2025-09-30,Q2 FY26,net_income,4235,HCLTech Q2 FY26 investor release
 HCLTech,HCLTECH.NS,2025-09-30,Q2 FY26,operating_income,5550,HCLTech Q2 FY26 investor release (EBIT 17.4% incl. 55 bps restructuring)
 HCLTech,,2025-09-30,Q2 FY26,revenue,31942,HCLTech Q2 FY26 investor release
-HCLTech,HCLTECH.NS,2025-12-31,Q3 FY26,ebitda,6841.0,Yahoo Finance (INR (label said USD; checked))
+HCLTech,HCLTECH.NS,2025-12-31,Q3 FY26,ebitda,7797.0,Yahoo Finance (INR (label said USD; checked))
 HCLTech,HCLTECH.NS,2025-12-31,Q3 FY26,net_income,4076,HCLTech Q4 FY26 investor release (reported; 4795 excluding labour-code charge)
 HCLTech,HCLTECH.NS,2025-12-31,Q3 FY26,operating_income,5329,HCLTech Q4 FY26 investor release (reported EBIT incl. Rs 956 cr labour-code charge; 6285 / 18.6% excluding it)
 HCLTech,HCLTECH.NS,2025-12-31,Q3 FY26,revenue,33872,HCLTech Q4 FY26 investor release
@@ -65,11 +65,11 @@ Infosys,INFY.NS,2025-06-30,Q1 FY26,ebitda,10980.55,Yahoo Finance (USD converted)
 Infosys,INFY.NS,2025-06-30,Q1 FY26,net_income,6923.82,Yahoo Finance (USD converted)
 Infosys,INFY.NS,2025-06-30,Q1 FY26,operating_income,8798.13,Yahoo Finance (USD converted)
 Infosys,INFY.NS,2025-06-30,Q1 FY26,revenue,42287.51,Yahoo Finance (USD converted)
-Infosys,INFY.NS,2025-09-30,Q2 FY26,ebitda,11448.83,Yahoo Finance (USD converted)
+Infosys,INFY.NS,2025-09-30,Q2 FY26,ebitda,11221.95,Yahoo Finance (USD converted)
 Infosys,INFY.NS,2025-09-30,Q2 FY26,net_income,7321.32,Yahoo Finance (USD converted)
 Infosys,INFY.NS,2025-09-30,Q2 FY26,operating_income,9293.45,Yahoo Finance (USD converted)
 Infosys,INFY.NS,2025-09-30,Q2 FY26,revenue,44294.41,Yahoo Finance (USD converted)
-Infosys,INFY.NS,2025-12-31,Q3 FY26,ebitda,10473.9,Yahoo Finance (USD converted)
+Infosys,INFY.NS,2025-12-31,Q3 FY26,ebitda,10206.71,Yahoo Finance (USD converted)
 Infosys,INFY.NS,2025-12-31,Q3 FY26,net_income,6653.06,Yahoo Finance (USD converted)
 Infosys,INFY.NS,2025-12-31,Q3 FY26,operating_income,8345.27,Yahoo Finance (USD converted)
 Infosys,INFY.NS,2025-12-31,Q3 FY26,revenue,45413.6,Yahoo Finance (USD converted)
@@ -77,11 +77,11 @@ Infosys,INFY.NS,2026-03-31,Q4 FY26,ebitda,12200.59,Yahoo Finance (USD converted)
 Infosys,INFY.NS,2026-03-31,Q4 FY26,net_income,8405.05,Yahoo Finance (USD converted)
 Infosys,INFY.NS,2026-03-31,Q4 FY26,operating_income,9648.89,Yahoo Finance (USD converted)
 Infosys,INFY.NS,2026-03-31,Q4 FY26,revenue,46095.17,Yahoo Finance (USD converted)
-Infosys,INFY.NS,2026-06-30,Q1 FY27,ebitda,12374.64,Yahoo Finance (USD converted)
+Infosys,INFY.NS,2026-06-30,Q1 FY27,ebitda,12137.94,Yahoo Finance (USD converted)
 Infosys,INFY.NS,2026-06-30,Q1 FY27,net_income,7754.27,Yahoo Finance (USD converted)
 Infosys,INFY.NS,2026-06-30,Q1 FY27,operating_income,10149.67,Yahoo Finance (USD converted)
 Infosys,INFY.NS,2026-06-30,Q1 FY27,revenue,48116.25,Yahoo Finance (USD converted)
-Infosys,INFY.NS,2026-09-30,Q2 FY27,ebitda,11164.3,Yahoo Finance (USD converted)
+Infosys,INFY.NS,2026-09-30,Q2 FY27,ebitda,11011.37,Yahoo Finance (USD converted)
 Infosys,INFY.NS,2026-09-30,Q2 FY27,net_income,7823,NSE results filing (read by the agent)
 Infosys,INFY.NS,2026-09-30,Q2 FY27,operating_income,10313.6,Yahoo Finance (USD converted)
 Infosys,INFY.NS,2026-09-30,Q2 FY27,revenue,49178.37,Yahoo Finance (USD converted)
@@ -93,19 +93,19 @@ LTM,LTM.NS,2025-06-30,Q1 FY26,ebitda,2041.5,Yahoo Finance
 LTM,LTM.NS,2025-06-30,Q1 FY26,net_income,1254.1,Yahoo Finance
 LTM,LTM.NS,2025-06-30,Q1 FY26,operating_income,1406.5,Yahoo Finance
 LTM,LTM.NS,2025-06-30,Q1 FY26,revenue,9840.6,Yahoo Finance
-LTM,LTM.NS,2025-12-31,Q3 FY26,ebitda,1639.6,Yahoo Finance
+LTM,LTM.NS,2025-12-31,Q3 FY26,ebitda,2229.9,Yahoo Finance
 LTM,LTM.NS,2025-12-31,Q3 FY26,net_income,970.6,Yahoo Finance
 LTM,LTM.NS,2025-12-31,Q3 FY26,operating_income,1737.1,Yahoo Finance
 LTM,LTM.NS,2025-12-31,Q3 FY26,revenue,10781.0,Yahoo Finance
-LTM,LTM.NS,2026-03-31,Q4 FY26,ebitda,2718.4,Yahoo Finance
+LTM,LTM.NS,2026-03-31,Q4 FY26,ebitda,2656.2,Yahoo Finance
 LTM,LTM.NS,2026-03-31,Q4 FY26,net_income,1392.3,Yahoo Finance
 LTM,LTM.NS,2026-03-31,Q4 FY26,operating_income,1709.4,Yahoo Finance
 LTM,LTM.NS,2026-03-31,Q4 FY26,revenue,11291.7,Yahoo Finance
-LTM,LTM.NS,2026-06-30,Q1 FY27,ebitda,2316.0,Yahoo Finance
+LTM,LTM.NS,2026-06-30,Q1 FY27,ebitda,2118.2,Yahoo Finance
 LTM,LTM.NS,2026-06-30,Q1 FY27,net_income,1466.3,Yahoo Finance
 LTM,LTM.NS,2026-06-30,Q1 FY27,operating_income,1799.3,Yahoo Finance
 LTM,LTM.NS,2026-06-30,Q1 FY27,revenue,11608.0,Yahoo Finance
-LTM,LTM.NS,2026-09-30,Q2 FY27,ebitda,2203.2,Yahoo Finance
+LTM,LTM.NS,2026-09-30,Q2 FY27,ebitda,2005.4,Yahoo Finance
 LTM,LTM.NS,2026-09-30,Q2 FY27,net_income,1379.9,NSE results filing (read by the agent)
 LTM,LTM.NS,2026-09-30,Q2 FY27,operating_income,1838.1,Yahoo Finance
 LTM,LTM.NS,2026-09-30,Q2 FY27,revenue,11808,NSE results filing (read by the agent)
@@ -117,7 +117,7 @@ Mphasis,MPHASIS.NS,2025-06-30,Q1 FY26,ebitda,783.82,Yahoo Finance
 Mphasis,MPHASIS.NS,2025-06-30,Q1 FY26,net_income,441.7,Yahoo Finance
 Mphasis,MPHASIS.NS,2025-06-30,Q1 FY26,operating_income,570.95,Yahoo Finance
 Mphasis,MPHASIS.NS,2025-06-30,Q1 FY26,revenue,3732.49,Yahoo Finance
-Mphasis,MPHASIS.NS,2025-12-31,Q3 FY26,ebitda,777.07,Yahoo Finance
+Mphasis,MPHASIS.NS,2025-12-31,Q3 FY26,ebitda,812.55,Yahoo Finance
 Mphasis,MPHASIS.NS,2025-12-31,Q3 FY26,net_income,442.19,Yahoo Finance
 Mphasis,MPHASIS.NS,2025-12-31,Q3 FY26,operating_income,608.83,Yahoo Finance
 Mphasis,MPHASIS.NS,2025-12-31,Q3 FY26,revenue,4002.58,Yahoo Finance
@@ -165,7 +165,7 @@ Persistent,PERSISTENT.NS,2025-06-30,Q1 FY26,ebitda,666.25,Yahoo Finance
 Persistent,PERSISTENT.NS,2025-06-30,Q1 FY26,net_income,424.94,Yahoo Finance
 Persistent,PERSISTENT.NS,2025-06-30,Q1 FY26,operating_income,517.81,Yahoo Finance
 Persistent,PERSISTENT.NS,2025-06-30,Q1 FY26,revenue,3333.59,Yahoo Finance
-Persistent,PERSISTENT.NS,2025-12-31,Q3 FY26,ebitda,684.54,Yahoo Finance
+Persistent,PERSISTENT.NS,2025-12-31,Q3 FY26,ebitda,773.56,Yahoo Finance
 Persistent,PERSISTENT.NS,2025-12-31,Q3 FY26,net_income,439.45,Yahoo Finance
 Persistent,PERSISTENT.NS,2025-12-31,Q3 FY26,operating_income,632.49,Yahoo Finance
 Persistent,PERSISTENT.NS,2025-12-31,Q3 FY26,revenue,3778.2,Yahoo Finance
@@ -185,11 +185,11 @@ TCS,TCS.NS,2025-03-31,Q4 FY25,ebitda,18008.0,Yahoo Finance
 TCS,TCS.NS,2025-03-31,Q4 FY25,net_income,12224.0,Yahoo Finance
 TCS,TCS.NS,2025-03-31,Q4 FY25,operating_income,15601.0,Yahoo Finance
 TCS,TCS.NS,2025-03-31,Q4 FY25,revenue,64479.0,Yahoo Finance
-TCS,TCS.NS,2025-06-30,Q1 FY26,ebitda,18535.0,Yahoo Finance
+TCS,TCS.NS,2025-06-30,Q1 FY26,ebitda,18413.0,Yahoo Finance
 TCS,TCS.NS,2025-06-30,Q1 FY26,net_income,12760.0,Yahoo Finance
 TCS,TCS.NS,2025-06-30,Q1 FY26,operating_income,15539.0,Yahoo Finance
 TCS,TCS.NS,2025-06-30,Q1 FY26,revenue,63437.0,Yahoo Finance
-TCS,TCS.NS,2025-12-31,Q3 FY26,ebitda,15996.0,Yahoo Finance
+TCS,TCS.NS,2025-12-31,Q3 FY26,ebitda,19160.0,Yahoo Finance
 TCS,TCS.NS,2025-12-31,Q3 FY26,net_income,10657.0,Yahoo Finance
 TCS,TCS.NS,2025-12-31,Q3 FY26,operating_income,16926.0,Yahoo Finance
 TCS,TCS.NS,2025-12-31,Q3 FY26,revenue,67087.0,Yahoo Finance
@@ -197,7 +197,7 @@ TCS,TCS.NS,2026-03-31,Q4 FY26,ebitda,20033.0,Yahoo Finance
 TCS,TCS.NS,2026-03-31,Q4 FY26,net_income,13718.0,Yahoo Finance
 TCS,TCS.NS,2026-03-31,Q4 FY26,operating_income,17870.0,Yahoo Finance
 TCS,TCS.NS,2026-03-31,Q4 FY26,revenue,70698.0,Yahoo Finance
-TCS,TCS.NS,2026-06-30,Q1 FY27,ebitda,19456.0,Yahoo Finance
+TCS,TCS.NS,2026-06-30,Q1 FY27,ebitda,20032.0,Yahoo Finance
 TCS,TCS.NS,2026-06-30,Q1 FY27,net_income,13349.0,Yahoo Finance
 TCS,TCS.NS,2026-06-30,Q1 FY27,operating_income,17401.0,Yahoo Finance
 TCS,TCS.NS,2026-06-30,Q1 FY27,revenue,72275.0,Yahoo Finance
@@ -213,7 +213,7 @@ Tech Mahindra,TECHM.NS,2025-06-30,Q1 FY26,ebitda,2154.0,Yahoo Finance
 Tech Mahindra,TECHM.NS,2025-06-30,Q1 FY26,net_income,1140.6,Yahoo Finance
 Tech Mahindra,TECHM.NS,2025-06-30,Q1 FY26,operating_income,1477.1,Yahoo Finance
 Tech Mahindra,TECHM.NS,2025-06-30,Q1 FY26,revenue,13351.2,Yahoo Finance
-Tech Mahindra,TECHM.NS,2025-12-31,Q3 FY26,ebitda,2072.4,Yahoo Finance
+Tech Mahindra,TECHM.NS,2025-12-31,Q3 FY26,ebitda,2344.8,Yahoo Finance
 Tech Mahindra,TECHM.NS,2025-12-31,Q3 FY26,net_income,1122.0,Yahoo Finance
 Tech Mahindra,TECHM.NS,2025-12-31,Q3 FY26,operating_income,1891.9,Yahoo Finance
 Tech Mahindra,TECHM.NS,2025-12-31,Q3 FY26,revenue,14393.2,Yahoo Finance
@@ -236,23 +236,23 @@ Wipro,WIPRO.NS,2025-06-30,Q1 FY26,ebitda,5170.1,Yahoo Finance
 Wipro,WIPRO.NS,2025-06-30,Q1 FY26,net_income,3330.4,Yahoo Finance
 Wipro,WIPRO.NS,2025-06-30,Q1 FY26,operating_income,3554.2,Yahoo Finance
 Wipro,WIPRO.NS,2025-06-30,Q1 FY26,revenue,22134.6,Yahoo Finance
-Wipro,WIPRO.NS,2025-09-30,Q2 FY26,ebitda,5168.1,Yahoo Finance
+Wipro,WIPRO.NS,2025-09-30,Q2 FY26,ebitda,4966.6,Yahoo Finance
 Wipro,WIPRO.NS,2025-09-30,Q2 FY26,net_income,3246.2,Yahoo Finance
 Wipro,WIPRO.NS,2025-09-30,Q2 FY26,operating_income,3727.1,Yahoo Finance
 Wipro,WIPRO.NS,2025-09-30,Q2 FY26,revenue,22697.3,Yahoo Finance
-Wipro,WIPRO.NS,2025-12-31,Q3 FY26,ebitda,5125.1,Yahoo Finance
+Wipro,WIPRO.NS,2025-12-31,Q3 FY26,ebitda,4808.7,Yahoo Finance
 Wipro,WIPRO.NS,2025-12-31,Q3 FY26,net_income,3119.0,Yahoo Finance
 Wipro,WIPRO.NS,2025-12-31,Q3 FY26,operating_income,3494.7,Yahoo Finance
 Wipro,WIPRO.NS,2025-12-31,Q3 FY26,revenue,23555.8,Yahoo Finance
-Wipro,WIPRO.NS,2026-03-31,Q4 FY26,ebitda,5580.5,Yahoo Finance
+Wipro,WIPRO.NS,2026-03-31,Q4 FY26,ebitda,5400.7,Yahoo Finance
 Wipro,WIPRO.NS,2026-03-31,Q4 FY26,net_income,3501.8,Yahoo Finance
 Wipro,WIPRO.NS,2026-03-31,Q4 FY26,operating_income,4136.6,Yahoo Finance
 Wipro,WIPRO.NS,2026-03-31,Q4 FY26,revenue,24236.3,Yahoo Finance
-Wipro,WIPRO.NS,2026-06-30,Q1 FY27,ebitda,5383.5,Yahoo Finance
+Wipro,WIPRO.NS,2026-06-30,Q1 FY27,ebitda,5083.8,Yahoo Finance
 Wipro,WIPRO.NS,2026-06-30,Q1 FY27,net_income,3352.0,Yahoo Finance
 Wipro,WIPRO.NS,2026-06-30,Q1 FY27,operating_income,3842.7,Yahoo Finance
 Wipro,WIPRO.NS,2026-06-30,Q1 FY27,revenue,24478.6,Yahoo Finance
-Wipro,WIPRO.NS,2026-09-30,Q2 FY27,ebitda,5377.2,Yahoo Finance
+Wipro,WIPRO.NS,2026-09-30,Q2 FY27,ebitda,5249.0,Yahoo Finance
 Wipro,WIPRO.NS,2026-09-30,Q2 FY27,net_income,3200,NSE results filing (read by the agent)
 Wipro,WIPRO.NS,2026-09-30,Q2 FY27,operating_income,3999.0,Yahoo Finance
 Wipro,WIPRO.NS,2026-09-30,Q2 FY27,revenue,24752.7,Yahoo Finance

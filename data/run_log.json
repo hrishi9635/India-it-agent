@@ -1,5 +1,18 @@
 [
  {
+  "started": "2026-12-07T21:55:40+00:00",
+  "quarter": "Q2 FY27",
+  "steps": [
+   "market data for 10/10 companies",
+   "news updated",
+   "exchange filings checked; results filed: TCS, Infosys, HCLTech, Wipro, LTM, Tech Mahindra, OFSS, Coforge",
+   "AI analysed: Persistent, Mphasis"
+  ],
+  "errors": [],
+  "finished": "2026-12-07T21:59:40+00:00",
+  "ai_calls": 5
+ },
+ {
   "started": "2026-12-06T23:33:14+00:00",
   "quarter": "Q2 FY27",
   "steps": [
@@ -408,18 +421,5 @@
   "errors": [],
   "finished": "2026-11-28T22:59:37+00:00",
   "ai_calls": 5
- },
- {
-  "started": "2026-11-28T21:50:20+00:00",
-  "quarter": "Q2 FY27",
-  "steps": [
-   "market data for 10/10 companies",
-   "news updated",
-   "exchange filings checked; results filed: TCS, Infosys, HCLTech, Wipro, LTM, Tech Mahindra, OFSS, Coforge",
-   "AI analysed: Persistent, Mphasis"
-  ],
-  "errors": [],
-  "finished": "2026-11-28T21:53:50+00:00",
-  "ai_calls": 4
  }
 ]
