@@ -826,7 +826,7 @@
  "Persistent": {
   "results_found": false,
   "results_date": null,
-  "headline": "Persistent Systems has not released its Q2 FY27 actual results in the available sources",
+  "headline": null,
   "metrics": {
    "revenue_inr_cr": null,
    "revenue_usd_m": null,
@@ -859,35 +859,37 @@
   "ai_signals": null,
   "management_view": null,
   "sentiment": "Neutral",
-  "sentiment_reason": "No actual results data available",
+  "sentiment_reason": "No actual results data available in the provided sources.",
   "missing": [
-   "revenue",
-   "net profit",
-   "operating margin",
-   "growth rates",
+   "revenue_inr_cr",
+   "revenue_usd_m",
+   "revenue_growth_yoy_pct",
+   "cc_growth_qoq_pct",
+   "cc_growth_yoy_pct",
+   "net_profit_inr_cr",
+   "net_profit_growth_yoy_pct",
+   "operating_margin_pct",
+   "deal_wins_usd_bn",
    "headcount",
-   "dividend",
-   "guidance details"
+   "net_headcount_change",
+   "attrition_pct",
+   "dividend_per_share_inr",
+   "guidance",
+   "highlights",
+   "risks",
+   "media_vertical details"
   ],
   "unverified_dropped": [],
-  "sources": [
-   {
-    "title": "Persistent Systems Q2 FY27: Date and Outlook",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWjRGQXFBd0RpY2ZGVXZXSVdIaXVjS3JvNjMwZndLVDFTVmw2WHBGcUFyRkZKYVlxTUtIVE80Y3JsQVZwUElQMWN3ZUxfRU1Td1UyQ3V1THBYbVFmUHlPSWNBX3pVeHd3RlVYdE13UkpWdTd1REJXdkVFREhBazcwSVdUeGxuVXo0Qmt0bU5B?oc=5",
-    "source": "Univest",
-    "published": "2026-11-21T08:00:00+00:00",
-    "official": false
-   }
-  ],
+  "sources": [],
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Persistent",
-  "analysed_at": "2026-12-07T21:58:18+00:00"
+  "analysed_at": "2026-12-08T01:15:00+00:00"
  },
  "Mphasis": {
   "results_found": false,
   "results_date": "2026-12-02",
-  "headline": "Mphasis posted its strongest sequential growth in three years and raised FY27 revenue guidance to low double digits",
+  "headline": "Mphasis raises FY27 revenue guidance after reporting its strongest sequential Q2 growth in three years",
   "metrics": {
    "revenue_inr_cr": null,
    "revenue_usd_m": null,
@@ -897,24 +899,24 @@
    "net_profit_inr_cr": null,
    "net_profit_growth_yoy_pct": null,
    "operating_margin_pct": null,
-   "deal_wins_usd_bn": 0.466,
+   "deal_wins_usd_bn": null,
    "headcount": null,
    "net_headcount_change": null,
    "attrition_pct": null,
    "dividend_per_share_inr": null
   },
-  "guidance": "FY27 revenue growth guidance raised to low double digits",
+  "guidance": "Revenue growth guidance for FY27 raised to low double digits",
   "guidance_change": "raised",
   "highlights": [
-   "Revenue grew 3.5% sequentially (direct revenue)",
+   "Sequential revenue grew 3.5%",
    "EPS rose 14.6% sequentially to INR 29.4",
-   "New TCV of $466 million in Q2, 71% AI‑led",
-   "Trailing‑twelve‑month backlog reached $1.8 billion",
+   "New Q2 contract value $466 million",
+   "Backlog reached $1.8 billion",
    "Management reaffirmed EBIT margin target band of 14.7%"
   ],
   "risks": [
-   "Normalization of free cash flow remains uncertain",
-   "Margin expansion may be deprioritized in favor of AI investments"
+   "Margin expansion remains limited",
+   "Cash‑flow conversion timing uncertain"
   ],
   "verticals": [],
   "media_vertical": {
@@ -926,18 +928,24 @@
    "commentary": null
   },
   "megep_mentions": [],
-  "ai_signals": "71% of the record‑high pipeline is AI‑led and AI deals are driving growth",
-  "management_view": "Management is confident about sustained growth, prompting an upgrade to FY27 revenue guidance",
+  "ai_signals": "71% of pipeline deals are AI‑led and AI is a focus of the new Tria platform",
+  "management_view": "Management is confident about AI‑driven growth and has upgraded FY27 revenue guidance",
   "sentiment": "Positive",
-  "sentiment_reason": "Strong sequential growth, higher EPS and upgraded guidance",
+  "sentiment_reason": "Strong sequential growth and upgraded guidance offset margin concerns",
   "missing": [
-   "Revenue (INR crore and USD million)",
-   "Revenue YoY growth",
-   "Net profit and its YoY growth",
-   "Operating margin",
-   "Headcount and attrition",
-   "Dividend per share",
-   "Media vertical revenue share and growth"
+   "revenue_inr_cr",
+   "revenue_usd_m",
+   "revenue_growth_yoy_pct",
+   "cc_growth_yoy_pct",
+   "net_profit_inr_cr",
+   "net_profit_growth_yoy_pct",
+   "operating_margin_pct",
+   "deal_wins_usd_bn",
+   "headcount",
+   "net_headcount_change",
+   "attrition_pct",
+   "dividend_per_share_inr",
+   "media_vertical revenue share and growth"
   ],
   "unverified_dropped": [],
   "sources": [
@@ -952,6 +960,6 @@
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Mphasis",
-  "analysed_at": "2026-12-07T21:59:13+00:00"
+  "analysed_at": "2026-12-08T01:15:53+00:00"
  }
 }
