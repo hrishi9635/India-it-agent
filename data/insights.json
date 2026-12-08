@@ -826,7 +826,7 @@
  "Persistent": {
   "results_found": false,
   "results_date": null,
-  "headline": null,
+  "headline": "Persistent Systems has not released its Q2 FY27 actual results in the available sources",
   "metrics": {
    "revenue_inr_cr": null,
    "revenue_usd_m": null,
@@ -859,7 +859,7 @@
   "ai_signals": null,
   "management_view": null,
   "sentiment": "Neutral",
-  "sentiment_reason": "No actual results data available in the provided sources.",
+  "sentiment_reason": "No actual results were reported, so no sentiment can be derived",
   "missing": [
    "revenue_inr_cr",
    "revenue_usd_m",
@@ -875,16 +875,22 @@
    "attrition_pct",
    "dividend_per_share_inr",
    "guidance",
-   "highlights",
-   "risks",
    "media_vertical details"
   ],
   "unverified_dropped": [],
-  "sources": [],
+  "sources": [
+   {
+    "title": "Persistent Systems Q2 FY27: Date and Outlook",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWjRGQXFBd0RpY2ZGVXZXSVdIaXVjS3JvNjMwZndLVDFTVmw2WHBGcUFyRkZKYVlxTUtIVE80Y3JsQVZwUElQMWN3ZUxfRU1Td1UyQ3V1THBYbVFmUHlPSWNBX3pVeHd3RlVYdE13UkpWdTd1REJXdkVFREhBazcwSVdUeGxuVXo0Qmt0bU5B?oc=5",
+    "source": "Univest",
+    "published": "2026-11-21T08:00:00+00:00",
+    "official": false
+   }
+  ],
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Persistent",
-  "analysed_at": "2026-12-08T01:15:00+00:00"
+  "analysed_at": "2026-12-08T03:44:57+00:00"
  },
  "Mphasis": {
   "results_found": false,
@@ -894,7 +900,7 @@
    "revenue_inr_cr": null,
    "revenue_usd_m": null,
    "revenue_growth_yoy_pct": null,
-   "cc_growth_qoq_pct": 3.5,
+   "cc_growth_qoq_pct": null,
    "cc_growth_yoy_pct": null,
    "net_profit_inr_cr": null,
    "net_profit_growth_yoy_pct": null,
@@ -905,17 +911,17 @@
    "attrition_pct": null,
    "dividend_per_share_inr": null
   },
-  "guidance": "Revenue growth guidance for FY27 raised to low double digits",
+  "guidance": "Revenue growth guidance for FY27 lifted to low double‑digit range",
   "guidance_change": "raised",
   "highlights": [
-   "Sequential revenue grew 3.5%",
-   "EPS rose 14.6% sequentially to INR 29.4",
-   "New Q2 contract value $466 million",
-   "Backlog reached $1.8 billion",
-   "Management reaffirmed EBIT margin target band of 14.7%"
+   "Q2 sequential growth was the strongest in three years",
+   "Direct revenue rose 3.5% sequentially",
+   "71% of the record‑high pipeline is AI‑led",
+   "New Q2 total contract value (TCV) of $466 million",
+   "EPS rose 14.6% sequentially to INR 29.4"
   ],
   "risks": [
-   "Margin expansion remains limited",
+   "Margin expansion remains limited as focus stays on AI pipeline",
    "Cash‑flow conversion timing uncertain"
   ],
   "verticals": [],
@@ -928,14 +934,15 @@
    "commentary": null
   },
   "megep_mentions": [],
-  "ai_signals": "71% of pipeline deals are AI‑led and AI is a focus of the new Tria platform",
-  "management_view": "Management is confident about AI‑driven growth and has upgraded FY27 revenue guidance",
+  "ai_signals": "Management highlighted that 71% of the pipeline is AI‑led and that AI‑driven deals are driving growth",
+  "management_view": "Management is confident that the AI‑led Tria platform will sustain growth, prompting an upgrade to FY27 revenue guidance",
   "sentiment": "Positive",
-  "sentiment_reason": "Strong sequential growth and upgraded guidance offset margin concerns",
+  "sentiment_reason": "Guidance upgrade and strong sequential performance signal confidence",
   "missing": [
    "revenue_inr_cr",
    "revenue_usd_m",
    "revenue_growth_yoy_pct",
+   "cc_growth_qoq_pct",
    "cc_growth_yoy_pct",
    "net_profit_inr_cr",
    "net_profit_growth_yoy_pct",
@@ -960,6 +967,6 @@
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Mphasis",
-  "analysed_at": "2026-12-08T01:15:53+00:00"
+  "analysed_at": "2026-12-08T03:45:27+00:00"
  }
 }
