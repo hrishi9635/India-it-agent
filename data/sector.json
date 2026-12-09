@@ -1,93 +1,88 @@
 {
- "headline": "Indian IT services posted solid top‑line growth with mixed profit trends in Q2 FY27.",
- "summary": "Revenue rose across the board, led by Coforge's 53.6% YoY surge and strong AI‑driven gains at HCLTech and TCS. Profit growth was uneven; HCLTech posted a 21% jump while Infosys and Wipro saw modest or declining earnings. Guidance remained cautious, with Infosys trimming FY27 growth targets and HCLTech introducing a modest 2.5‑4% outlook. AI revenue contributions were highlighted by several firms but remained undisclosed in many cases.",
+ "headline": "Quarterly growth was mixed, with a few firms posting strong top‑line gains while others saw modest or slowing performance.",
+ "summary": "Coforge led the pack with 53.6% YoY revenue growth and raised its EBIT margin guidance. Mid‑market players LTM and Tech Mahindra delivered double‑digit growth. Infosys trimmed its FY27 revenue outlook to 1‑2% and posted only 1.5% YoY revenue growth. AI‑related revenue accelerated across the sector, but profit momentum varied.",
  "themes": [
   {
-   "title": "AI‑enabled services gaining traction",
-   "detail": "Infosys, HCLTech and TCS all cited AI revenue growth or AI‑native units, driving deal wins and margin expansion.",
+   "title": "AI‑driven revenue acceleration",
+   "detail": "Several firms highlighted double‑digit AI revenue growth, underpinning profit gains and new deal wins.",
    "companies": [
     "Infosys",
+    "LTM",
     "HCLTech",
-    "TCS"
+    "TCS",
+    "Mphasis"
    ]
   },
   {
-   "title": "Revenue growth divergence",
-   "detail": "Coforge posted the highest YoY growth at 53.6%, while mature players like Infosys and Wipro grew under 12%.",
+   "title": "Margin and guidance pressure",
+   "detail": "Infosys cut its FY27 revenue guidance, while others maintained or raised guidance amid higher operating costs.",
+   "companies": [
+    "Infosys",
+    "Coforge",
+    "HCLTech"
+   ]
+  },
+  {
+   "title": "Mid‑market expansion",
+   "detail": "Coforge, LTM and Tech Mahindra posted strong YoY growth, reflecting success in the mid‑size enterprise segment.",
    "companies": [
     "Coforge",
-    "Infosys",
-    "Wipro"
+    "LTM",
+    "Tech Mahindra"
    ]
   }
  ],
  "leaders": [
   {
    "company": "Coforge",
-   "why": "53.6% YoY revenue growth and raised EBIT margin guidance to 16%"
-  },
-  {
-   "company": "HCLTech",
-   "why": "21% YoY profit rise, strong AI revenue and solid operating margin"
-  },
-  {
-   "company": "TCS",
-   "why": "Consistent double‑digit revenue growth and 10% AI revenue share"
+   "why": "53.6% YoY revenue growth and raised FY27 EBIT margin guidance to 16%."
   }
  ],
  "laggards": [
   {
    "company": "Infosys",
-   "why": "Revenue growth slowed to 1.5% YoY and profit rose only 6%"
-  },
-  {
-   "company": "Wipro",
-   "why": "Profit fell 1.9% YoY despite 9.1% revenue growth"
-  },
-  {
-   "company": "OFSS",
-   "why": "Revenue growth slowed to 7% YoY and margin pressure evident"
+   "why": "Revenue grew only 1.5% YoY and FY27 guidance was cut to a 1‑2% range."
   }
  ],
  "domain_outlook": [
   {
    "domain": "Media & broadcasting",
    "signal": "Not enough data",
-   "note": "No company referenced this sector."
+   "note": "No company mentioned this sector."
   },
   {
    "domain": "Entertainment & streaming",
    "signal": "Not enough data",
-   "note": "No company referenced this sector."
+   "note": "No company mentioned this sector."
   },
   {
    "domain": "Gaming",
    "signal": "Not enough data",
-   "note": "No company referenced this sector."
+   "note": "No company mentioned this sector."
   },
   {
    "domain": "Education",
    "signal": "Not enough data",
-   "note": "No company referenced this sector."
+   "note": "No company mentioned this sector."
   },
   {
    "domain": "Publishing",
    "signal": "Not enough data",
-   "note": "No company referenced this sector."
+   "note": "No company mentioned this sector."
   },
   {
    "domain": "Telecom",
    "signal": "Not enough data",
-   "note": "No company referenced this sector."
+   "note": "No company mentioned this sector."
   }
  ],
  "watch_next": [
-  "Whether Infosys restores higher revenue growth guidance",
-  "AI revenue breakdowns from TCS and Infosys",
-  "Profit margin trends at HCLTech and Coforge",
-  "Deal win volumes and sizes in Q3 FY27",
-  "Impact of attrition on headcount and delivery capacity"
+  "AI revenue share and its impact on margins",
+  "Whether Infosys restores its revenue guidance",
+  "Sustaining mid‑market growth at Coforge and LTM",
+  "Mphasis pipeline composition and guidance lift",
+  "Q3 constant‑currency revenue trends across the majors"
  ],
  "quarter": "Q2 FY27",
- "written_at": "2026-12-09T02:55:59+00:00"
+ "written_at": "2026-12-09T23:32:48+00:00"
 }
