@@ -859,7 +859,7 @@
   "ai_signals": null,
   "management_view": null,
   "sentiment": "Neutral",
-  "sentiment_reason": "No actual results were reported in the sources",
+  "sentiment_reason": "No results data available to assess sentiment",
   "missing": [
    "revenue_inr_cr",
    "revenue_usd_m",
@@ -875,6 +875,8 @@
    "attrition_pct",
    "dividend_per_share_inr",
    "guidance",
+   "highlights",
+   "risks",
    "media_vertical details"
   ],
   "unverified_dropped": [],
@@ -890,12 +892,12 @@
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Persistent",
-  "analysed_at": "2026-12-10T02:23:26+00:00"
+  "analysed_at": "2026-12-10T05:13:22+00:00"
  },
  "Mphasis": {
   "results_found": false,
-  "results_date": "2026-12-02",
-  "headline": "Mphasis raises FY27 revenue guidance after posting its strongest sequential Q2 growth in three years",
+  "results_date": null,
+  "headline": "Mphasis Q2 FY27 results have not been released yet",
   "metrics": {
    "revenue_inr_cr": null,
    "revenue_usd_m": null,
@@ -905,26 +907,16 @@
    "net_profit_inr_cr": null,
    "net_profit_growth_yoy_pct": null,
    "operating_margin_pct": null,
-   "deal_wins_usd_bn": 0.466,
+   "deal_wins_usd_bn": null,
    "headcount": null,
    "net_headcount_change": null,
    "attrition_pct": null,
    "dividend_per_share_inr": null
   },
-  "guidance": "Revenue growth guidance for FY27 lifted to low double‑digit range",
-  "guidance_change": "raised",
-  "highlights": [
-   "Strongest sequential growth in three years",
-   "EPS rose 14.6% sequentially to INR 29.4",
-   "Guidance raised to low‑double‑digit revenue growth for FY27",
-   "$466 million of new Q2 TCV added to pipeline",
-   "71% of pipeline now AI‑led"
-  ],
-  "risks": [
-   "Margin expansion remains a focus, potentially limiting near‑term profit upside",
-   "Cash‑flow conversion timing under investor scrutiny",
-   "Macro‑economic uncertainty could affect deal cycles"
-  ],
+  "guidance": null,
+  "guidance_change": "none",
+  "highlights": [],
+  "risks": [],
   "verticals": [],
   "media_vertical": {
    "name": "Technology, Media & Telecom",
@@ -935,39 +927,25 @@
    "commentary": null
   },
   "megep_mentions": [],
-  "ai_signals": "Management highlighted that 71% of the record‑high pipeline is AI‑led and that AI‑driven deals are driving growth",
-  "management_view": "Management is confident that the AI‑led Tria platform will sustain growth, prompting an upgrade to FY27 guidance",
-  "sentiment": "Positive",
-  "sentiment_reason": "Results beat expectations and guidance was upgraded",
+  "ai_signals": null,
+  "management_view": null,
+  "sentiment": "Neutral",
+  "sentiment_reason": "No results data available yet",
   "missing": [
-   "revenue_inr_cr",
-   "revenue_usd_m",
-   "revenue_growth_yoy_pct",
-   "cc_growth_qoq_pct",
-   "cc_growth_yoy_pct",
-   "net_profit_inr_cr",
-   "net_profit_growth_yoy_pct",
-   "operating_margin_pct",
+   "revenue",
+   "net profit",
+   "operating margin",
+   "growth rates",
    "headcount",
-   "net_headcount_change",
-   "attrition_pct",
-   "dividend_per_share_inr",
-   "media_vertical revenue_share_pct",
-   "media_vertical growth metrics"
+   "dividend",
+   "guidance",
+   "media vertical share and growth"
   ],
   "unverified_dropped": [],
-  "sources": [
-   {
-    "title": "Mphasis Q2 Results: Revenue Growth Guidance Raised to Low Double Digits",
-    "link": "https://www.whalesbook.com/corporate-news/English/technology/Mphasis-Q2-Results-Revenue-Growth-Guidance-Raised-to-Low-Double-Digits/6af19270c6c6dccbb918e15d",
-    "source": "whalesbook.com",
-    "published": "2026-12-02T10:52:00+00:00",
-    "official": false
-   }
-  ],
+  "sources": [],
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Mphasis",
-  "analysed_at": "2026-12-10T02:24:23+00:00"
+  "analysed_at": "2026-12-10T05:14:16+00:00"
  }
 }
