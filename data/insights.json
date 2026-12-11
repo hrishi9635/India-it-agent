@@ -826,7 +826,7 @@
  "Persistent": {
   "results_found": false,
   "results_date": null,
-  "headline": null,
+  "headline": "Persistent Systems has not released its Q2 FY27 financial results in the available sources",
   "metrics": {
    "revenue_inr_cr": null,
    "revenue_usd_m": null,
@@ -859,7 +859,7 @@
   "ai_signals": null,
   "management_view": null,
   "sentiment": "Neutral",
-  "sentiment_reason": "No actual Q2 FY27 results were reported in the provided sources.",
+  "sentiment_reason": "No actual results were reported in the sources",
   "missing": [
    "revenue_inr_cr",
    "revenue_usd_m",
@@ -875,21 +875,27 @@
    "attrition_pct",
    "dividend_per_share_inr",
    "guidance",
-   "media_vertical revenue_share_pct",
-   "media_vertical growth_qoq_pct",
-   "media_vertical growth_yoy_pct"
+   "media_vertical details"
   ],
   "unverified_dropped": [],
-  "sources": [],
+  "sources": [
+   {
+    "title": "Persistent Systems Q2 FY27: Date and Outlook",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWjRGQXFBd0RpY2ZGVXZXSVdIaXVjS3JvNjMwZndLVDFTVmw2WHBGcUFyRkZKYVlxTUtIVE80Y3JsQVZwUElQMWN3ZUxfRU1Td1UyQ3V1THBYbVFmUHlPSWNBX3pVeHd3RlVYdE13UkpWdTd1REJXdkVFREhBazcwSVdUeGxuVXo0Qmt0bU5B?oc=5",
+    "source": "Univest",
+    "published": "2026-11-21T08:00:00+00:00",
+    "official": false
+   }
+  ],
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Persistent",
-  "analysed_at": "2026-12-10T07:06:57+00:00"
+  "analysed_at": "2026-12-11T01:38:48+00:00"
  },
  "Mphasis": {
   "results_found": false,
   "results_date": null,
-  "headline": "Mphasis Q2 FY27 results have not been released yet",
+  "headline": "Mphasis Q2 FY27 results have not been disclosed in the available sources",
   "metrics": {
    "revenue_inr_cr": null,
    "revenue_usd_m": null,
@@ -922,22 +928,29 @@
   "ai_signals": null,
   "management_view": null,
   "sentiment": "Neutral",
-  "sentiment_reason": "No results data available yet",
+  "sentiment_reason": "No actual results data were provided",
   "missing": [
-   "revenue",
-   "net profit",
-   "operating margin",
-   "growth rates",
+   "revenue_inr_cr",
+   "revenue_usd_m",
+   "revenue_growth_yoy_pct",
+   "net_profit_inr_cr",
+   "operating_margin_pct",
    "headcount",
-   "dividend",
-   "guidance",
-   "media vertical share and growth"
+   "media_vertical revenue share and growth"
   ],
   "unverified_dropped": [],
-  "sources": [],
+  "sources": [
+   {
+    "title": "Mphasis’ Revenue Grows 11% YoY, but Is Its Growth Still Too Dependent on Banking and Financial Services?",
+    "link": "https://tradebrains.in/indian-markets/mphasis-revenue-grows-11-yoy-but-is-its-growth-still-too-dependent-on-banking-and-financial-services-12789683",
+    "source": "tradebrains.in",
+    "published": "2026-11-14T19:31:00+00:00",
+    "official": false
+   }
+  ],
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Mphasis",
-  "analysed_at": "2026-12-10T05:14:16+00:00"
+  "analysed_at": "2026-12-11T01:39:41+00:00"
  }
 }
