@@ -826,7 +826,7 @@
  "Persistent": {
   "results_found": false,
   "results_date": null,
-  "headline": "Persistent Systems has not released its Q2 FY27 financial results in the available sources",
+  "headline": "Persistent Systems has not released its Q2 FY27 actual results in the available sources",
   "metrics": {
    "revenue_inr_cr": null,
    "revenue_usd_m": null,
@@ -859,23 +859,15 @@
   "ai_signals": null,
   "management_view": null,
   "sentiment": "Neutral",
-  "sentiment_reason": "No actual results were reported in the sources",
+  "sentiment_reason": "No actual results data available",
   "missing": [
-   "revenue_inr_cr",
-   "revenue_usd_m",
-   "revenue_growth_yoy_pct",
-   "cc_growth_qoq_pct",
-   "cc_growth_yoy_pct",
-   "net_profit_inr_cr",
-   "net_profit_growth_yoy_pct",
-   "operating_margin_pct",
-   "deal_wins_usd_bn",
+   "revenue",
+   "net profit",
+   "operating margin",
    "headcount",
-   "net_headcount_change",
-   "attrition_pct",
-   "dividend_per_share_inr",
-   "guidance",
-   "media_vertical details"
+   "dividend",
+   "media vertical share and growth",
+   "guidance details"
   ],
   "unverified_dropped": [],
   "sources": [
@@ -890,12 +882,12 @@
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Persistent",
-  "analysed_at": "2026-12-11T01:38:48+00:00"
+  "analysed_at": "2026-12-11T05:16:35+00:00"
  },
  "Mphasis": {
   "results_found": false,
   "results_date": null,
-  "headline": "Mphasis Q2 FY27 results have not been disclosed in the available sources",
+  "headline": "Mphasis Q2 FY27 results have not been announced yet",
   "metrics": {
    "revenue_inr_cr": null,
    "revenue_usd_m": null,
@@ -928,15 +920,13 @@
   "ai_signals": null,
   "management_view": null,
   "sentiment": "Neutral",
-  "sentiment_reason": "No actual results data were provided",
+  "sentiment_reason": "No results data released yet",
   "missing": [
-   "revenue_inr_cr",
-   "revenue_usd_m",
-   "revenue_growth_yoy_pct",
-   "net_profit_inr_cr",
-   "operating_margin_pct",
-   "headcount",
-   "media_vertical revenue share and growth"
+   "revenue",
+   "net profit",
+   "operating margin",
+   "media vertical share and growth",
+   "guidance"
   ],
   "unverified_dropped": [],
   "sources": [
@@ -951,6 +941,6 @@
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Mphasis",
-  "analysed_at": "2026-12-11T01:39:41+00:00"
+  "analysed_at": "2026-12-11T05:17:28+00:00"
  }
 }
