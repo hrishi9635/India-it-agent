@@ -25,13 +25,13 @@
   },
   "next_results_date": null,
   "error": null,
-  "checked_at": "2026-12-11T08:41",
+  "checked_at": "2026-12-12T01:35",
   "quarter": "Q2 FY27"
  },
  "Infosys": {
   "checked": true,
   "exchange": "NSE",
-  "count": 34,
+  "count": 35,
   "result": {
    "title": "Infosys Limited has submitted to the Exchange, Financial Results for the quarter and half year ended September 30, 2026 and declaration of interim dividend",
    "detail": "",
@@ -45,7 +45,7 @@
   "press": null,
   "next_results_date": null,
   "error": null,
-  "checked_at": "2026-12-11T08:41",
+  "checked_at": "2026-12-12T01:35",
   "quarter": "Q2 FY27"
  },
  "HCLTech": {
@@ -74,13 +74,13 @@
   },
   "next_results_date": null,
   "error": null,
-  "checked_at": "2026-12-11T08:41",
+  "checked_at": "2026-12-12T01:35",
   "quarter": "Q2 FY27"
  },
  "Wipro": {
   "checked": true,
   "exchange": "NSE",
-  "count": 45,
+  "count": 47,
   "result": {
    "title": "Wipro Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
    "detail": "",
@@ -103,7 +103,7 @@
   },
   "next_results_date": null,
   "error": null,
-  "checked_at": "2026-12-11T08:41",
+  "checked_at": "2026-12-12T01:35",
   "quarter": "Q2 FY27"
  },
  "LTM": {
@@ -132,13 +132,13 @@
   },
   "next_results_date": null,
   "error": null,
-  "checked_at": "2026-12-11T08:41",
+  "checked_at": "2026-12-12T01:35",
   "quarter": "Q2 FY27"
  },
  "Tech Mahindra": {
   "checked": true,
   "exchange": "NSE",
-  "count": 42,
+  "count": 43,
   "result": {
    "title": "Tech Mahindra Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
    "detail": "",
@@ -161,7 +161,7 @@
   },
   "next_results_date": null,
   "error": null,
-  "checked_at": "2026-12-11T08:41",
+  "checked_at": "2026-12-12T01:35",
   "quarter": "Q2 FY27"
  },
  "OFSS": {
@@ -190,7 +190,7 @@
   },
   "next_results_date": null,
   "error": null,
-  "checked_at": "2026-12-11T08:41",
+  "checked_at": "2026-12-12T01:35",
   "quarter": "Q2 FY27"
  },
  "Persistent": {
@@ -201,7 +201,7 @@
   "press": null,
   "next_results_date": null,
   "error": null,
-  "checked_at": "2026-12-11T08:41",
+  "checked_at": "2026-12-12T01:35",
   "quarter": "Q2 FY27"
  },
  "Coforge": {
@@ -230,7 +230,7 @@
   },
   "next_results_date": null,
   "error": null,
-  "checked_at": "2026-12-11T08:41",
+  "checked_at": "2026-12-12T01:35",
   "quarter": "Q2 FY27"
  },
  "Mphasis": {
@@ -241,7 +241,7 @@
   "press": null,
   "next_results_date": null,
   "error": null,
-  "checked_at": "2026-12-11T08:41",
+  "checked_at": "2026-12-12T01:35",
   "quarter": "Q2 FY27"
  }
 }
