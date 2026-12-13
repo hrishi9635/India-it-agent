@@ -1,52 +1,53 @@
 {
- "headline": "Indian IT services showed mixed revenue growth with AI driving upside for several firms.",
- "summary": "Revenue growth ranged from modest (Infosys 1.5%) to very strong (Coforge 53.6%). Profit growth was uneven, with HCLTech up 21% while Infosys and Wipro saw only single‑digit or negative changes. AI‑related revenue contributed materially for Infosys, HCLTech, LTM and TCS. Guidance was trimmed by Infosys but raised by Coforge, reflecting divergent outlooks.",
+ "headline": "Quarterly growth was uneven, with a few firms posting strong AI‑driven gains while others saw modest or declining performance.",
+ "summary": "Coforge led revenue growth with a 53.6% YoY increase and raised its EBIT margin guidance. HCLTech delivered double‑digit profit growth on strong AI revenue. Infosys and Wipro lagged, with revenue growth under 2% and profit pressure. Overall, AI contributions were a common positive theme but guidance ranges widened.",
  "themes": [
   {
-   "title": "AI as a growth catalyst",
-   "detail": "AI revenue rose sharply at Infosys (29% YoY), HCLTech ($219 m) and LTM (47% YoY), supporting higher margins and deal wins.",
+   "title": "AI‑driven revenue",
+   "detail": "Several firms highlighted AI as a key growth driver, reporting double‑digit AI revenue growth or large AI‑related deal wins.",
    "companies": [
     "Infosys",
-    "HCLTech",
     "LTM",
-    "TCS"
+    "HCLTech",
+    "TCS",
+    "Coforge"
    ]
   },
   {
-   "title": "Margin and guidance shifts",
-   "detail": "Coforge lifted FY27 EBIT margin guidance to 16%; Infosys cut FY27 revenue growth guidance to 1‑2%.",
+   "title": "Margin guidance shifts",
+   "detail": "Coforge raised its EBIT margin target, while Infosys trimmed FY27 revenue guidance to a lower range.",
    "companies": [
     "Coforge",
     "Infosys"
-   ]
-  },
-  {
-   "title": "Headcount pressure",
-   "detail": "Attrition stayed above 12% at HCLTech and Wipro, with net headcount declines at Wipro.",
-   "companies": [
-    "HCLTech",
-    "Wipro"
    ]
   }
  ],
  "leaders": [
   {
    "company": "Coforge",
-   "why": "53.6% YoY revenue growth and raised EBIT margin guidance"
+   "why": "53.6% YoY revenue growth and raised EBIT margin guidance to 16%"
   },
   {
    "company": "HCLTech",
-   "why": "11.5% revenue growth, 21% profit jump, strong AI revenue"
+   "why": "21% profit jump powered by AI revenue of $219 m"
+  },
+  {
+   "company": "TCS",
+   "why": "Strong AI revenue of $3.1 bn, crossing 10% of total revenue"
   }
  ],
  "laggards": [
   {
    "company": "Infosys",
-   "why": "Revenue growth only 1.5% YoY and profit growth slowed to 6%"
+   "why": "Revenue growth only 1.5% YoY and FY27 guidance cut to 1‑2%"
   },
   {
    "company": "Wipro",
-   "why": "Revenue up 9.1% but profit fell 1.9% and headcount declined"
+   "why": "Revenue up 9.1% but profit fell 1.9% YoY"
+  },
+  {
+   "company": "OFSS",
+   "why": "Modest 7% revenue growth and low margin expansion"
   }
  ],
  "domain_outlook": [
@@ -82,12 +83,12 @@
   }
  ],
  "watch_next": [
-  "Whether Infosys restores revenue growth guidance",
-  "Impact of AI revenue on profit margins at HCLTech and TCS",
-  "Coforge's ability to sustain high growth and margin expansion",
-  "Wipro's profit recovery and headcount trends",
-  "Deal win pipeline for LTM and its AI‑led services"
+  "AI revenue trends and their impact on margins",
+  "Whether Infosys restores its FY27 revenue guidance",
+  "Wipro's profit recovery and headcount changes",
+  "Coforge's margin performance against the new target",
+  "Deal win volumes for large AI‑led contracts"
  ],
  "quarter": "Q2 FY27",
- "written_at": "2026-12-13T00:15:17+00:00"
+ "written_at": "2026-12-13T03:56:56+00:00"
 }
