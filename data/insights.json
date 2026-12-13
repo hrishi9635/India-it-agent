@@ -859,7 +859,7 @@
   "ai_signals": null,
   "management_view": null,
   "sentiment": "Neutral",
-  "sentiment_reason": "No actual results were disclosed in the sources",
+  "sentiment_reason": "No actual results were reported, only outlook and commentary",
   "missing": [
    "revenue_inr_cr",
    "revenue_usd_m",
@@ -875,6 +875,8 @@
    "attrition_pct",
    "dividend_per_share_inr",
    "guidance",
+   "highlights",
+   "risks",
    "media_vertical details"
   ],
   "unverified_dropped": [],
@@ -890,7 +892,7 @@
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Persistent",
-  "analysed_at": "2026-12-13T07:03:35+00:00"
+  "analysed_at": "2026-12-13T23:52:57+00:00"
  },
  "Mphasis": {
   "results_found": false,
@@ -928,30 +930,34 @@
   "ai_signals": null,
   "management_view": null,
   "sentiment": "Neutral",
-  "sentiment_reason": "No actual results data were found in the sources",
+  "sentiment_reason": "No performance data provided",
   "missing": [
    "revenue_inr_cr",
    "revenue_usd_m",
    "revenue_growth_yoy_pct",
+   "cc_growth_qoq_pct",
+   "cc_growth_yoy_pct",
    "net_profit_inr_cr",
+   "net_profit_growth_yoy_pct",
    "operating_margin_pct",
+   "deal_wins_usd_bn",
    "headcount",
+   "net_headcount_change",
+   "attrition_pct",
    "dividend_per_share_inr",
-   "media_vertical details"
+   "guidance",
+   "highlights",
+   "risks",
+   "media_vertical details",
+   "megep_mentions",
+   "ai_signals",
+   "management_view"
   ],
   "unverified_dropped": [],
-  "sources": [
-   {
-    "title": "Mphasis’ Revenue Grows 11% YoY, but Is Its Growth Still Too Dependent on Banking and Financial Services?",
-    "link": "https://tradebrains.in/indian-markets/mphasis-revenue-grows-11-yoy-but-is-its-growth-still-too-dependent-on-banking-and-financial-services-12789683",
-    "source": "tradebrains.in",
-    "published": "2026-11-14T19:31:00+00:00",
-    "official": false
-   }
-  ],
+  "sources": [],
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Mphasis",
-  "analysed_at": "2026-12-13T07:04:29+00:00"
+  "analysed_at": "2026-12-13T23:53:50+00:00"
  }
 }
