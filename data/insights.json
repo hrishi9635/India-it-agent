@@ -826,7 +826,7 @@
  "Persistent": {
   "results_found": false,
   "results_date": null,
-  "headline": "Persistent Systems has not released its Q2 FY27 financial results in the available sources",
+  "headline": "Persistent Systems has not released its Q2 FY27 actual results in the available sources",
   "metrics": {
    "revenue_inr_cr": null,
    "revenue_usd_m": null,
@@ -859,7 +859,7 @@
   "ai_signals": null,
   "management_view": null,
   "sentiment": "Neutral",
-  "sentiment_reason": "No actual results were disclosed, only outlook information",
+  "sentiment_reason": "No actual results were disclosed in the sources",
   "missing": [
    "revenue_inr_cr",
    "revenue_usd_m",
@@ -890,12 +890,12 @@
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Persistent",
-  "analysed_at": "2026-12-13T05:43:58+00:00"
+  "analysed_at": "2026-12-13T07:03:35+00:00"
  },
  "Mphasis": {
   "results_found": false,
   "results_date": null,
-  "headline": "Mphasis Q2 FY27 results not yet announced",
+  "headline": "Mphasis Q2 FY27 results not disclosed in the provided sources",
   "metrics": {
    "revenue_inr_cr": null,
    "revenue_usd_m": null,
@@ -928,7 +928,7 @@
   "ai_signals": null,
   "management_view": null,
   "sentiment": "Neutral",
-  "sentiment_reason": "No actual results disclosed yet",
+  "sentiment_reason": "No actual results data were found in the sources",
   "missing": [
    "revenue_inr_cr",
    "revenue_usd_m",
@@ -936,6 +936,7 @@
    "net_profit_inr_cr",
    "operating_margin_pct",
    "headcount",
+   "dividend_per_share_inr",
    "media_vertical details"
   ],
   "unverified_dropped": [],
@@ -951,6 +952,6 @@
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Mphasis",
-  "analysed_at": "2026-12-13T05:44:51+00:00"
+  "analysed_at": "2026-12-13T07:04:29+00:00"
  }
 }
