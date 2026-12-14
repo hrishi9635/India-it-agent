@@ -888,31 +888,44 @@
   "analysed_at": "2026-12-14T03:13:48+00:00"
  },
  "Mphasis": {
-  "results_found": false,
-  "results_date": "2026-11-14",
-  "headline": "Mphasis Q2 FY27 revenue grew 11.3% YoY",
+  "results_found": true,
+  "results_date": "2026-12-02",
+  "headline": "Mphasis raises FY27 revenue guidance after posting its strongest sequential Q2 growth in three years",
   "metrics": {
    "revenue_inr_cr": null,
    "revenue_usd_m": null,
-   "revenue_growth_yoy_pct": 11.3,
-   "cc_growth_qoq_pct": null,
+   "revenue_growth_yoy_pct": null,
+   "cc_growth_qoq_pct": 3.5,
    "cc_growth_yoy_pct": null,
    "net_profit_inr_cr": null,
    "net_profit_growth_yoy_pct": null,
    "operating_margin_pct": null,
-   "deal_wins_usd_bn": null,
+   "deal_wins_usd_bn": 0.466,
    "headcount": null,
    "net_headcount_change": null,
    "attrition_pct": null,
    "dividend_per_share_inr": null
   },
-  "guidance": null,
-  "guidance_change": "none",
+  "guidance": "Revenue growth guidance for FY27 lifted to low double‑digit range",
+  "guidance_change": "raised",
   "highlights": [
-   "Revenue up 11.3% YoY in Q2 FY27"
+   "Sequential revenue grew 3.5% QoQ, the best in three years",
+   "FY27 revenue guidance upgraded to low double‑digits",
+   "New TCV of $466 million added in Q2",
+   "71% of pipeline now AI‑led",
+   "EPS rose 14.6% sequentially to INR 29.4"
   ],
-  "risks": [],
-  "verticals": [],
+  "risks": [
+   "Cash‑flow conversion remains a focus",
+   "Margin expansion may be delayed as focus shifts to AI investments",
+   "Heavy reliance on banking & financial services segment"
+  ],
+  "verticals": [
+   {
+    "name": "Banking & Financial Services",
+    "note": "Revenue up 11.3% YoY driven by this segment"
+   }
+  ],
   "media_vertical": {
    "name": "Technology, Media & Telecom",
    "revenue_share_pct": null,
@@ -922,36 +935,30 @@
    "commentary": null
   },
   "megep_mentions": [],
-  "ai_signals": null,
-  "management_view": null,
-  "sentiment": "Neutral",
-  "sentiment_reason": "Article only mentions revenue growth without tone",
+  "ai_signals": "71% of the record‑high pipeline is AI‑led and AI‑focused deals are driving growth",
+  "management_view": "Management is confident that AI‑led opportunities will sustain revenue expansion and has raised guidance accordingly",
+  "sentiment": "Positive",
+  "sentiment_reason": "Guidance upgrade and strong sequential growth signal improving outlook",
   "missing": [
    "revenue_inr_cr",
    "revenue_usd_m",
-   "cc_growth_qoq_pct",
-   "cc_growth_yoy_pct",
+   "revenue_growth_yoy_pct",
    "net_profit_inr_cr",
    "net_profit_growth_yoy_pct",
    "operating_margin_pct",
-   "deal_wins_usd_bn",
    "headcount",
    "net_headcount_change",
    "attrition_pct",
    "dividend_per_share_inr",
-   "media_vertical.revenue_share_pct",
-   "media_vertical.growth_qoq_pct",
-   "media_vertical.growth_yoy_pct",
-   "media_vertical.growth_cc_yoy_pct",
-   "management_view"
+   "media_vertical revenue share and growth"
   ],
   "unverified_dropped": [],
   "sources": [
    {
-    "title": "Mphasis’ Revenue Grows 11% YoY, but Is Its Growth Still Too Dependent on Banking and Financial Services?",
-    "link": "https://tradebrains.in/indian-markets/mphasis-revenue-grows-11-yoy-but-is-its-growth-still-too-dependent-on-banking-and-financial-services-12789683",
-    "source": "tradebrains.in",
-    "published": "2026-11-14T19:31:00+00:00",
+    "title": "Mphasis Q2 Results: Revenue Growth Guidance Raised to Low Double Digits",
+    "link": "https://www.whalesbook.com/corporate-news/English/technology/Mphasis-Q2-Results-Revenue-Growth-Guidance-Raised-to-Low-Double-Digits/6af19270c6c6dccbb918e15d",
+    "source": "whalesbook.com",
+    "published": "2026-12-02T10:52:00+00:00",
     "official": false
    },
    {
@@ -965,6 +972,6 @@
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Mphasis",
-  "analysed_at": "2026-12-14T03:14:41+00:00"
+  "analysed_at": "2026-12-14T05:23:46+00:00"
  }
 }
