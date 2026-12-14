@@ -1,94 +1,100 @@
 {
- "headline": "Indian IT services posted mixed revenue growth with standout AI‑driven gains but modest guidance revisions.",
- "summary": "Coforge delivered the strongest top‑line expansion at 53.6% YoY, while Infosys trimmed its FY27 revenue outlook to 1‑2%. HCLTech and TCS highlighted rising AI revenue, supporting profit growth. Most peers kept guidance unchanged, but profit margins varied, with OFSS showing a high operating margin of 47.8%. Overall, AI‑led deals are a key growth driver across the sector.",
+ "headline": "Indian IT services showed mixed revenue growth with AI driving upside for several firms.",
+ "summary": "Revenue growth ranged from modest double‑digit to high‑50% at Coforge. Profit growth was uneven, with HCLTech posting a 21% jump while Infosys and Wipro saw profit growth under 7%. AI‑related revenue and deal wins were highlighted by most companies. Guidance varied, with Infosys trimming FY27 growth targets and Coforge raising EBIT margin guidance.",
  "themes": [
   {
-   "title": "AI‑led revenue and deals",
-   "detail": "Several firms reported double‑digit AI revenue growth and AI‑centric pipeline, boosting profit and deal wins.",
+   "title": "AI‑driven revenue",
+   "detail": "AI revenue grew strongly at Infosys (29% YoY), HCLTech ($219 m) and TCS (10% of total).",
    "companies": [
     "Infosys",
-    "HCLTech",
-    "TCS",
-    "Mphasis"
-   ]
-  },
-  {
-   "title": "Guidance adjustments",
-   "detail": "Infosys cut FY27 revenue guidance; Mphasis raised its outlook, while most peers left guidance unchanged.",
-   "companies": [
-    "Infosys",
-    "Mphasis"
-   ]
-  },
-  {
-   "title": "Margin pressure and improvement",
-   "detail": "Operating margins ranged from 14.8% to 24%, with OFSS at 47.8% and HCLTech improving to 18.2% YoY.",
-   "companies": [
-    "OFSS",
     "HCLTech",
     "TCS"
+   ]
+  },
+  {
+   "title": "Margin guidance shifts",
+   "detail": "Coforge raised FY27 EBIT margin to 16%, while Infosys cut FY27 revenue growth guidance to 1‑2%.",
+   "companies": [
+    "Coforge",
+    "Infosys"
+   ]
+  },
+  {
+   "title": "Headcount and attrition pressure",
+   "detail": "HCLTech added 6,450 staff but attrition stayed high at 12.8%; Wipro saw a net headcount decline of 6,716.",
+   "companies": [
+    "HCLTech",
+    "Wipro"
    ]
   }
  ],
  "leaders": [
   {
    "company": "Coforge",
-   "why": "Revenue surged 53.6% YoY and EBIT margin guidance raised to 16%."
+   "why": "Revenue grew 53.6% YoY and EBIT margin guidance raised."
   },
   {
-   "company": "Mphasis",
-   "why": "AI‑led pipeline drove a lift in FY27 revenue guidance to low double‑digit growth."
+   "company": "HCLTech",
+   "why": "Revenue up 11.5% YoY, profit jumped 21% supported by AI."
+  },
+  {
+   "company": "Tech Mahindra",
+   "why": "Revenue grew 15.6% YoY with solid profit expansion."
   }
  ],
  "laggards": [
   {
    "company": "Infosys",
-   "why": "Revenue growth slowed to 1.5% YoY and FY27 guidance cut to 1‑2%."
+   "why": "Revenue growth slowed to 1.5% YoY and profit growth only 6%."
   },
   {
    "company": "Wipro",
-   "why": "Revenue grew 9.1% YoY but profit fell 1.9% and headcount declined."
+   "why": "Revenue up 9.1% YoY but profit fell 1.9% and headcount declined."
+  },
+  {
+   "company": "OFSS",
+   "why": "Revenue growth modest at 7% YoY and profit growth 29% but small scale."
   }
  ],
  "domain_outlook": [
   {
    "domain": "Media & broadcasting",
    "signal": "Not enough data",
-   "note": "No company mentioned this sector."
+   "note": "No company mentions relevant to this domain."
   },
   {
    "domain": "Entertainment & streaming",
    "signal": "Not enough data",
-   "note": "No company mentioned this sector."
+   "note": "No company mentions relevant to this domain."
   },
   {
    "domain": "Gaming",
    "signal": "Not enough data",
-   "note": "No company mentioned this sector."
+   "note": "No company mentions relevant to this domain."
   },
   {
    "domain": "Education",
    "signal": "Not enough data",
-   "note": "No company mentioned this sector."
+   "note": "No company mentions relevant to this domain."
   },
   {
    "domain": "Publishing",
    "signal": "Not enough data",
-   "note": "No company mentioned this sector."
+   "note": "No company mentions relevant to this domain."
   },
   {
    "domain": "Telecom",
    "signal": "Not enough data",
-   "note": "No company mentioned this sector."
+   "note": "No company mentions relevant to this domain."
   }
  ],
  "watch_next": [
-  "AI revenue share across peers",
-  "Any further FY27 guidance revisions",
-  "Margin trends in high‑margin firms like OFSS",
-  "Deal win volumes, especially in AI‑led contracts",
-  "Attrition and headcount changes at HCLTech and Wipro"
+  "AI revenue contribution trends across the sector",
+  "Whether Infosys restores higher revenue growth guidance",
+  "Wipro's headcount and attrition management",
+  "Coforge's margin performance versus guidance",
+  "Deal win pipeline size for mid‑tier players"
  ],
  "quarter": "Q2 FY27",
- "written_at": "2026-12-14T05:23:55+00:00"
+ "written_at": "2026-12-14T07:13:18+00:00"
 }
