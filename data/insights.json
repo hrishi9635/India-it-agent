@@ -825,16 +825,16 @@
  },
  "Persistent": {
   "results_found": false,
-  "results_date": null,
-  "headline": "Persistent Systems has not disclosed its Q2 FY27 financial results in the available sources.",
+  "results_date": "2026-12-14",
+  "headline": "Persistent Systems posted 17.7% YoY revenue growth to Rs 2,411.67 crore in Q2 FY27 but profit fell sharply.",
   "metrics": {
-   "revenue_inr_cr": null,
-   "revenue_usd_m": null,
-   "revenue_growth_yoy_pct": null,
-   "cc_growth_qoq_pct": null,
+   "revenue_inr_cr": 2411.67,
+   "revenue_usd_m": 291.71,
+   "revenue_growth_yoy_pct": 17.7,
+   "cc_growth_qoq_pct": 7.8,
    "cc_growth_yoy_pct": null,
-   "net_profit_inr_cr": null,
-   "net_profit_growth_yoy_pct": null,
+   "net_profit_inr_cr": 325,
+   "net_profit_growth_yoy_pct": 23.4,
    "operating_margin_pct": null,
    "deal_wins_usd_bn": null,
    "headcount": null,
@@ -844,8 +844,17 @@
   },
   "guidance": null,
   "guidance_change": "none",
-  "highlights": [],
-  "risks": [],
+  "highlights": [
+   "Revenue rose 17.7% YoY to Rs 2,411.67 crore.",
+   "Constant‑currency revenue grew 7.8% sequentially.",
+   "Profit after tax increased 23.4% YoY to Rs 325 crore.",
+   "EBITDA reported at Rs 480.73 crore.",
+   "Dollar‑denominated revenue reached $291.71 million, up 14.1% YoY."
+  ],
+  "risks": [
+   "Margin contraction noted despite revenue growth.",
+   "Acquisition‑related costs weighed on profitability."
+  ],
   "verticals": [],
   "media_vertical": {
    "name": "Software, Hi-Tech & Emerging Industries",
@@ -857,40 +866,35 @@
   },
   "megep_mentions": [],
   "ai_signals": null,
-  "management_view": null,
+  "management_view": "Management said demand was very strong across all verticals, delivering broad‑based growth.",
   "sentiment": "Neutral",
-  "sentiment_reason": "No results data were provided in the sources.",
+  "sentiment_reason": "Revenue beat expectations but profit margin fell, leading to mixed market reaction.",
   "missing": [
-   "results_date",
-   "revenue_inr_cr",
-   "revenue_usd_m",
-   "revenue_growth_yoy_pct",
-   "cc_growth_qoq_pct",
-   "cc_growth_yoy_pct",
-   "net_profit_inr_cr",
-   "net_profit_growth_yoy_pct",
-   "operating_margin_pct",
-   "deal_wins_usd_bn",
-   "headcount",
-   "net_headcount_change",
-   "attrition_pct",
-   "dividend_per_share_inr",
-   "guidance",
-   "highlights",
-   "risks",
-   "media_vertical details"
+   "operating margin",
+   "deal wins total value",
+   "headcount and attrition",
+   "dividend per share",
+   "media vertical revenue share and growth"
   ],
   "unverified_dropped": [],
-  "sources": [],
+  "sources": [
+   {
+    "title": "Persistent systems Q2 results",
+    "link": "https://economictimes.indiatimes.com/markets/persistent-system-q2-results",
+    "source": "economictimes.indiatimes.com",
+    "published": "2026-12-14T16:00:00+00:00",
+    "official": false
+   }
+  ],
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Persistent",
-  "analysed_at": "2026-12-15T05:16:39+00:00"
+  "analysed_at": "2026-12-15T09:28:32+00:00"
  },
  "Mphasis": {
   "results_found": false,
   "results_date": null,
-  "headline": "Mphasis Q2 FY27 results were not disclosed in the provided sources",
+  "headline": "Mphasis Q2 FY27 results not disclosed in the provided sources",
   "metrics": {
    "revenue_inr_cr": null,
    "revenue_usd_m": null,
@@ -923,37 +927,44 @@
   "ai_signals": null,
   "management_view": null,
   "sentiment": "Neutral",
-  "sentiment_reason": "No results data provided; only stake sale news",
+  "sentiment_reason": "No results data provided",
   "missing": [
-   "revenue_inr_cr",
-   "revenue_usd_m",
-   "revenue_growth_yoy_pct",
-   "cc_growth_qoq_pct",
-   "cc_growth_yoy_pct",
-   "net_profit_inr_cr",
-   "net_profit_growth_yoy_pct",
-   "operating_margin_pct",
-   "deal_wins_usd_bn",
-   "headcount",
-   "net_headcount_change",
-   "attrition_pct",
-   "dividend_per_share_inr",
+   "revenue",
+   "net profit",
+   "operating margin",
+   "growth metrics",
    "guidance",
-   "highlights",
-   "risks",
-   "verticals details",
-   "media_vertical metrics",
-   "megep_mentions",
-   "ai_signals",
-   "management_view"
+   "headcount",
+   "dividend"
   ],
   "unverified_dropped": [],
   "sources": [
    {
+    "title": "Mphasis shares rise 3.4% to ₹2,502, moving above the ₹2,450.10 price Blackstone sold at",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdXZrb1JlWHZMQXkzTXJ5dWJpV2luSnhyZzMxenlvSkJEWFlOYVlJQ3N0NGZEQkljMlFWUlE5b1dWQWRBV0prX3doRW1CVmw1Sl9hR3VhTmVXWGh3cll0Q29NbmZtN2RSUUxfZzVHVmY1eE5qQVFESEFxVWc3ZEtTUW81NVhQa2c1dmJEMlQ2dF9oNHVMNFJaZkJmLUdxNFhaMzZCSnlhVVBjY1JvbDBXeDdHLXZRZkJIeDNj?oc=5",
+    "source": "Business Upturn",
+    "published": "2026-12-15T05:42:43+00:00",
+    "official": false
+   },
+   {
+    "title": "Mphasis promoter cuts stake from 30.53% to 18.68%, yet shares rally 3%",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZ19mOHdBMFhYWjFBMDZSbm10a0Y2ME5lMVFhWnBqMV9rb1BIdDBlTDJiUXF6Vmk5RFkxZmJmenNKNWdTSEl0VWlSM1lTRG1ZWDdhU0t2NjFGT1NneEY1SkZCTURFbTZFX0ZjRTBkbS01TGRzOHJMNGdEUXdBZlFEaEk0V2t1MUpmZno1U0k0M1VsVTlIWGxQeEFKYnlXU1lrQl9WN3lMS2VRc1VJQ2pobVAtd9IBuAFBVV95cUxOeldpN2ZSR1lyZGdQQVVaTWJySTBadjNlSWVZcE02c1FzRXJURkZITlhkYXRpUnBkOWlmb19BUWxZYkpfdFl2WjUzS3U2QmpQd3NFR09BZkxrSEo4aEFTNTYwaUJoVG9yOHdYWE9vVzdPWGN3NTlzbXVCQUcxWTBsYzJNSUNEWVVJbnl5NEtIMGQxWDJLYXlNdWVlclA3UVpvdXRqMDRzWTVXM092Yy1pcHFYWllOdnZp?oc=5",
+    "source": "Business Today",
+    "published": "2026-12-15T04:24:17+00:00",
+    "official": false
+   },
+   {
     "title": "Mphasis shares jump 3% amid promoter stake sale, pledge release",
-    "link": "https://www.msn.com/en-in/money/topstories/mphasis-shares-jump-3-amid-promoter-stake-sale-pledge-release/ar-AA2jzLtC",
-    "source": "msn.com",
-    "published": "2026-12-14T20:24:17+00:00",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeldpN2ZSR1lyZGdQQVVaTWJySTBadjNlSWVZcE02c1FzRXJURkZITlhkYXRpUnBkOWlmb19BUWxZYkpfdFl2WjUzS3U2QmpQd3NFR09BZkxrSEo4aEFTNTYwaUJoVG9yOHdYWE9vVzdPWGN3NTlzbXVCQUcxWTBsYzJNSUNEWVVJbnl5NEtIMGQxWDJLYXlNdWVlclA3UVpvdXRqMDRzWTVXM092Yy1pcHFYWllOdnZp0gG4AUFVX3lxTE56V2k3ZlJHWXJkZ1BBVVpNYnJJMFp2M2VJZVlwTTZzUXNFclRGRkhOWGRhdGlScGQ5aWZvX0FRbFliSl90WXZaNTNLdTZCalB3c0VHT0FmTGtISjhoQVM1NjBpQmhUb3I4d1hYT29XN09YY3c1OXNtdUJBRzFZMGxjMk1JQ0RZVUlueXk0S0gwZDFYMktheU11ZWVyUDdRWm91dGowNHNZNVczT3ZjLWlwcVhaWU52dmk?oc=5",
+    "source": "Business Today",
+    "published": "2026-12-15T04:24:17+00:00",
+    "official": false
+   },
+   {
+    "title": "Mphasis: Catalyst Trustee Re-Pledges 7.37 Lakh Unsold Shares Post Block Sale",
+    "link": "https://scanx.trade/stock-market-news/equity-markets/blackstone-reportedly-exits-entire-mphasis-stake-via-large-trade/57906935",
+    "source": "scanx.trade",
+    "published": "2026-12-14T17:12:00+00:00",
     "official": false
    },
    {
@@ -1041,6 +1052,13 @@
     "official": false
    },
    {
+    "title": "Blackstone trims nearly 12 pc stake in Mphasis for Rs 5 544 cr ICICI Prudential MF top buyer",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQSUNSUUtscElPX1ZGcmdoMnROLXdtRWRERm5zeWVveUdSa2NaUS1iQlhiVkthenp0d0Z0bUlBM3NzX1JXUU41SWVBTS1tdjhyZzBDWVdnS1E0N3M4MFA0Tjk5QXRBc3JMS19qbEdleC13QjV0dmhqbG5sQUZpNDVHVHY2ckhCemJfUWZwQ0Q5V3dreUF5RU9td3F5WFMyZDhqNDBkcWxsQ1ZFTG1hUFQ1U0ZnOUVPVmlNb1ZMc1FTaTUxeWQ1V0xYdFhnd2htM0lLTmNsdmFKQVAxZVpSOW5lcVJUSENpcW030gHuAUFVX3lxTE04V2prODFKMGNuOGlpY3phT1RNTGxIdDBrY2RURklWaW41dDBqZjNSQnhJVmpGSXNUQjU1OVc5WW8zcHllVVlnXy0xWkltMnJ3ekhJLV9CNGRod1BXdjBPQzVOeUtkY281UnV2eEF5dGJ4RTV3REdBQ0I0eGEzdzhRRVlDenFjMFNnT3BYeWs0cXdXbjh3R1lxVDRoNnoxSmR6by1RdUpnQ3VoQjhWbHpiNXpsd2l5S25FODRrSFZhQ3ozeEZ3Mm9VakV5cVlId1JrbXpkQi1MeWxmcGo3bElBeVNLTkt5Ylo5RXVvbGc?oc=5",
+    "source": "The Week",
+    "published": "2026-12-10T17:00:13+00:00",
+    "official": false
+   },
+   {
     "title": "Blackstone Sells 12% Mphasis Stake for Rs 5,544 Cr",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNODVVMXVjempwMU5PVkd6UnZJU2ZFV1RNQXAwbHZyNUNHUC1Zc0NGYk5JMHduQnAtVTE5UGZIWkp5WS1YekhWRGRBTl9IcmFZNUctT1N0aVZjVVVUTFl5NG1YU3A5Qk12eTF6Nk9SVnZKemdmVFVpQTdyZjl6UVR4eVpjUFBGeE1ZNXpQYTdwdHYtbm5TU19zN190c3IzemdpekJpX0NibGjSAagBQVVfeXFMTTg1VTF1Y3pqcDFOT1ZHelJ2SVNmRVdUTUFwMGx2cjVDR1AtWXNDRmJOSTB3bkJwLVUxOVBmSFpKeVktWHpIVkRkQU5fSHJhWTVHLU9TdGlWY1VVVExZeTRtWFNwOUJNdnkxejZPUlZ2SnpnZlRVaUE3cmY5elFUeHlaY1BQRnhNWTV6UGE3cHR2LW5uU1NfczdfdHNyM3pnaXpCaV9DYmxo?oc=5",
     "source": "Rediff MoneyWiz",
@@ -1083,13 +1101,6 @@
     "official": false
    },
    {
-    "title": "Mphasis Block Deal Worth Rs 5,544.64 Crore on NSE",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNWJkMGU3QmJQbEo3THVvNWg5VGpwai1PeG44amVraGZYNWl6SnVYWnRkcHNhTUtOdU1VUUZPVENWbmZLX0hQWk43Mjc5Q1BVUU9scHdlMUlTckp0MEFySTlnaXpJNks3RnZFSXB3N2ttakJLaVRDSmxZSmZUNEZla1FqRms3a3ZtR1VSMHQ3N04yR0RpVGdmXzdLNmNwMFRZSW1GWFdaMHZSSVEyd1RCTnpQb1BTdWlBSjZZZ2VtR3owTVVGb3IxMGlKdjViMDJvWVdNNk1yX08?oc=5",
-    "source": "Kalkine India",
-    "published": "2026-12-10T07:09:00+00:00",
-    "official": false
-   },
-   {
     "title": "Mphasis Shares Fall Nearly 4% After Rs 5,545 Crore Block Deals",
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNFZMcC01WnlwTDdJVVVXSkxrbXU1eXZEdGNsY1hTV1RCT2Z3SjF1Uk1qa095NC1vclZQRzR3ZThqYVlMRXNnOEZ2RFRQb3dlb0ZKYzNHbFdXLVYtajg3NXVIaExOUXZ0RkJoY0tldE1jdjZqTEZLZ1J6MERjZlgxWXZ1VzRvOXNyNlJNbVRpMXVSQnJU?oc=5",
     "source": "Equitypandit",
@@ -1122,27 +1133,6 @@
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPb0Q4dl93MFFWbDItVjgtbDl6RkU5aGJQSFl2cldZNGtPZnhiMkJLczJ1eEc3Ul9xbXYyQnc2bXJieFk3dGxaaVJvUG1HMDhudWJkbVJFRU1fbXRlX29BZzBUOE1VRVRXQWU1UFV4VEhLZnE3SGFJYlBPVWZFWFdZT3pPbmxGa3Jkemg0V1hUMzNRbXhXSnc?oc=5",
     "source": "Sahi",
     "published": "2026-12-10T04:54:36+00:00",
-    "official": false
-   },
-   {
-    "title": "Mphasis drops 3% after block deal; SAIL slips 5% on OFS launch",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQT0o0T2hGYV9LS0IwUmdLdHpxX29yMlpRSEZLa3BvYzh0cHRENnYtWkNDTmMxb3JhMFowRXVsMmJVRlpubUgyT3dDMUhiM1BvTUZmdlFvdXNnazlxR25PUXlFM1prV0h2aTRLS01RNXItbnBrMHZJbi1nUm1TY1JkWlFpWWo5bVROMzJHUTN4MA?oc=5",
-    "source": "FlipItMoney",
-    "published": "2026-12-10T04:43:46+00:00",
-    "official": false
-   },
-   {
-    "title": "Price Action: Mphasis falls 3% on block deal; SAIL sheds 5% on OFS launch",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTmdRNWl4LUEwYnkyejVmeHpjVWlBTUc1WG9wNFhkYTVFQkI3Njh5SmFJNUxNTWpVXzNHUnpPaU5WQzVLMlN3U0JGTkZJRUFNS0txZFRJX1RTU2s0V3VGX2ZEVjBYVWgxT1UxRDFnb2U0T2tYNEZmejRvRWtrM2hiREl4b1ZFMm5Icmp5eUs5R2dDa1A5bUZTd3l3NWdOc01vSnVodmVsRDR4QjhvVko3MkFXTzdGMWZvUXJXSFd5VDZqdHpidFRtUXpnNnJRQdIB0wFBVV95cUxOclpsQW5HTTBKR2dmZGYtN2txTUJxdnZxb004WXhHNUVoaXA3ZlhpZXloWUFmeEJUUDQ0R2RwdTlwQy1uTkdCRzhvTEptV2tENXFpMXh4OUxQcXhCVHpsN0RuUkZ5UGlDcl9sXzEtTHJrUmJRMEVQbXdNQUFjSXY0SzYzTEdHOFVTbkd0UWdTbXN3Q3gxS0FvWlhjVUNjcGNfV29LU09vSE1yUWF4amgtUEVGcEFrM0ExUTZPVi1yOGRyb0lWSjNlemFUTXI2TmMyQ0JN?oc=5",
-    "source": "Moneycontrol.com",
-    "published": "2026-12-10T04:34:42+00:00",
-    "official": false
-   },
-   {
-    "title": "NIFTY IT tumbles 2%: Infosys, TCS, Tech Mahindra slide; Mphasis block deal adds to focus",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQN3Vab0p4ZFJRTjFaWnR6QWR2UkNDcXdIUFQxVDNfOGxvd0xaaVpSai02eXdydGpIRlZGZFJQVDZJMWx5QlAzcEJqZk9TSXJ5MXpuRVExTzQtMUxPZFdQVjdYdjE5VXBrbV94aUtWaFVzcU1UYThVOVI2cXZvMUFfR2hJNjBQTnNsTkU3cXFXcVRTN2psZktPeWNJSFRQeG1WUmJVU1ZDemZuWXRjZXRfdFlHcGk0Wnh0YUVib0QxMHZMZE9TUVRPYXZxa0RvbEc3VWtZNXZKQm9PZw?oc=5",
-    "source": "Upstox",
-    "published": "2026-12-10T04:17:10+00:00",
     "official": false
    },
    {
@@ -1184,6 +1174,6 @@
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Mphasis",
-  "analysed_at": "2026-12-15T05:17:33+00:00"
+  "analysed_at": "2026-12-15T09:29:25+00:00"
  }
 }
