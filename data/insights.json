@@ -826,7 +826,7 @@
  "Persistent": {
   "results_found": false,
   "results_date": "2026-12-15",
-  "headline": "Persistent Systems posted 17.7% YoY revenue growth to Rs 2411.67 cr in Q2 FY27 with a 23.4% jump in profit after tax.",
+  "headline": "Persistent Systems posts 17.7% YoY revenue growth but profit falls sharply in Q2 FY27",
   "metrics": {
    "revenue_inr_cr": 2411.67,
    "revenue_usd_m": 291.71,
@@ -845,13 +845,15 @@
   "guidance": null,
   "guidance_change": "none",
   "highlights": [
-   "Revenue rose 17.7% YoY to Rs 2411.67 cr.",
-   "Constant‑currency revenue grew 7.8% sequentially.",
-   "Profit after tax increased 23.4% YoY to Rs 325 cr.",
-   "Dollar‑denominated revenue reached $291.71 m, up 14.1% YoY."
+   "Revenue rose 17.7% YoY to Rs 2,411.67 crore",
+   "Constant‑currency revenue grew 7.8% sequentially",
+   "Profit after tax increased 23.4% YoY to Rs 325 crore",
+   "Dollar‑denominated revenue up 14.1% YoY to $291.71 million",
+   "Shares fell 5% on margin concerns despite revenue beat"
   ],
   "risks": [
-   "Margin contraction noted despite revenue growth."
+   "Margin contraction noted by analysts",
+   "Higher expenses offset revenue gains"
   ],
   "verticals": [],
   "media_vertical": {
@@ -864,16 +866,17 @@
   },
   "megep_mentions": [],
   "ai_signals": null,
-  "management_view": "Management said demand was very strong across all verticals, delivering broad‑based growth.",
-  "sentiment": "Positive",
-  "sentiment_reason": "Strong top‑line and profit growth despite margin pressure.",
+  "management_view": "CEO Sandeep Kalra said demand was very strong across all verticals, delivering broad‑based growth.",
+  "sentiment": "Negative",
+  "sentiment_reason": "Share price fell on margin contraction despite revenue growth.",
   "missing": [
-   "operating margin",
-   "deal wins in USD billions",
-   "headcount and attrition data",
-   "dividend per share",
-   "media segment revenue share and growth",
-   "guidance details"
+   "operating_margin_pct",
+   "deal_wins_usd_bn",
+   "headcount",
+   "net_headcount_change",
+   "attrition_pct",
+   "dividend_per_share_inr",
+   "media_vertical revenue share and growth details"
   ],
   "unverified_dropped": [],
   "sources": [
@@ -888,12 +891,12 @@
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Persistent",
-  "analysed_at": "2026-12-16T08:10:47+00:00"
+  "analysed_at": "2026-12-16T19:00:36+00:00"
  },
  "Mphasis": {
   "results_found": false,
   "results_date": null,
-  "headline": "Mphasis Q2 FY27 results have not been announced yet",
+  "headline": "Mphasis Q2 FY27 results have not been reported in the available sources",
   "metrics": {
    "revenue_inr_cr": null,
    "revenue_usd_m": null,
@@ -926,7 +929,7 @@
   "ai_signals": null,
   "management_view": null,
   "sentiment": "Neutral",
-  "sentiment_reason": "No results data available yet",
+  "sentiment_reason": "No results data provided in the sources",
   "missing": [
    "revenue_inr_cr",
    "revenue_usd_m",
@@ -942,21 +945,13 @@
    "attrition_pct",
    "dividend_per_share_inr",
    "guidance",
-   "media_vertical revenue share and growth"
+   "media_vertical details"
   ],
   "unverified_dropped": [],
-  "sources": [
-   {
-    "title": "IT Stocks to Buy Before Q2 Results: TCS, HCL Tech, Mphasis",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQi1Zdk5uTjBXWTVGNlJqZTQ3bmJyYjVMTzRBQnozQnNaVGFVcmNDVjJQZTJwaFZjUTlsOUVuQ01lVm1rR3h6emlvemtRUzFUcUdwNXd5amhuS1l5VDhxOURQRERrSVBBR3k3SFBBOFozTUFyY2ZlSnlyNG1sUlBsT0g0R3JEWDA?oc=5",
-    "source": "Univest",
-    "published": "2026-11-20T08:00:00+00:00",
-    "official": false
-   }
-  ],
+  "sources": [],
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Mphasis",
-  "analysed_at": "2026-12-16T08:11:40+00:00"
+  "analysed_at": "2026-12-16T19:01:29+00:00"
  }
 }
