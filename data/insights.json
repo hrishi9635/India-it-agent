@@ -826,7 +826,7 @@
  "Persistent": {
   "results_found": false,
   "results_date": "2026-12-15",
-  "headline": "Persistent Systems posted 17.7% YoY revenue growth to Rs 2,411.67 cr with 7.8% sequential constant‑currency growth in Q2 FY27",
+  "headline": "Persistent Systems posted 17.7% YoY revenue growth but profit fell sharply, sending shares down 5%",
   "metrics": {
    "revenue_inr_cr": 2411.67,
    "revenue_usd_m": 291.71,
@@ -834,7 +834,7 @@
    "cc_growth_qoq_pct": 7.8,
    "cc_growth_yoy_pct": null,
    "net_profit_inr_cr": 325,
-   "net_profit_growth_yoy_pct": null,
+   "net_profit_growth_yoy_pct": 23.4,
    "operating_margin_pct": null,
    "deal_wins_usd_bn": null,
    "headcount": null,
@@ -845,16 +845,16 @@
   "guidance": null,
   "guidance_change": "unknown",
   "highlights": [
-   "Revenue rose 17.7% YoY to Rs 2,411.67 cr",
-   "Constant‑currency revenue grew 7.8% sequentially",
-   "PAT jumped 23.4% YoY to Rs 325 cr",
-   "EBITDA reported at Rs 480.73 cr",
-   "Management said demand was strong across all verticals"
+   "Consolidated revenue rose 17.7% YoY to Rs 2,411.67 crore.",
+   "Constant‑currency revenue grew 7.8% sequentially.",
+   "Profit after tax increased 23.4% YoY to Rs 325 crore.",
+   "Dollar‑denominated revenue rose 14.1% YoY to $291.71 million.",
+   "Shares fell 5% on margin contraction and a sharp profit decline."
   ],
   "risks": [],
   "verticals": [],
   "media_vertical": {
-   "name": "Software, Hi‑Tech & Emerging Industries",
+   "name": "Software, Hi-Tech & Emerging Industries",
    "revenue_share_pct": null,
    "growth_qoq_pct": null,
    "growth_yoy_pct": null,
@@ -863,21 +863,15 @@
   },
   "megep_mentions": [],
   "ai_signals": null,
-  "management_view": "CEO Sandeep Kalra said demand was very strong across all verticals, underpinning broad‑based growth",
-  "sentiment": "Positive",
-  "sentiment_reason": "Strong top‑line and profit growth despite share price dip",
+  "management_view": "CEO Sandeep Kalra said demand was very strong across all verticals, delivering broad‑based growth.",
+  "sentiment": "Negative",
+  "sentiment_reason": "Share price fell 5% due to margin pressure and profit decline despite revenue growth.",
   "missing": [
-   "cc_growth_yoy_pct",
-   "net_profit_growth_yoy_pct",
-   "operating_margin_pct",
-   "deal_wins_usd_bn",
-   "headcount",
-   "net_headcount_change",
-   "attrition_pct",
-   "dividend_per_share_inr",
-   "media_vertical revenue_share_pct",
-   "media_vertical growth metrics",
-   "guidance details"
+   "operating margin",
+   "deal wins in USD bn",
+   "headcount and attrition",
+   "dividend per share",
+   "media segment revenue share and growth"
   ],
   "unverified_dropped": [],
   "sources": [
@@ -892,12 +886,12 @@
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Persistent",
-  "analysed_at": "2026-12-16T03:48:21+00:00"
+  "analysed_at": "2026-12-16T05:35:04+00:00"
  },
  "Mphasis": {
   "results_found": false,
   "results_date": null,
-  "headline": "Mphasis Q2 FY27 results not disclosed in the available sources",
+  "headline": "Mphasis Q2 FY27 results not reported in the provided sources",
   "metrics": {
    "revenue_inr_cr": null,
    "revenue_usd_m": null,
@@ -930,8 +924,9 @@
   "ai_signals": null,
   "management_view": null,
   "sentiment": "Neutral",
-  "sentiment_reason": "No results data were found in the provided sources",
+  "sentiment_reason": "No results data available to assess sentiment",
   "missing": [
+   "results_date",
    "revenue_inr_cr",
    "revenue_usd_m",
    "revenue_growth_yoy_pct",
@@ -946,23 +941,14 @@
    "attrition_pct",
    "dividend_per_share_inr",
    "guidance",
-   "highlights",
-   "risks",
-   "verticals",
-   "media_vertical.revenue_share_pct",
-   "media_vertical.growth_qoq_pct",
-   "media_vertical.growth_yoy_pct",
-   "media_vertical.growth_cc_yoy_pct",
-   "media_vertical.commentary",
-   "megep_mentions",
-   "ai_signals",
-   "management_view"
+   "media_vertical revenue_share_pct",
+   "media_vertical growth metrics"
   ],
   "unverified_dropped": [],
   "sources": [],
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Mphasis",
-  "analysed_at": "2026-12-16T03:49:13+00:00"
+  "analysed_at": "2026-12-16T05:35:57+00:00"
  }
 }
