@@ -826,7 +826,7 @@
  "Persistent": {
   "results_found": false,
   "results_date": "2026-12-17",
-  "headline": "Persistent Systems posted 17.7% YoY revenue growth but profit fell sharply in Q2 FY27",
+  "headline": "Persistent Systems posted 17.7% YoY revenue growth but saw margin contraction and a sharp profit decline in Q2 FY27",
   "metrics": {
    "revenue_inr_cr": 2411.67,
    "revenue_usd_m": 291.71,
@@ -845,14 +845,15 @@
   "guidance": null,
   "guidance_change": "unknown",
   "highlights": [
-   "Revenue rose 17.7% YoY to Rs 2411.67 cr",
+   "Revenue rose 17.7% YoY to Rs 2,411.67 crore",
    "Constant‑currency revenue grew 7.8% sequentially",
-   "Profit after tax increased 23.4% YoY to Rs 325 cr",
-   "Dollar revenue reached $291.71 m, up 14.1% YoY"
+   "Profit after tax increased 23.4% YoY to Rs 325 crore but margins contracted",
+   "Management said demand was strong across all verticals",
+   "Average deal wins are $225‑300 million over the past four quarters"
   ],
   "risks": [
-   "Margin contraction and sharp profit decline hurt sentiment",
-   "Share price fell 5% after results"
+   "Margin contraction and sharp profit decline weighed on sentiment",
+   "Potential pressure on profitability despite revenue growth"
   ],
   "verticals": [],
   "media_vertical": {
@@ -865,9 +866,9 @@
   },
   "megep_mentions": [],
   "ai_signals": null,
-  "management_view": "CEO Sandeep Kalra said demand was very strong across all verticals, delivering broad‑based growth in the quarter",
+  "management_view": "Management highlighted very strong demand across all verticals driving broad‑based growth",
   "sentiment": "Negative",
-  "sentiment_reason": "Share price dropped 5% amid margin pressure and profit decline",
+  "sentiment_reason": "Margin contraction and profit decline despite revenue growth",
   "missing": [
    "operating_margin_pct",
    "deal_wins_usd_bn",
@@ -875,7 +876,7 @@
    "net_headcount_change",
    "attrition_pct",
    "dividend_per_share_inr",
-   "media_vertical revenue share and growth"
+   "media_vertical revenue share and growth figures"
   ],
   "unverified_dropped": [],
   "sources": [
@@ -890,12 +891,12 @@
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Persistent",
-  "analysed_at": "2026-12-17T17:39:44+00:00"
+  "analysed_at": "2026-12-17T19:14:57+00:00"
  },
  "Mphasis": {
   "results_found": false,
   "results_date": null,
-  "headline": "Mphasis Q2 FY27 results not disclosed in the provided sources",
+  "headline": "Mphasis Q2 FY27 results have not been reported in the available sources",
   "metrics": {
    "revenue_inr_cr": null,
    "revenue_usd_m": null,
@@ -928,22 +929,238 @@
   "ai_signals": null,
   "management_view": null,
   "sentiment": "Neutral",
-  "sentiment_reason": "No results data were found in the sources",
+  "sentiment_reason": "No results data available to assess sentiment",
   "missing": [
-   "revenue",
-   "net profit",
-   "operating margin",
-   "growth metrics",
+   "revenue_inr_cr",
+   "revenue_usd_m",
+   "revenue_growth_yoy_pct",
+   "cc_growth_qoq_pct",
+   "cc_growth_yoy_pct",
+   "net_profit_inr_cr",
+   "net_profit_growth_yoy_pct",
+   "operating_margin_pct",
+   "deal_wins_usd_bn",
    "headcount",
-   "dividend",
+   "net_headcount_change",
+   "attrition_pct",
+   "dividend_per_share_inr",
    "guidance",
-   "media vertical share and growth"
+   "highlights",
+   "risks",
+   "media_vertical details",
+   "megep_mentions",
+   "ai_signals",
+   "management_view"
   ],
   "unverified_dropped": [],
-  "sources": [],
+  "sources": [
+   {
+    "title": "S&R Associates Advises Citigroup on Rs.5,545 Crore Sale of Mphasis Shares by Blackstone Affiliate",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUlMyZTRuazk2ZnB5ckliYWVaWjJOcUpNOWtJYTNid1A4VHBpYWNVVll1SHdMa25oR09fTXU0ZmVpQ0tQelFTYkRobkFMaTctdVNtMUw2V3ZVT0IySFVROHBfNmhzSUtZdDhEZDlhc1hDbmJHZVU2TFdicGdNQU1SRDc3S2dzanZYVGFQcWRKMFNPTHprMDNwLWRUdHRWeWU2bzY5b01qbHUwMEVLaHc?oc=5",
+    "source": "LawChakra",
+    "published": "2026-12-16T09:11:24+00:00",
+    "official": false
+   },
+   {
+    "title": "BCP Topco IX sells 22.63m Mphasis shares after pledge release",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbWNiS2NCal9DaFo5d2tpR3k1UlUwZnhpc0VGSkltYnVNWlhjQ1MwOVlEUUVTQnNyQjFfR1RucnBOS3BmMnk0ZmVpUk5FeXhvajVqOEFBMGFOVmVmZ2tKdTBGRkUwcGZrYU16cGdtTEsyMmhzWjEzdHdpZTdOMkRMa05KWTA1NGpnVDQ4RzlFNmd4RDBhd2c?oc=5",
+    "source": "Multibagg AI",
+    "published": "2026-12-15T09:40:11+00:00",
+    "official": false
+   },
+   {
+    "title": "Mphasis shares rise 3.4% to ₹2,502, moving above the ₹2,450.10 price Blackstone sold at",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdXZrb1JlWHZMQXkzTXJ5dWJpV2luSnhyZzMxenlvSkJEWFlOYVlJQ3N0NGZEQkljMlFWUlE5b1dWQWRBV0prX3doRW1CVmw1Sl9hR3VhTmVXWGh3cll0Q29NbmZtN2RSUUxfZzVHVmY1eE5qQVFESEFxVWc3ZEtTUW81NVhQa2c1dmJEMlQ2dF9oNHVMNFJaZkJmLUdxNFhaMzZCSnlhVVBjY1JvbDBXeDdHLXZRZkJIeDNj?oc=5",
+    "source": "Business Upturn",
+    "published": "2026-12-15T05:42:43+00:00",
+    "official": false
+   },
+   {
+    "title": "Mphasis promoter cuts stake from 30.53% to 18.68%, yet shares rally 3%",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZ19mOHdBMFhYWjFBMDZSbm10a0Y2ME5lMVFhWnBqMV9rb1BIdDBlTDJiUXF6Vmk5RFkxZmJmenNKNWdTSEl0VWlSM1lTRG1ZWDdhU0t2NjFGT1NneEY1SkZCTURFbTZFX0ZjRTBkbS01TGRzOHJMNGdEUXdBZlFEaEk0V2t1MUpmZno1U0k0M1VsVTlIWGxQeEFKYnlXU1lrQl9WN3lMS2VRc1VJQ2pobVAtd9IBuAFBVV95cUxOeldpN2ZSR1lyZGdQQVVaTWJySTBadjNlSWVZcE02c1FzRXJURkZITlhkYXRpUnBkOWlmb19BUWxZYkpfdFl2WjUzS3U2QmpQd3NFR09BZkxrSEo4aEFTNTYwaUJoVG9yOHdYWE9vVzdPWGN3NTlzbXVCQUcxWTBsYzJNSUNEWVVJbnl5NEtIMGQxWDJLYXlNdWVlclA3UVpvdXRqMDRzWTVXM092Yy1pcHFYWllOdnZp?oc=5",
+    "source": "Business Today",
+    "published": "2026-12-15T04:24:17+00:00",
+    "official": false
+   },
+   {
+    "title": "Mphasis Ltd. Downgraded to Hold by MarketsMOJO Amid Mixed Financial and Technical Signals",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPU1F5aHgxV3JSS0ZaX1ZNR2tGT2lqbnFyNS1YNFpGZzNRWUg3SFdaTWpJelhSSWxxM3RBYXB6aS1mYVRESjRmZWZRVHRrX0RHYVM4MVNYc0VsQ2xpV2VmNks4cTJtNFprVmNWdW9Rd1hGWmhYVWl1NEdCVkZYVlQ4QWJCMGR5NkVMeDIwTWwyNlZldHJvU3U4WE9raDFMYlRmVWtiQ3dSRUpIRVZDTHBlMGdPUmdXMmFuVnhxSm0teUYyaWhGNjkyaHNMbmdkbzRaS3M3cXFzZEFBM3hESnlEZjZ4SHc?oc=5",
+    "source": "MarketsMojo",
+    "published": "2026-12-15T03:22:41+00:00",
+    "official": false
+   },
+   {
+    "title": "Stocks to watch today, December 15: Petronet LNG, UltraTech Cement, Mphasis, Apollo Hospitals, and others",
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWWg3cm5yTzZSWEFqaFdqN2V1bEVPOWRYSC1xVEtfdGdKQmxtMFZ1RktWNy1OMGl2YndDU0dKcWc3T0JQQ2kxam1hdkNzNnJ3NnVSdjk4c1lFM2IwcFBhVnZvX1RJcHhGMFFmT0t4aHpKTTlGOWw1Zk95N2RsQTVVVDN2ZHN4MTQzajdVbW9RdURLRl82cC1pb05IUkJjSml2OXRpUXRVMW9SN0FhaDNNak5ybVc0eUNWanQzalJiUEdHSnFVeDJkRFpYRDNKd3Q2NE1FaVNrVFlIUEtTOEhOTDFMMW45Z9IB6wFBVV95cUxQLWNGODNiVmxyYTFTUFNzVjhsT2NZYTA4MlFJT0FnMjVEY2JDdTFhb1prS18tSURfS3lFUGdBWmtEX2Q1YkdYSDdLY1FRaUZ2T1V6bFZsUDVZMUxpOWtidURVZkRMa3hCeWo1OFlqRGduYjFfQno1akxROVlQV043UjN2LTFFS0JQYlFfSVFDT205TG5VYWlqUTdvUXA0Skp3UVRNbzRDaVc3eHUtNk5KRnVmV1B1djVXT1R3VkhDQmJQeFNUWFBJeWVzR0JadUlRcC1mcTBFNUVPbG5WYk5paGsxcnZFYWhQaW9v?oc=5",
+    "source": "ET Now",
+    "published": "2026-12-15T00:37:19+00:00",
+    "official": false
+   },
+   {
+    "title": "Mphasis: Catalyst Trustee Re-Pledges 7.37 Lakh Unsold Shares Post Block Sale",
+    "link": "https://scanx.trade/stock-market-news/equity-markets/blackstone-reportedly-exits-entire-mphasis-stake-via-large-trade/57906935",
+    "source": "scanx.trade",
+    "published": "2026-12-14T18:52:00+00:00",
+    "official": false
+   },
+   {
+    "title": "Mphasis: Catalyst Trustee Releases 3 Cr Pledged Shares for Block Sale",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMVRLZlR4SzhhdjlMWUZPU2d6dWJ5UHlSWmo1Qm04ZE14MU5xVk5oZDBKWll3dlphUVVXUl9XQi16R3BrUkoxd1ExTXhEaDJBcU5zMjdycXh4THo2RW1VU0dnOVVTTi14LVhPdFBNRVlkSC1iZXVJZ1U3eExiQ1pkWXJLd1lud1lmbTBsZFhuLWg2STFhNUQ1V25hOXQ2alcyRWtmbTZDLXpoN2h0Ul8zTTRmZWxWczF5U1JMR2d0cWctTFNN?oc=5",
+    "source": "scanx.trade",
+    "published": "2026-12-14T15:05:59+00:00",
+    "official": false
+   },
+   {
+    "title": "Catalyst Trusteeship Limited reduces Mphasis encumbrance to 14.82%",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaTRlRFNpREtuREZqaDNHWU9NV2I2SXF2SDVIZnY4SVd3N2xsU1JMWWM1SHNsX3pnTVVGeFNFejBCN3RmUjNndThiSVAzM1N2TFFMU1h0dndsR05RcF92d0hYQkNSQnd4VnowZkVDc0RZNHhXRVJqMURqbTYwMzhBWGcyZ0F1S3dsbnRCSXZQaHZvQUoyUUFEc09paWVCZHZBMWliQTh0RWRLSmxC?oc=5",
+    "source": "Multibagg AI",
+    "published": "2026-12-14T12:13:50+00:00",
+    "official": false
+   },
+   {
+    "title": "Mphasis Limited Receives Release Disclosure for 58.30 Million Shares",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM0VmNE9aQy04c1hmWDJ4M3U5TERaNkVCVS1RcDZVLXFYZ1hqUjNEQ1l4ZmRSLUVrT09ZbGJMa0tYbmd2WjlLQ3pkRDBRNkJ1ekpYOENhc1NwMEJ2WWtRSTloM0hwMzJjT0JFSnl5TDg1SVFfMFRaQV83NTBNYlpUWHltcEdmZFV0U0hSTVFCMk9IRUNaWXc?oc=5",
+    "source": "Multibagg AI",
+    "published": "2026-12-14T12:13:22+00:00",
+    "official": false
+   },
+   {
+    "title": "Mphasis Limited promoter stake falls to 18.68% after sale",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMngxYl95VWR5allVRUZ2N2JtTk5tT04xX29FaUpWWGJ6SzJsaTFrb25Nb3dsR29RSG4wTlItd2JuX0ZIN0kwakpfNWpneC13Z3YxOXJZQ3QzQ3YyMTJuV1JQZXZObkU2dFFFbVhxMGVZaEhYMlhaT08zTDZaWjVQOWFRbDhXLUlabzh0Zm91eXJ4ZE5zSnhvSTdqaw?oc=5",
+    "source": "Multibagg AI",
+    "published": "2026-12-14T11:57:39+00:00",
+    "official": false
+   },
+   {
+    "title": "Mphasis Promoter Sale Cuts Holding to 18.68% After Block Deal",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQXYzVG1RdWRQaFJPM0cyQm1xcWJFb0pjclg4SDJOdEdPMWFKSk5Qa3NjWG9lNHNMU3lzenNOZnRndkFNM1pnT2M0MWwyLXUxUHpaWG12cmZkVnp2SThHa3R2ZkV6NmFiNGQ1NVI5N00zRGw4MXlGeVVLRUtlb09NZnRLOTlPN01Xbk9TSk53?oc=5",
+    "source": "Multibagg AI",
+    "published": "2026-12-14T11:57:06+00:00",
+    "official": false
+   },
+   {
+    "title": "Mphasis Ownership Shifts After 11.85 per cent Stake Sale by Blackstone",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTE9ScHVDclZreXVzYWRrNzNlVEJmVVZKTldjN3FyVEZ3S0kwbS1UUGU3bHo5UXpnTjkxeEdxOUxXZG9YeXpaeDEyQUtmeHh1QjVaN1BSSUtvT3g0OTdSR25XNmphZmFyTmdsalJqNHpDV0V2S2g2NWJ4RFh4VnFkT2prbnVCbExsUWlnWWJRc3Jicjh0T05ZVFRlN1JpLVlRQXpqTEREdWxyYlhwQ2VLNGM2bWpqMWQxdmdobmZ3QWxpcy15TExqZ0swTEZPbjM5NHZsaVhnd2FqZ1B6YjRPTk9B?oc=5",
+    "source": "Kalkine India",
+    "published": "2026-12-13T12:06:00+00:00",
+    "official": false
+   },
+   {
+    "title": "Mphasis Limited promoter reports 22.63 million-share sale",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUWpCbDItNzVIRTY4N2JyeTR2OElFeWNGc0IxQjdNMkh3bkF5alY1alQtV2NvdlJpckw0aGlLZnRQbDVmSVF2djhfaWl3YjRmWDhHSlo0b0NRVXNHcDJQd2RIdTRfZEUzbFZmSjVIXzM1TGhoZXozZVpyc3lXLWpxeC15N0tlWERYSmtzdmlfUXl6TDl2X2YtTFNvdW1MWjlVbzVQYl9YaGF5UnM?oc=5",
+    "source": "Multibagg AI",
+    "published": "2026-12-12T16:36:44+00:00",
+    "official": false
+   },
+   {
+    "title": "Mphasis (NSEI:MPHASIS) Stock Forecast & Analyst Predictions",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQbkJ0X0RxaUZQdWNqOEV3TTYtREFIWml6aWU3X0lsWmlXeGsxWFJMdUx2X2xYQ1NxWEM4Z1VvR2dUb3JpZkJ2N3VFOFlPaVBEM1RtUnl4YXRyNUVUSjk0cnJILV9SZm1vNGx2bEZMNlZYdGhLRUdPOG50MklrOTg?oc=5",
+    "source": "Simply Wall St",
+    "published": "2026-12-11T08:00:00+00:00",
+    "official": false
+   },
+   {
+    "title": "Blackstone Sells Mphasis Stake Mumbai US private equity firm Blackstone sold shares",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZXFBdk5WLUlVb05ZTklyQVhDUjhJR1VoQkp2Mk5GaWN3S0RVZGFqbXYzZFVSY0xLcDlCYWp0YVhRZzdER0dFRnhVVDExZ09CMzVqTGYzb3U3c1h1WDZ1aUt0c1pCYU9fb1VmSUhaa1pGVXJJUzlxM0FVRFhEMlJGVDBxdjI4ZlpPYUFlX2pQSkljeUNpejdZa1ctZXJLWjJCVnFISUZ6THNwcElRVEw3QUx1TUdJYmlnbUFYMWlNTlFGRWVjdEEzUVpNRzdaYk5pNEhWTG84UQ?oc=5",
+    "source": "TradingView",
+    "published": "2026-12-11T04:12:00+00:00",
+    "official": false
+   },
+   {
+    "title": "Stocks in news: Tata Group, Adani Green, Meesho, Lupin, Mphasis and Aditya Birla Capital",
+    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMkJVOXEtSVdtRlJkZExMSEtJN3Ixc3RJLWFjQ21DNGNBbG80MFZtbUpVR0E3TlNYMHU4N2NMVjZPZWtheGNjbDZ2R01KVVZ6RnlxU0VMbnI4R1FMQWZUZzVDUXp5ZS1Cb09NSlZfMS1wSUptSi1SWGpQQUMzTVdhSGVXZDlEZGVYLUN0bGVWaDZIM2dBWGJzYnZxeUEtT3NGVmZ2SzcwX0F6NHhqSXBDZURfb1dNRnFDTGlWQ1F6LVlmb1RBckdnNTV1SFNzcjd3cVhaZkNQalFOQXlFUkxsbWhCTG9jckhWQThub1N30gHzAUFVX3lxTE1JWVJMenlyT3BUcVVCV1ZwR2NrSVVPMVRpRFZmUFczelpKb3g1RHhFQjNKcGpXbkFnWEx2aDJadkVQa0VTekhQRDVjYjh1dDh6c2V0NWhVWnRtcUZINW1FSG5NWDEwVVZDRkpWa0EtZG5FRE9RbDJ0d2tqMkh0dURwMTQ5YjZGNTZXbjdZWE5OcnlJRURyT2hTcHVQOVpVcE1oeHBXbEhrLWFRSkZJY3FVNllRRXlxM1RFRV9zNEVUQ0ZRakZnMFo3eW9vWG05TzREY2tLTFJsX3c2U1ZoNEVNSmFuQWt1WTVwbE1EZy1GdXFKaw?oc=5",
+    "source": "The Economic Times",
+    "published": "2026-12-11T00:30:00+00:00",
+    "official": false
+   },
+   {
+    "title": "Blackstone sells neary 12% stake in Mphasis for Rs 5,545 crore; ICICI Pru among buyers",
+    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQaXNOQ2NsS1ByYmtvY19raUxsSkhDOTVHM2xkeTdsbWxmeVJVcFRiM3VzNWFDWUtHTm9kVFNfX1g5UDVSMVNRVURNMk1KZFR5d1FIa1E2WXM4dEgwSjZ3c1VQV1pXZHFPSUFiWF9CX2p2N2N6eWRDTk9UTEZuczQ3eTQzSlJyaUdHa2FUVHE4THdsQkc4UXVwLUlvQi1jM24zeHRzZEpWa2hSZnBOejRRU04wNlhINld5c1JPbEJZNVBDdEhVX1kxWVVuWUdKZXNxLTB6UHF0bk5aZnFTUWk5cjNMNlcyYXM1Q1F3Z05R0gHzAUFVX3lxTE5KZzZyX3ZUVGM1RzNHZG4wN2JlVk9tdlJzZVlqdzJBMURlRWRlQ3B2MzRaRUZsUWVBRnJ0aWh0d3hlLUhCNUl4cDNVLUJLTWxSSFN1ZlVvUTBUaEpQa2djczdySks1QmNDdVlvM0NtV0hSN0x6VGNycWdiUWczX3c2azFNYll3LWJodUl4YzdWMlRleGVjZXZiNURTaFp1ZHZXb1BpcmZmSnFQTzI3MWFqWmFsWl9RZURiS1h3N3ppanRWVVh6QVk2YkZOemswWVJudnR6eGNDYmxwcTNxVjR5bnB3aXBRUFNkRkEwbUhGOXNTdw?oc=5",
+    "source": "The Economic Times",
+    "published": "2026-12-10T17:12:17+00:00",
+    "official": false
+   },
+   {
+    "title": "Blackstone trims nearly 12 pc stake in Mphasis for Rs 5 544 cr ICICI Prudential MF top buyer",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQSUNSUUtscElPX1ZGcmdoMnROLXdtRWRERm5zeWVveUdSa2NaUS1iQlhiVkthenp0d0Z0bUlBM3NzX1JXUU41SWVBTS1tdjhyZzBDWVdnS1E0N3M4MFA0Tjk5QXRBc3JMS19qbEdleC13QjV0dmhqbG5sQUZpNDVHVHY2ckhCemJfUWZwQ0Q5V3dreUF5RU9td3F5WFMyZDhqNDBkcWxsQ1ZFTG1hUFQ1U0ZnOUVPVmlNb1ZMc1FTaTUxeWQ1V0xYdFhnd2htM0lLTmNsdmFKQVAxZVpSOW5lcVJUSENpcW030gHuAUFVX3lxTE04V2prODFKMGNuOGlpY3phT1RNTGxIdDBrY2RURklWaW41dDBqZjNSQnhJVmpGSXNUQjU1OVc5WW8zcHllVVlnXy0xWkltMnJ3ekhJLV9CNGRod1BXdjBPQzVOeUtkY281UnV2eEF5dGJ4RTV3REdBQ0I0eGEzdzhRRVlDenFjMFNnT3BYeWs0cXdXbjh3R1lxVDRoNnoxSmR6by1RdUpnQ3VoQjhWbHpiNXpsd2l5S25FODRrSFZhQ3ozeEZ3Mm9VakV5cVlId1JrbXpkQi1MeWxmcGo3bElBeVNLTkt5Ylo5RXVvbGc?oc=5",
+    "source": "The Week",
+    "published": "2026-12-10T17:00:13+00:00",
+    "official": false
+   },
+   {
+    "title": "Mphasis shares fall 3% on Blackstone stake sale reports | Check details, stock returns",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOeVRLa0haTnIycmpPUWpOMlZVUWR3OXdrMWFid014cHRxcjRYeGNuMm1GOVNVdVBPTWlUNlVCU3NYU3FsWnZPN21EQUNJQmRRUnhRTWNrOFc0bEEyX3kyUWJBX2FRMDhXRjQ4dVBFV3BZSEZuNzJSd2xnQUZQQVVsQ0wxQXF3TktEOHFwWE12Q0pieUtxM3hNX0xGc0JYcjNqWFZJdFpLbk03ejRCbkVCb3hPbXp4X2lJeExXeFgweldhc1Q1UDdYcHAyMWRGaU1kOU5hNjRWUl9TRE94S09vMW1NS0FMamPSAewBQVVfeXFMTUpjRHdTcXRPdWJLbHZYTDVTWmFfUWZGc1p5RVBrQW4xazBWUHJ0MGo5YzMyNTJqODEwdkdISGs5clExbHE5ZjhYWThlT3NjTFJyUFlYU0RVRGlKSTJjODZOa2xPWGxXOFV5WDhjTEpBUGJ1ZEZYSUk3clVCaEhja3NnVGNvTjV6bUlxcUh5WFZ6SllwV3IwTldoMFNtaW1CeTlvMEdHZC1HMldZS25jVmppbWwzS3plUTlIT2JuUGc1Nm95NGx5Z2VDa3RDbHB3enlMV1J4VmZiTGVMN1cydUs1OHBva0h3RTE4dlg?oc=5",
+    "source": "Livemint",
+    "published": "2026-12-10T12:04:04+00:00",
+    "official": false
+   },
+   {
+    "title": "Mphasis vs Persistent Systems Share: P/E, ROE and Q2 FY27",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04Q1M3cVl5S0tPVlhnZkFTNTRXN25OQ0s2Zzcwd2FvS0hoQWd2N25nbzhjT09YaXU3QURsNHNYM3Jqb2M2eVMtM3BRZGhYQlVWdzdHYXlZWTVweE5QaFhGX05PcUN6LXdYMzc4ag?oc=5",
+    "source": "Univest",
+    "published": "2026-12-10T07:47:00+00:00",
+    "official": false
+   },
+   {
+    "title": "Blackstone plans ₹4,159 crore Mphasis stake sale via block deal",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOFNfX2R4Q3RjWDk4bnJiM1gyU0cwLURhOUtVbjlVN0pISlNMRTZSeC1XTFA1dTlBaE9ONmtqS0FPQ1NQMmRYdGRoaE1wQnU3NGMxbHU1RmVlSEZydk5MZ21YQ2dzYldvQlNzRHpGQkg3THg1T1VFUTluWkNHa19kMTRreXFmNnQtWEZ2c3cyWnRCVHB4?oc=5",
+    "source": "FlipItMoney",
+    "published": "2026-12-10T06:33:50+00:00",
+    "official": false
+   },
+   {
+    "title": "Mphasis Block Deal: 11.8% Stake Sold, Shares Slip 3%",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWFVKTjhzeHlmdEF1bDRjY3BtZGFvckJPWDNxc2hsUC1zandFZmlFX3FNc1ZzNVd1TkJTWUlJREVELTd6bTRMN05NU1NkUC1vMk9QblJOV2hfYlpJWVVOOUF3S0FESjltcVMxeXZhU0ZJWjFXOHNObEgxaWRVOGZGWmViaVpBMXlQdTE4cTF1eXp5S3ZBSEduNDctLWJmNDV4S3d3UEQ4UEZFSWREaHdJeFhsUQ?oc=5",
+    "source": "Univest",
+    "published": "2026-12-10T05:54:00+00:00",
+    "official": false
+   },
+   {
+    "title": "Mphasis Block Deal: Blackstone Sells $450 Mn Stake at Rs 2,390",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdUxBeVdxWnYzLTFJSVU2NmZZUjYwN0R2ZTFhbzJ6Ry1IZ0UxeVBKOXNWdlVLd3RrTkxCdW45bFJSN1BSWFFCU1NFWFpQT3RyMk9xZ2xOQ2d6aHE2WlNDUGZXdGFwd0l3ZDVpYnZMaElGMl9iYkszemFZNmNmc25YUjFvNWdZR3NMR2t0MmpkTEtDTDZYUTY3QjJiM1VTU3hib1BBZ3Z1MFdqLVFfUEtoampoR3I?oc=5",
+    "source": "Univest",
+    "published": "2026-12-10T05:50:00+00:00",
+    "official": false
+   },
+   {
+    "title": "Mphasis, Meesho and Groww See Nearly ₹10,000 Crore in Block Deals as Mphasis Leads With 11.8% Stake Sale",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZEFsTlJkZ2hKZnN2ZHlzemRRWGVxQTc0YjJwdkZmRHktV1FUU3c3bDlTbGpsaXVEZkNCVFJBaVhRUEhzZklndngyNzNMSmN1S1VsQWtGTFNRdnc5TDRrcjU3ak9BYV9kbHA4S282QUY0cUYzMHNSTFlmVEhKN1VYNVlWajJqRzl1VFhOOUstWE9UOVFWYmNTY2hwX1NFMFBWWnNOeXAzVktxb2RFYndIRG5WSXZPMldSejdkU0VVRnpuN3ZPdUNJZzl1dFFsc1RjeFVsVW1yRG1sVVo4VzdJ?oc=5",
+    "source": "Kotak Neo",
+    "published": "2026-12-10T05:34:37+00:00",
+    "official": false
+   },
+   {
+    "title": "Stocks in Focus Today: Mphasis, SAIL, Zydus, Encube, NTPC Green, Coal India",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVWEzaUpxUF9nN29lakU1MjFhUm4tWnl0WDVpcS1yX2p3M3BHVGpLNzloUW0wakFTckhSSENoLVNCR2lHNlJNbWJ5V3h4UTVVX1NZb3ByV1FqNGdNVWhxS0I4aE1YQk40UkZwMGZDTk01YnM3TV9DOHp0eGYxSGYybnliYTJ4SU9RZkZLS3RwbF9oWC1WUXVzRXVER0s?oc=5",
+    "source": "FlipItMoney",
+    "published": "2026-12-10T05:03:47+00:00",
+    "official": false
+   },
+   {
+    "title": "Mphasis drops 3% after block deal; SAIL slips 5% on OFS launch",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQT0o0T2hGYV9LS0IwUmdLdHpxX29yMlpRSEZLa3BvYzh0cHRENnYtWkNDTmMxb3JhMFowRXVsMmJVRlpubUgyT3dDMUhiM1BvTUZmdlFvdXNnazlxR25PUXlFM1prV0h2aTRLS01RNXItbnBrMHZJbi1nUm1TY1JkWlFpWWo5bVROMzJHUTN4MA?oc=5",
+    "source": "FlipItMoney",
+    "published": "2026-12-10T04:43:46+00:00",
+    "official": false
+   },
+   {
+    "title": "Price Action: Mphasis falls 3% on block deal; SAIL sheds 5% on OFS launch",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTmdRNWl4LUEwYnkyejVmeHpjVWlBTUc1WG9wNFhkYTVFQkI3Njh5SmFJNUxNTWpVXzNHUnpPaU5WQzVLMlN3U0JGTkZJRUFNS0txZFRJX1RTU2s0V3VGX2ZEVjBYVWgxT1UxRDFnb2U0T2tYNEZmejRvRWtrM2hiREl4b1ZFMm5Icmp5eUs5R2dDa1A5bUZTd3l3NWdOc01vSnVodmVsRDR4QjhvVko3MkFXTzdGMWZvUXJXSFd5VDZqdHpidFRtUXpnNnJRQdIB0wFBVV95cUxOclpsQW5HTTBKR2dmZGYtN2txTUJxdnZxb004WXhHNUVoaXA3ZlhpZXloWUFmeEJUUDQ0R2RwdTlwQy1uTkdCRzhvTEptV2tENXFpMXh4OUxQcXhCVHpsN0RuUkZ5UGlDcl9sXzEtTHJrUmJRMEVQbXdNQUFjSXY0SzYzTEdHOFVTbkd0UWdTbXN3Q3gxS0FvWlhjVUNjcGNfV29LU09vSE1yUWF4amgtUEVGcEFrM0ExUTZPVi1yOGRyb0lWSjNlemFUTXI2TmMyQ0JN?oc=5",
+    "source": "Moneycontrol.com",
+    "published": "2026-12-10T04:34:42+00:00",
+    "official": false
+   },
+   {
+    "title": "IT Stocks to Buy Before Q2 Results: TCS, HCL Tech, Mphasis",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQi1Zdk5uTjBXWTVGNlJqZTQ3bmJyYjVMTzRBQnozQnNaVGFVcmNDVjJQZTJwaFZjUTlsOUVuQ01lVm1rR3h6emlvemtRUzFUcUdwNXd5amhuS1l5VDhxOURQRERrSVBBR3k3SFBBOFozTUFyY2ZlSnlyNG1sUlBsT0g0R3JEWDA?oc=5",
+    "source": "Univest",
+    "published": "2026-11-20T08:00:00+00:00",
+    "official": false
+   }
+  ],
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Mphasis",
-  "analysed_at": "2026-12-17T17:40:36+00:00"
+  "analysed_at": "2026-12-17T19:15:50+00:00"
  }
 }
