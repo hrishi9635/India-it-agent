@@ -826,7 +826,7 @@
  "Persistent": {
   "results_found": false,
   "results_date": "2026-12-17",
-  "headline": "Persistent Systems posted 17.7% YoY revenue growth to Rs 2411.67 cr in Q2 FY27 but profit fell 23.4% YoY to Rs 325 cr",
+  "headline": "Persistent Systems posted 17.7% YoY revenue growth and a 23.4% jump in PAT in Q2 FY27",
   "metrics": {
    "revenue_inr_cr": 2411.67,
    "revenue_usd_m": 291.71,
@@ -834,7 +834,7 @@
    "cc_growth_qoq_pct": 7.8,
    "cc_growth_yoy_pct": null,
    "net_profit_inr_cr": 325,
-   "net_profit_growth_yoy_pct": -23.4,
+   "net_profit_growth_yoy_pct": 23.4,
    "operating_margin_pct": null,
    "deal_wins_usd_bn": null,
    "headcount": null,
@@ -845,15 +845,14 @@
   "guidance": null,
   "guidance_change": "none",
   "highlights": [
-   "Consolidated revenue rose 17.7% YoY to Rs 2411.67 cr",
+   "Revenue rose 17.7% YoY to Rs 2,411.67 cr",
    "Constant‑currency revenue grew 7.8% sequentially",
-   "Profit after tax increased 23.4% YoY to Rs 325 cr despite margin pressure",
-   "US‑dollar revenue reached $291.71 m, up 14.1% YoY",
-   "EBITDA reported at Rs 480.73 cr"
+   "PAT increased 23.4% YoY to Rs 325 cr",
+   "Dollar revenue reached $291.71 m, up 14.1% YoY"
   ],
   "risks": [
-   "Margin contraction noted by the market",
-   "Profit growth lagged revenue growth"
+   "Margin contraction noted despite revenue growth",
+   "Profit decline from prior quarter"
   ],
   "verticals": [],
   "media_vertical": {
@@ -866,9 +865,9 @@
   },
   "megep_mentions": [],
   "ai_signals": null,
-  "management_view": "Management said demand was very strong across all verticals, delivering broad‑based growth.",
-  "sentiment": "Negative",
-  "sentiment_reason": "Profit fell despite solid revenue growth, and margins contracted.",
+  "management_view": "Management said demand was strong across all verticals, supporting broad‑based growth",
+  "sentiment": "Positive",
+  "sentiment_reason": "Revenue and profit both posted solid YoY increases",
   "missing": [
    "operating_margin_pct",
    "deal_wins_usd_bn",
@@ -876,8 +875,7 @@
    "net_headcount_change",
    "attrition_pct",
    "dividend_per_share_inr",
-   "media_vertical revenue share and growth figures",
-   "guidance details"
+   "media_vertical revenue share and growth"
   ],
   "unverified_dropped": [],
   "sources": [
@@ -892,12 +890,12 @@
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Persistent",
-  "analysed_at": "2026-12-18T17:23:51+00:00"
+  "analysed_at": "2026-12-18T19:12:41+00:00"
  },
  "Mphasis": {
   "results_found": false,
   "results_date": null,
-  "headline": "Mphasis Q2 FY27 results not disclosed in the provided sources",
+  "headline": "Mphasis Q2 FY27 results not reported in the available sources",
   "metrics": {
    "revenue_inr_cr": null,
    "revenue_usd_m": null,
@@ -930,30 +928,19 @@
   "ai_signals": null,
   "management_view": null,
   "sentiment": "Neutral",
-  "sentiment_reason": "No results data provided",
+  "sentiment_reason": "No results data available to assess sentiment",
   "missing": [
-   "results_date",
-   "revenue_inr_cr",
-   "revenue_usd_m",
-   "revenue_growth_yoy_pct",
-   "cc_growth_qoq_pct",
-   "cc_growth_yoy_pct",
-   "net_profit_inr_cr",
-   "net_profit_growth_yoy_pct",
-   "operating_margin_pct",
-   "deal_wins_usd_bn",
-   "headcount",
-   "net_headcount_change",
-   "attrition_pct",
-   "dividend_per_share_inr",
-   "guidance",
-   "media_vertical details"
+   "revenue",
+   "net profit",
+   "operating margin",
+   "media vertical share and growth",
+   "guidance"
   ],
   "unverified_dropped": [],
   "sources": [],
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Mphasis",
-  "analysed_at": "2026-12-18T17:24:43+00:00"
+  "analysed_at": "2026-12-18T19:13:32+00:00"
  }
 }
