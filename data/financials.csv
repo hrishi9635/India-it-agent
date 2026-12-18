@@ -41,7 +41,7 @@ HCLTech,HCLTECH.NS,2025-06-30,Q1 FY26,operating_income,4942,HCLTech Q2 FY26 inve
 HCLTech,HCLTECH.NS,2025-06-30,Q1 FY26,revenue,30349,HCLTech Q2 FY26 investor release
 HCLTech,,2025-09-30,Q2 FY26,net_income,4235,HCLTech Q2 FY26 investor release
 HCLTech,HCLTECH.NS,2025-09-30,Q2 FY26,operating_income,5550,HCLTech Q2 FY26 investor release (EBIT 17.4% incl. 55 bps restructuring)
-HCLTech,,2025-09-30,Q2 FY26,revenue,31942,HCLTech Q2 FY26 investor release
+HCLTech,HCLTECH.NS,2025-09-30,Q2 FY26,revenue,31942,HCLTech Q2 FY26 investor release
 HCLTech,HCLTECH.NS,2025-12-31,Q3 FY26,ebitda,7797.0,Yahoo Finance (INR (label said USD; checked))
 HCLTech,HCLTECH.NS,2025-12-31,Q3 FY26,net_income,4076,HCLTech Q4 FY26 investor release (reported; 4795 excluding labour-code charge)
 HCLTech,HCLTECH.NS,2025-12-31,Q3 FY26,operating_income,5329,HCLTech Q4 FY26 investor release (reported EBIT incl. Rs 956 cr labour-code charge; 6285 / 18.6% excluding it)
@@ -93,6 +93,7 @@ LTM,LTM.NS,2025-06-30,Q1 FY26,ebitda,2041.5,Yahoo Finance
 LTM,LTM.NS,2025-06-30,Q1 FY26,net_income,1254.1,Yahoo Finance
 LTM,LTM.NS,2025-06-30,Q1 FY26,operating_income,1406.5,Yahoo Finance
 LTM,LTM.NS,2025-06-30,Q1 FY26,revenue,9840.6,Yahoo Finance
+LTM,LTM.NS,2025-09-30,Q2 FY26,revenue,10394.3,Yahoo Finance
 LTM,LTM.NS,2025-12-31,Q3 FY26,ebitda,2229.9,Yahoo Finance
 LTM,LTM.NS,2025-12-31,Q3 FY26,net_income,970.6,Yahoo Finance
 LTM,LTM.NS,2025-12-31,Q3 FY26,operating_income,1737.1,Yahoo Finance
@@ -117,6 +118,7 @@ Mphasis,MPHASIS.NS,2025-06-30,Q1 FY26,ebitda,783.82,Yahoo Finance
 Mphasis,MPHASIS.NS,2025-06-30,Q1 FY26,net_income,441.7,Yahoo Finance
 Mphasis,MPHASIS.NS,2025-06-30,Q1 FY26,operating_income,570.95,Yahoo Finance
 Mphasis,MPHASIS.NS,2025-06-30,Q1 FY26,revenue,3732.49,Yahoo Finance
+Mphasis,MPHASIS.NS,2025-09-30,Q2 FY26,revenue,3901.91,Yahoo Finance
 Mphasis,MPHASIS.NS,2025-12-31,Q3 FY26,ebitda,812.55,Yahoo Finance
 Mphasis,MPHASIS.NS,2025-12-31,Q3 FY26,net_income,442.19,Yahoo Finance
 Mphasis,MPHASIS.NS,2025-12-31,Q3 FY26,operating_income,608.83,Yahoo Finance
@@ -141,6 +143,7 @@ OFSS,OFSS.NS,2025-06-30,Q1 FY26,ebitda,846.3,Yahoo Finance
 OFSS,OFSS.NS,2025-06-30,Q1 FY26,net_income,641.9,Yahoo Finance
 OFSS,OFSS.NS,2025-06-30,Q1 FY26,operating_income,828.6,Yahoo Finance
 OFSS,OFSS.NS,2025-06-30,Q1 FY26,revenue,1852.2,Yahoo Finance
+OFSS,OFSS.NS,2025-09-30,Q2 FY26,revenue,1788.8,Yahoo Finance
 OFSS,OFSS.NS,2025-12-31,Q3 FY26,ebitda,880.1,Yahoo Finance
 OFSS,OFSS.NS,2025-12-31,Q3 FY26,net_income,609.6,Yahoo Finance
 OFSS,OFSS.NS,2025-12-31,Q3 FY26,operating_income,803.8,Yahoo Finance
@@ -165,6 +168,7 @@ Persistent,PERSISTENT.NS,2025-06-30,Q1 FY26,ebitda,666.25,Yahoo Finance
 Persistent,PERSISTENT.NS,2025-06-30,Q1 FY26,net_income,424.94,Yahoo Finance
 Persistent,PERSISTENT.NS,2025-06-30,Q1 FY26,operating_income,517.81,Yahoo Finance
 Persistent,PERSISTENT.NS,2025-06-30,Q1 FY26,revenue,3333.59,Yahoo Finance
+Persistent,PERSISTENT.NS,2025-09-30,Q2 FY26,revenue,3580.72,Yahoo Finance
 Persistent,PERSISTENT.NS,2025-12-31,Q3 FY26,ebitda,773.56,Yahoo Finance
 Persistent,PERSISTENT.NS,2025-12-31,Q3 FY26,net_income,439.45,Yahoo Finance
 Persistent,PERSISTENT.NS,2025-12-31,Q3 FY26,operating_income,632.49,Yahoo Finance
@@ -189,6 +193,7 @@ TCS,TCS.NS,2025-06-30,Q1 FY26,ebitda,18413.0,Yahoo Finance
 TCS,TCS.NS,2025-06-30,Q1 FY26,net_income,12760.0,Yahoo Finance
 TCS,TCS.NS,2025-06-30,Q1 FY26,operating_income,15539.0,Yahoo Finance
 TCS,TCS.NS,2025-06-30,Q1 FY26,revenue,63437.0,Yahoo Finance
+TCS,TCS.NS,2025-09-30,Q2 FY26,revenue,65799.0,Yahoo Finance
 TCS,TCS.NS,2025-12-31,Q3 FY26,ebitda,19160.0,Yahoo Finance
 TCS,TCS.NS,2025-12-31,Q3 FY26,net_income,10657.0,Yahoo Finance
 TCS,TCS.NS,2025-12-31,Q3 FY26,operating_income,16926.0,Yahoo Finance
@@ -213,6 +218,7 @@ Tech Mahindra,TECHM.NS,2025-06-30,Q1 FY26,ebitda,2154.0,Yahoo Finance
 Tech Mahindra,TECHM.NS,2025-06-30,Q1 FY26,net_income,1140.6,Yahoo Finance
 Tech Mahindra,TECHM.NS,2025-06-30,Q1 FY26,operating_income,1477.1,Yahoo Finance
 Tech Mahindra,TECHM.NS,2025-06-30,Q1 FY26,revenue,13351.2,Yahoo Finance
+Tech Mahindra,TECHM.NS,2025-09-30,Q2 FY26,revenue,13994.9,Yahoo Finance
 Tech Mahindra,TECHM.NS,2025-12-31,Q3 FY26,ebitda,2344.8,Yahoo Finance
 Tech Mahindra,TECHM.NS,2025-12-31,Q3 FY26,net_income,1122.0,Yahoo Finance
 Tech Mahindra,TECHM.NS,2025-12-31,Q3 FY26,operating_income,1891.9,Yahoo Finance
