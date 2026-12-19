@@ -33,6 +33,14 @@
    "snippet": ""
   },
   {
+   "title": "Tata Consultancy Services Ltd",
+   "link": "https://www.reuters.com/jp/markets/companies/TCS.NS/charts/",
+   "source": "reuters.com",
+   "provider": "Bing",
+   "published": "2026-12-18T16:00:00+00:00",
+   "snippet": "ロイターは、トムソン・ロイターのニュース・メディア部門で、毎日世界各地の数十億人にリーチする世界最大級の国際マルチメディア通信社です。デスクトップ端末、世界の報道メディア、業界イベント、そしてダイレクトにビジネス、金融、国内・国際ニュースをプロフェッショナルにお届けします。"
+  },
+  {
    "title": "Accenture Q1 Results: What They Mean for Infosys, TCS, HCLTech",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMXdKZW5GazluUFZCYXQ2Z0NTdTV5RVNQbnNPWUtJM0tFT3hlck5Hb0otdkdUV1F4OEZieWtkcTJLbU53ZFd0TWctNDV3SzhVclFuS2x2bk9GOFY5U0s3bXJaWEJ5dEFUZTRQQjBCUHZIdUZJTk02S3FjUFJFcWJoQ2pNb296S1F6T1RDdHhBNWhMMHBNdmk1X2kyeDhoWG14UzZZcENRTQ?oc=5",
    "source": "Univest",
@@ -293,7 +301,7 @@
    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMWViMHBGczVuM1E1LW9faWNOXzhJQ1J6QjdGdjlIcnlsMmlGNWZFQTJtdWtvWk9ZVUlMbURzVjhrQVFlTTl2MENucmsyT293Vkx2aHFNTTFPdno1THA1eWNMNjlVdFoxb1pzTUlFaHJDcWFZbEFhLV8xTDFULV9JamdhSlFUUWRERTVpUGRKSmI5M3YzZUxMSHpIcEQ2VnhKQTdueHpkaHl5OUZOSnc5dTZuNlZ4NkNaMy1xTDNTRWFQc3lSZFktMU41LUNZRUVCbmRaWk5GdkQxS0lxTTIzVUxORzFfQdIB6wFBVV95cUxNWWtKeWFocGxudUE0YkEyT3AzVVVFOVNsTWJLUkc2ekZzX1FuQndfMTlvWDI1di1pMWU4a3FNYTlIMEZvdURadXJRNDM0YXF0RWx5UFEtbGRmQWNXbklMWlhLV2RBdjJ3c3B2UkM0ekh6N1hCM0tlS0xVUGhmWGxLS1dvS1phYVo5ZTNZWDdNMzJuS0g2ekxlVkIyVTQ1ZXVtNFFKTUp3ekZteDNndUlYM3Z2VTlPd2wzTXE4TERqZHBVQmpTaW1aZjZlR216SnJWY3ZpaGc1aUFtUXhlcFVLY2lHUDhCX2VySEhN?oc=5",
    "source": "ET Enterprise AI",
    "provider": "Google",
-   "published": "2026-12-11T07:40:58+00:00",
+   "published": "2026-12-11T08:00:00+00:00",
    "snippet": ""
   },
   {
@@ -310,14 +318,6 @@
    "source": "https://www.metroindia.net/",
    "provider": "Google",
    "published": "2026-12-10T16:54:03+00:00",
-   "snippet": ""
-  },
-  {
-   "title": "TCS bags multi-year AI-led IT transformation deal from Belgium’s Agfa",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPakM2dGEtVUJCQ1c2eEY5aEx6Qm9aSm1tX3JudUloS0xPaWY5VklMRHZnMkthTHpjQ1FLLU1lSWlFNmxTU1hsdXB4UjRQX0lDWUxWRTZ5VWxuaVNoX2lqcE5jUVowV1BGX2J1cXhIZUNWZl9mVC1jVDZpMWljdlVhZHlNV1BVenlOUHN2NEdlZGdXRHYwSkF2ekJHM1R5NGhjUWdmYUgwYllxeTR5cGI4UlFSYkt5SF9yOUpnZ2lPSTUxRVZ5YVE5VzRLZnFGMjM5aHRBTldLSHA4cVNoVjJpeFhRVzlhSEYyeFHSAe8BQVVfeXFMUEU0dmNKOFJxOTVhRmxUQ0NMQW80anpvQk1sbGlTV0h4YnJEOGRVTTNtclFGLTg4UHhEb29FNnBxY3FqYURsTnFXOEJGcnRlb0diLWpVemFQQnlub3V2ZVpVcl9PWXJHOVZNbV9TNVUyRENyMjlydG92dDZyM0Mzd1dvbnZlVEN4SjJ3TTdINXVaaENiOG8wMnB5V05TaExFWGNtMFN1UWN4VFlpcmFfZXRnTzExaDd5b2stRVRXODhJS0lJNU16bzZyRHJnN09sVWhrTmd0UEFabGkyaDEtT25COE9aSzk2czlvMWFuYUE?oc=5",
-   "source": "The Times of India",
-   "provider": "Google",
-   "published": "2026-12-10T16:19:00+00:00",
    "snippet": ""
   }
  ],
@@ -443,6 +443,14 @@
    "snippet": ""
   },
   {
+   "title": "Infosys Q4 results",
+   "link": "https://economictimes.indiatimes.com/markets/infosys-q4-results",
+   "source": "economictimes.indiatimes.com",
+   "provider": "Bing",
+   "published": "2026-12-17T04:56:00+00:00",
+   "snippet": "Infosys Q4 Results: The company reported a 21% year-on-year rise in net profit to Rs 8,501 crore for Q4FY26, with revenue up 13.4% to Rs 46,402 crore. The company recommended a final dividend of Rs 25 ..."
+  },
+  {
    "title": "Nifty IT falls 2.7% as HCL Tech, Infosys lead sell-off",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRkplNXN5WDExbjJkNFFSUVV1eUNZRkVHT1hkSTlyRDZJT1cyS0VVRERZU1YtUmJXRjB5cUROUEg5OW53dDVsTU1uY1BIMVkxX1QtYW12dWJrNlk1TllDREl2TEZPWC1jZUxqR2M0dzdQdkk0c3E0VF9TWDMyckV4aW50b0RIajVNeUVPUGVqLVpnVHAzbFBrMGRqSTAxZFdtQm15RUxMQVc3VXhLQnlGS0tuUXIzcEJxNy10RTBfQVctU0hV0gHKAUFVX3lxTE1PRTUta0dCMDY2OVlzMkFSNjdZTWVncjcxMDRtcDZPa1p0b0E4NlNMdUE2QWNyajJkSU5aMGRZLWVyaDhmd3hTUGZuQllEeHk0RVd2M3YtaHlFS0Z5b2NkNlpvYnhFYlQ2c2VpU1VoTTNPVzdoRFhtTU9iNXFxYzRNTDg4RFRuVHJUekRlV1h4TVJ2Y3ZqUU4zcC04LXlHUDlKcGhyLW8xQ3dCQzJONDFZcjU4ZzJyY0g5TTM0Rm5fMnBfOU9fVEdTNXc?oc=5",
    "source": "The Economic Times",
@@ -531,14 +539,6 @@
    "snippet": ""
   },
   {
-   "title": "Infosys Q3 Results",
-   "link": "https://economictimes.indiatimes.com/markets/infosys-q3-results",
-   "source": "economictimes.indiatimes.com",
-   "provider": "Bing",
-   "published": "2026-12-15T16:00:00+00:00",
-   "snippet": "Infosys shares fell sharply on Monday after the IT major cut its FY27 revenue growth guidance to 1-2% from 1.5-3%, citing pricing pressure and a challenging demand environment. While Nomura remains ..."
-  },
-  {
    "title": "Infosys Q3 quarterly results FY 2027 date and time: IT major's December quarter earning schedule out; stock down 28% YTD",
    "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQM29XUVJvOWY4dVFZLWtabTB3Y05oWlhnZ09USklzcW5TM3RoTk4ySzBmZlB3dnV1V3BTa3NldHBHSzRiNk0ydk9rQ2ExZVNOY0U2eXF0aFczbE50czNKTXZTRk1fZWc5OGZtbjNabUhIZmUxYWdqRjQweGpGdHNtRUcxQWxIbTNSVjVqWmk4THZac1RTeVY3ZmoyTnNFSExSU0JaUng4TVROZ2ZMM09hSkQ4R1g4dUI1WUpZOUhTaEdfSFpLSHJxSHl4ZUdja0JueXN3MURfWXpMVTk5ZXlsTXVaNnhvdWNsUUhFXzVfc00xS0VCRU5TOElBNkZfR2ZNUjhpMzJBNlRvRE1SUE55U2F2UUHSAZoCQVVfeXFMTmxDTWRva1IwQ05USWtUc2J4VWU1cHJWZVBVVXdkd3MwUThJU1FVU0NFaGZJUE5qWFhQUzNlQnM1RFR4SW1GT0Z4M19Mc2pXYkhZcUxXM1Nqc1d3OG5rN054bUxMQjU1dTNzWE80VTc4ZUZ0YUEwNXJrTVRKRFl3dHFjbTI1SHdmamYwREY4cDdLaEdUQTJ0eXd4Yms2V1puaWJYT0p4VGtET3l0QXV5dzNFN1JtTEdTeUNOczlhckZNM05iTk53Ym9QV2I1b0FBZU9CS3JUWVpQU2hzeHpLTXpKUm1HWFoxZ0NQSEFULUNjcXN6eExaWHQ3U1ZnZVY1ZFliUENmTDMyTkhzR0ZMNVdmZ2hCVURZQ0xB?oc=5",
    "source": "Livemint",
@@ -595,22 +595,6 @@
    "snippet": ""
   },
   {
-   "title": "INFY Share Price Today - Infosys Ltd. Stock Price Live NSE/BSE",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4zZmU3SmpYRTVHcTdlZFpiRzYzR0I4aUV5dnlnZTBxYUVrZTdnSmw0alFfWTZFX2hqMHlyWHpOOVR4Zk5PTFJ4a3VfOEVBN3U5R0xxcU1pZTNlTDgxM2x1MmJ0SUo3ZnBXRGJyTVFVYU9zUkZtV2o4?oc=5",
-   "source": "Univest",
-   "provider": "Google",
-   "published": "2026-12-15T08:00:00+00:00",
-   "snippet": ""
-  },
-  {
-   "title": "Infosys recognized as Leader in Forrester Wave for infrastructure outsourcing",
-   "link": "https://scanx.trade/stock-market-news/companies/infosys-recognized-leader-forrester-wave-infrastructure-outsourcing/58873424",
-   "source": "scanx.trade",
-   "provider": "Bing",
-   "published": "2026-12-14T17:43:00+00:00",
-   "snippet": "Infosys recognized as a Leader in Forrester Wave Q3 2026. Earned highest scores of 5/5 in five key criteria including resiliency and talent strategy. Operates in 59 countries with over 320,000 ..."
-  },
-  {
    "title": "Infosys and 9 Other AI-Related Stocks With Low Debt to Keep on Your Radar",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRTFyMlBsVmpqcUFEXzkxZ1VwbFNDWmtXdUJyWG9rMVJUZ1NNejlndTU4Q0hBeHNscTRubWdsc2cxNTI5VkFpUHk1S3YzNmNtTWZPWnlGT1M5X0NIU05yeVZzYkFOZXdyQ2FsdzljX05pMmpSZjZMekE5WlRzZkx6Wi0wbEpINXF6R2J4MTVqUFhrWEttd0VUNGNhRk5PWlJoUzFMdEtWem0yZTBqZEh0bkFScmxRU01FQ09PZg?oc=5",
    "source": "Trade Brains",
@@ -640,6 +624,22 @@
    "source": "Univest",
    "provider": "Google",
    "published": "2026-12-11T10:48:00+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "INFY Stock Price and Chart — NSE:INFY",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTNGNjNDFJWU1YenVETEJSRVVHaWdONnpZX3FBakhzQ2xsWEk2Qy00WTVHaGoyemFseGhlay1LSTZUTEpxZmVKajFjNDltRFZXbGRvbUtHZG8?oc=5",
+   "source": "TradingView",
+   "provider": "Google",
+   "published": "2026-12-11T08:00:00+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Infosys Vanguard Insider Trading Case: SAT Upholds SEBI Order",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQU1ZIdThtOFlQSDhWYmNuUkptZ1NTZGg0YmlvaE43TlkxNXM0dC11R2F3dlo5UHBPeW52VHpobTBuc2xYdzZjZG5JcVVmcW1yektrZjVsZnozVzl0UkZKZVhKdC1UZ1RmeVN0OFV4MG1tMUtPUUIxSngwei0tSWNzNjJYYVpKNm50VUFmNDZSbjhTV2ZaazQwN3VrN2FuUWlUY1RiY09qb201TWJ1WkhJY0FHQW1GZw?oc=5",
+   "source": "Univest",
+   "provider": "Google",
+   "published": "2026-12-11T06:52:00+00:00",
    "snippet": ""
   }
  ],
@@ -917,14 +917,6 @@
    "snippet": ""
   },
   {
-   "title": "HCL Technologies Clarifies Report On $500 Million Deep-Tech AI Fund",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWnZuZG9hZU9abEt0eUZ5R3F6WGxaY2d2anhGcmVDaXFJYlExVEtWa1lTdHVFMmpLX1RnOUhDOGNQN2ZmX1BIQVZkX2ZPR0t6eDVhTGtRWl9pRHJQck5MQXQtV3BtSE1KRW1RaUJiWHhMUWhHT1hpd2psRHhlSjhMcFpRN1BPejdxSXRhWG55MFQzME5sU2Jn?oc=5",
-   "source": "Sahi",
-   "provider": "Google",
-   "published": "2026-12-08T03:58:43+00:00",
-   "snippet": ""
-  },
-  {
    "title": "Infosys vs TCS vs HCLTech: What Sets India’s Three IT Giants Apart?",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdUJNTC1XcmxXQWYtTGpOWFdybEpnWWFuOWc3VWp0SkVldmJZQ21uTmdmY0tNV1U2cjU3eHRtVkNnTFUzdkxoWDJnR2kxMnF0Ui1palBLQ3pNU3JRaldlMHBOaFV2MjJ1WjZsTXQ4bWx4ZGdvUWxvbnFlVmlBYy1jNF9XOWFQUzRQSWplSXQwNklWQWpndDBjWXh1eTBTZWpDcXoyWl96cUJ6NGhKQkJjSXpxdw?oc=5",
    "source": "Dalal Street Investment Journal",
@@ -963,9 +955,25 @@
    "provider": "Google",
    "published": "2026-12-07T06:34:39+00:00",
    "snippet": ""
+  },
+  {
+   "title": "HCLTech mulls $500-M fund for AI, deeptech investments",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ25wNkM3dnVtX1pBdGUxczNmb3B0b0hfQm9YQjZhZXRMN2VwRFQ3VTVrS2JoQ2E4T0prNVFtaU5KLWxHWjdQTjJ6UU5lcm5VUWJLRTlEMUxpOU9BeWdJSGJBTFM1T1VIMTdHT2NxYVpGMGhMTHNpdlYwQ1NaZ2NKWVJhNE4xbklQSXdyTm9KOUZyOXlNMW4yc0RvdVJiUWlVbGdxRTFjMEVLZw?oc=5",
+   "source": "Venture Intelligence News",
+   "provider": "Google",
+   "published": "2026-12-07T06:34:39+00:00",
+   "snippet": ""
   }
  ],
  "Wipro": [
+  {
+   "title": "Tech Mahindra beats Wipro market capitalisation, but IT stock wins on returns, revenue and profit? Check comparison",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPeHl3eDkydGZseDMwRVoxanRDQjlpcV9jV2xBWThQMEZqWnBxTnB0aUhqMlBIWkZMMHpMMjZxMEZ3UXQ4RmpWQ3lRdVowUXVWSFM5QWx1aUZZVTZLX011Q2J0WUtqSzZZRUYxTS0tQW5SSXcwdUNGdm56dEVfMTVET0xyV3RNQkpJVHpXcU5yM01hZnlESzRxcnJ2Z0lQMzBrNk40SkpCbkdPeWw5bDI4eG9iYVBadkd4dFNGc21wYWZwbnhyNkhNQVJXbEk4cUVmVl84TFNodG9XM2owQl8ydFRuSjMxRDAtV0NXUGFiVUtndnBEd2JOcC02Mm9hZ0R4LTFkV2lvVnFhLWx3M0530gGUAkFVX3lxTE5RN25Gc2hRdUpsN3Qxdi1iUlpqMDdwWTRCczNtSThsYXk5b2N0X2RmWEVFamFaSGJzQXF0SzcxQmNiT3pmM292ZFNLanNDcmVGUlUzV2FUVTBQcENzVjRiYjF1MFhvUjBFdXI2VnFBZ2ZTbFU0YzhHQmw5aV8tZWFQY1RPc0g4Q21sczUxaUlHT2g4RjBpMlo3WDNreVV0WUtEbl9JcTlZY2FMb2F4Y2FjWHZCck9JVnM4VkZYRWpoeVlUMWlVbmo0MlJoRHhPQ0k3VEtqY2JLY3hiaEg4ZVhqZTliWTYtbnpXZ1FzSlo4QktMdGo5RnhIX20zWnM5WGU3cGhBX2xGVjJYOExqT3hyRjY1SQ?oc=5",
+   "source": "Livemint",
+   "provider": "Google",
+   "published": "2026-12-19T14:41:42+00:00",
+   "snippet": ""
+  },
   {
    "title": "Tech Mahindra pips Wipro in mkt cap as Joshi’s turnaround gains traction",
    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQeklTc09yQjJJVXBGN2lveE05aXcxd1BadzRscUdhTGdMN3JxcFZBSXgzbVM5WXJUbnFSQjRaakJYMEhoTDUwR1hKUkZUWVVFamVyak9RT2Npd01GaWh6eG0xbFNwTWItSHc4Z2Z1ZWxoOVRiMlB1QTQxaWt5Z3ptNkt2M19pTHAxZ1pxR1pQWXZQQlRGa1BYSUVzelpfVVpxVnFXUEgzeExtWFRhd0xscHBxZXhiMDhwdWdieFhCcmFacTJNMk1tcXRSSDJ3bnhlQTV3Y0dDeDZzRjA5aTBZM1dJOGZiZ0JKRFVSb1ZB0gHzAUFVX3lxTFBXc1FOT3g5eS1wR1EyRVVhRVF6YUpsQmtFcmh3aFRuc0dDMWs3UkVZeklGMTlIVURwclFNVnNjUnU2eDR5QjhHUjdqSDBDbzd0VmxwTkdsNHlRMkpzaFlCaExqRUVaeVJNZWliZExMREh4OTFBbW1IOWVOelpLeXVsMWFpV0dUQ3U5QzJQWlpGZlp3UmVmMzBWU1hlbWZFclBJR3FBbk5EcVpPYXotNndHUE5fSUREX1BobUZBWXhBMTFVbWlXOS10SmpNd01wdGRBNGdSLWUzWjB5TkpxaVFLdFBJb3VsNDdIaGNsbGQ3eU05cw?oc=5",
@@ -980,14 +988,6 @@
    "source": "Trade Brains",
    "provider": "Google",
    "published": "2026-12-18T13:30:37+00:00",
-   "snippet": ""
-  },
-  {
-   "title": "Wipro buyback to Vedanta demerger: 8 major corporate actions that made headlines in 2026",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQSC1NeTBtMTE3Wl9ld1NfU3h0OFV0SlEyTzlXS21OcHlzYjg2by1WRDEzZWdUOEpVeEhYODJzMlgtSXRuTnJLcDJCM0I5bWx1TlZIRHgyTkVHa1JTQkhNWEtER29jak1Ea3dlcWdUaXpNNE5Da1lza05Zam9raUhNRzItNWtPa0I5eTZTWTVMRUlaZm9sWW1tanBvdExiRU52elNSMTVOekM0TllJd3BSVGNUbVl4anJCWHVwZmhjSVBVbVRkQjVTN2Q4ak1MSU13QWpaT1JqamFlUmF6VVdHVU1TMnRTM0ZVYjBJaU5senJOeHVQQi03c3Q2ZWo?oc=5",
-   "source": "Dailyhunt",
-   "provider": "Google",
-   "published": "2026-12-18T11:15:45+00:00",
    "snippet": ""
   },
   {
@@ -1037,14 +1037,6 @@
    "provider": "Google",
    "published": "2026-12-18T01:24:52+00:00",
    "snippet": ""
-  },
-  {
-   "title": "Wipro Q2 results",
-   "link": "https://economictimes.indiatimes.com/markets/wipro-q2-results",
-   "source": "economictimes.indiatimes.com",
-   "provider": "Bing",
-   "published": "2026-12-17T19:08:00+00:00",
-   "snippet": "Wipro Q2 Results: Wipro reported a 1.4% year-on-year decline in Q2FY27 net profit to Rs 3,201 crore, while revenue rose 9.1% to Rs 24,752.7 crore. IT services revenue increased 0.3% to $2,611.5 ..."
   },
   {
    "title": "Wipro expands Designit as a global marketing and experience business",
@@ -1159,6 +1151,14 @@
    "snippet": ""
   },
   {
+   "title": "Entero Healthcare Partners with Wipro GE Healthcare and GenWorks: Strategic Rs 20 Crore Investment and Distribution Expansion",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQYzlFQ3N3VTJ3QXlSR0Q5X0ZWNFQzR3RGQXp2bkU0ZjZfM3NQWmlrRWphNzI5djhPR25JQ3FOMnJfZ1lqQUgtVUxvVjdMN2hVVHQ2eGNBRGVlTEZkM2tvWEp6Q2tOblExelhoZnZyay13OUZSbEx6bVZFRVV5aE9FVkFyRzV2b0xJRHE5TlNJNW5iNk1YXzRKMTRwY2NSMU9FY2RsOFdRa0p1a190MzZQbWZXeS13enEzR1puTU4xX0QwZHQ1Y0tvSE1XaHVYREZ0VEszZHg5ZDJFN3ZER0FrWWFBbEFHM1lUU2RIQ0hzMWFpYTlTcGxXRHdjY1Z6NGRK?oc=5",
+   "source": "Kalkine Media",
+   "provider": "Google",
+   "published": "2026-12-11T14:40:00+00:00",
+   "snippet": ""
+  },
+  {
    "title": "Wipro expands Designit as its flagship global marketing and experience business",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS0FIOTMzOWVfdjQyYmlwNTNKMmxMb3pQRzlPdDNvaVEwZHpHcXFSTDVEMklpVEl6ZHFua2Y1M3huamFCaU1aRGllWGFWQnhfN0o4YlZJXzV3emRUQWJWLTBQcHEwemhNT21PX3k4RFJoSUxYU01LeXR2akpoN2tXQmNBNDVwcGprUklwYUFFdjdqMldnR1dDc3hjTjdITHFWSExWdzBWQkliZmRVMFE?oc=5",
    "source": "varindia",
@@ -1173,6 +1173,14 @@
    "provider": "Google",
    "published": "2026-12-11T08:00:00+00:00",
    "snippet": ""
+  },
+  {
+   "title": "Wipro turns to external hiring to revive growth",
+   "link": "https://www.communicationstoday.co.in/wipro-turns-to-external-hiring-to-revive-growth/",
+   "source": "communicationstoday.co.in",
+   "provider": "Bing",
+   "published": "2026-12-10T16:00:00+00:00",
+   "snippet": "Important referral for telecom, networking, IT solution equipment buyer, and broadcasters since the last 25 years."
   },
   {
    "title": "Infosys-Vanguard Deal: SAT Upholds Insider Trading Finding Against Wipro Executive",
@@ -1277,14 +1285,6 @@
    "provider": "Google",
    "published": "2026-11-30T08:00:00+00:00",
    "snippet": ""
-  },
-  {
-   "title": "Weekly Recap: Wipro ADRs gain on bp AI deal and Kotak keeps Sell rating",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZHhRWl9mLXdiN1E0ZFdJanJsdUNSUDJNSDl2czVoYXZmWjBmQlVVLTdCVF9rZjhCUl9NRjdMSEFtTEx0STByUEFtaHlfWnBUU2VQdXk3c05RRFpCdmRET2ljSEdPbjBoYnR6cWp4WVhkV3RFN1p3UGQ2MkVEUjdzUGdiZFhadFhvalZZVUt1czlydzlqUFNLRldSdWtueUhnT1luVmlzWW5KZi02VWU5UEwwWTZqM2ZQUWJYYWgxUmRRNXJGLUI5dWp6b2k?oc=5",
-   "source": "TradingView",
-   "provider": "Google",
-   "published": "2026-11-29T08:00:00+00:00",
-   "snippet": ""
   }
  ],
  "LTM": [
@@ -1337,14 +1337,6 @@
    "snippet": ""
   },
   {
-   "title": "LTM rises on expanding partnership with Raymond James Wealth Management",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNb1dKQlA1ZjFhZm9JTXZ2Z0FPU0lfSjFwa2JOMXFGSzJQUnY5ZEdtNjlFVE1UZGhGTzRVSWx6NTFMMHhkazJwM0RaM1V2c250MUVVUGMwTTI0bHhMQ2gwVTRQdC1ReEdCNkZFT2Flam9NZ2M4U21pQVk1eDZFQ1FWLVZyXzVNUFRXUmdNajd3Nm9BbVFTaVFLSHl6eDh6dw?oc=5",
-   "source": "Udaipur Kiran",
-   "provider": "Google",
-   "published": "2026-12-16T02:32:11+00:00",
-   "snippet": ""
-  },
-  {
    "title": "LTM (NSEI:LTM) Stock Forecast & Analyst Predictions",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1tcnVYUlFwMWtOb3RaRUx1c0xDbkV4UWRKTDNFdFFIWjRadkpxNTA3d0ZaQ21aWWpyUmEyRFA4Q3kzOFlkMjhOZzJYcFhCRHE1cEhOa2dpa0hNeURwTHB1d2l0YUItT1B0LWRkbmVtN3d5dEdY?oc=5",
    "source": "Simply Wall St",
@@ -1393,6 +1385,14 @@
    "snippet": ""
   },
   {
+   "title": "LTIMindtree Share Price Today: Price Rise and Fundamentals",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1UWUJ3Vzl3VEVsc3NHYTVjOWVjcHNZX1AwOUY0Nzk4Y3VGRTAzSTVQWTNsdzlaYmw1RzZSbUo5czZ3SlpYdXRxZkgxdzJKOV95RnFoSEpaTG4zQnk3cEp2UTJNaWdheUZRZm9oQUxId1N1SFh1aEhSREJJOUQ?oc=5",
+   "source": "Univest",
+   "provider": "Google",
+   "published": "2026-12-07T08:00:00+00:00",
+   "snippet": ""
+  },
+  {
    "title": "LTM offers EUR 160M for Randstad's Europe, Australia tech business",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOV3hKMlQ2eFNXXzJRcExaSFFRQXFJREVOUTJWWDdqMEZFSTR3clRRUzZkUkVTcWYwZXdHcFpXUmpsdTlvenExd2lGRGo4OFpLQkZHM09vMXpYNGpxTG1RV1BoN1VsWnpfUXdfQ3AxOVh6ZGxmUDZXWHN0LUNEdVJHX1VXa1oyMFFnSVloTlZPem5wazNCdEhoQlNKU0xDdExtaGR3YnhyTnNtMVdNZ0U5MFQxYjNobmJPaERWQUxONA?oc=5",
    "source": "scanx.trade",
@@ -1434,6 +1434,14 @@
   }
  ],
  "Tech Mahindra": [
+  {
+   "title": "Tech Mahindra beats Wipro market capitalisation, but IT stock wins on returns, revenue and profit? Check comparison",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPeHl3eDkydGZseDMwRVoxanRDQjlpcV9jV2xBWThQMEZqWnBxTnB0aUhqMlBIWkZMMHpMMjZxMEZ3UXQ4RmpWQ3lRdVowUXVWSFM5QWx1aUZZVTZLX011Q2J0WUtqSzZZRUYxTS0tQW5SSXcwdUNGdm56dEVfMTVET0xyV3RNQkpJVHpXcU5yM01hZnlESzRxcnJ2Z0lQMzBrNk40SkpCbkdPeWw5bDI4eG9iYVBadkd4dFNGc21wYWZwbnhyNkhNQVJXbEk4cUVmVl84TFNodG9XM2owQl8ydFRuSjMxRDAtV0NXUGFiVUtndnBEd2JOcC02Mm9hZ0R4LTFkV2lvVnFhLWx3M0530gGUAkFVX3lxTE5RN25Gc2hRdUpsN3Qxdi1iUlpqMDdwWTRCczNtSThsYXk5b2N0X2RmWEVFamFaSGJzQXF0SzcxQmNiT3pmM292ZFNLanNDcmVGUlUzV2FUVTBQcENzVjRiYjF1MFhvUjBFdXI2VnFBZ2ZTbFU0YzhHQmw5aV8tZWFQY1RPc0g4Q21sczUxaUlHT2g4RjBpMlo3WDNreVV0WUtEbl9JcTlZY2FMb2F4Y2FjWHZCck9JVnM4VkZYRWpoeVlUMWlVbmo0MlJoRHhPQ0k3VEtqY2JLY3hiaEg4ZVhqZTliWTYtbnpXZ1FzSlo4QktMdGo5RnhIX20zWnM5WGU3cGhBX2xGVjJYOExqT3hyRjY1SQ?oc=5",
+   "source": "Livemint",
+   "provider": "Google",
+   "published": "2026-12-19T14:41:42+00:00",
+   "snippet": ""
+  },
   {
    "title": "Hewlett Packard Enterprise and Tech Mahindra Plan AI Tools",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMGJYaE43Zm10XzFNMExLdkg2VXNqemdjX1pia2Y0NDZtYWM1YVJDNGttSWc4a0FRSmVTQVZ3a01QS19kcDc5eG5NQWJhci03TEdXeHlsZlVibGJTU3FURGZxbmwxVGY2MHJIWjd1aXlsUnZ0Rk0zTTYxMDNwSlZTSkZqeERxYjBwNHltVEcwcnQ1ejVGYVo4NGRR?oc=5",
@@ -1507,6 +1515,14 @@
    "snippet": ""
   },
   {
+   "title": "Tech Mahindra & HPE team up on agentic AI for industry",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcTJpa3IxVVpCZWh0VWRpOTMzT0tZS2FvbXotS3pGY1NfOXRiQlh2T0cyajM2Q3gwLXh6QjFVZ1FGaUhoaGhpSENKT1RPN0J6OHB0WmhCM0RLQmkyQzI0WnN4WU9EUTEyYUpEWFNQQ2NqTnYzTzhVUWNPdy1mRU93X2xNR3dHTUE?oc=5",
+   "source": "IT Brief UK",
+   "provider": "Google",
+   "published": "2026-12-18T08:06:00+00:00",
+   "snippet": ""
+  },
+  {
    "title": "Accenture Q1 FY27 Results Impact: How Did Indian IT Stocks React? Check Infosys, TCS, Tech Mahindra and the Overall Sector Impact",
    "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOZEdiRTlnSVpSQzdlZkhUYU9YdFZzZ3BsTzBYT0FEb0twb1pqa3RhNmZ0bTMtdVZ2bGFrNGNFem8ySHZTZjI5eXZuWC1GSjBIeTlrU0RVd0o3OUVXS2J0QmNsY3N0V1gwQXJLZWtTLUw5a25GOVdoUDBCU25QQmZzWEpsX0RQeU5zX3VPNmtBMnFFUjRJclV1MGRxVEx3cXBDWndUUkp4M3liNGpDaVNLZ0p1NmpCaUpPbklvZjVxUm9lQnJPRUZza2pwT1A3NloyMnlma3VseVJmWEYtZ3Z1UDJ6UExNYUFxWERFS2FZQ1gxU2Fzak9tRTAyNnNoRkdfcmVNaXRrS0RvM1VuZHk2M3NiYmNCbkHSAZcCQVVfeXFMTmRHYkU5Z0laUkM3ZWZIVGFPWHRWc2dwbE8wWE9BRG9LcG9aamt0YTZmdG0zLXVWdmxhazRjRXpvMkh2U2YyOXl2blgtRkowSHk5a1NEVXdKNzlFV0tidEJjbGNzdFdYMEFyS2VrUy1MOWtuRjlXaFAwQlNuUEJmc1hKbF9EUHlOc191TzZrQTJxRVI0SXJVdTBkcVRMd3FwQ1p3VFJKeDN5YjRqQ2lTS2dKdTZqQmlKT25Jb2Y1cVJvZUJyT0VGc2tqcE9QNzZaMjJ5Zmt1bHlSZlhGLWd2dVAyelBMTWFBcVhERUthWUNYMVNhc2pPbUUwMjZzaEZHX3JlTWl0a0tEbzNVbmR5NjNzYmJjQm5B?oc=5",
    "source": "Jagran Josh",
@@ -1528,14 +1544,6 @@
    "source": "NewsBytes",
    "provider": "Google",
    "published": "2026-12-16T09:48:47+00:00",
-   "snippet": ""
-  },
-  {
-   "title": "Tech Mahindra extends Mahindra Racing deal into GEN4",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMFBQWWNuNW82VVNJVnZqejJtOVZlWGprM1ZpQ0NtWWgzUEhhSGJGYlV6dWZmMHdyYWZkbmk4TkNjVzBhZGhSUzB1a0RYSWloZU5tN3BxTVVILWIycDJsam1wMzdiWXB5dlRJWVlDV1N5NWFZRE9vYy1YdHhrN0lVNHdLZjFHX25hM0ZvTQ?oc=5",
-   "source": "ChannelLife UK",
-   "provider": "Google",
-   "published": "2026-12-16T09:17:00+00:00",
    "snippet": ""
   },
   {
@@ -1603,27 +1611,11 @@
    "snippet": ""
   },
   {
-   "title": "Tech Mahindra Partners with HPE to Take Agentic AI From Pilot to Production Across Industries",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObkRlQXBLTElXNEFwemJhaE9SODROWlg3OUhwVGppa1o5NEdQRHdELV9TNUs2ZVRSNTFkRUZJRnlGV3cyaVlwRmNtMHV4eFc1T1Jtd21yN29Za09FZDRvSTNRV001cTNqUF9rMzlGT3ZuVjJYR3dfTDJydTJXMmJ2YjFYem1NamZDNlg5aTQ2aW8zYWhRM2RueHMySVRDUm45YXk0RVFNZW5fTkFpUmx6VEhtdHVBbTJfMm13dGdyNnlDTzQ0ZnlvYXk5aTQwZ1ItQmlrLXpDM0ZwdmhQeFE?oc=5",
-   "source": "Mahindra",
-   "provider": "Google",
-   "published": "2026-12-10T05:08:04+00:00",
-   "snippet": ""
-  },
-  {
    "title": "Tech Mahindra Extends Mahindra Racing Partnership For Formula E GEN4 Era",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdkZlNXVMZk14eEwtb0JNUldlQURKQWVGbGFsazFYQXZLUUpCd193SDZKWURQYjhnQmRCblFpRFdSUkZoSHdqRWd3bWhoRFNBeXJselFNemVEdkY0eWpjLVh4SlFIaFZoSVFkaEtCNlAyMXo1WmVscTJEZXhmRGVQc0k4c0FsTG01SkdyNnFremVLNm5VSlNIU0ZGNHMyeVZfX25z?oc=5",
    "source": "ACKO Drive",
    "provider": "Google",
    "published": "2026-12-09T15:05:57+00:00",
-   "snippet": ""
-  },
-  {
-   "title": "Tech Mahindra and Mahindra Racing renew partnership ahead of 2027 Formula E season",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYUZUcW9JTkhKYzRKcVQySmxrdG5YSGZCRFR3WXllZ01oUXhzVWVWbmh2XzFmcnlRNjJ1TE9hSHExVGNudjNaUGpOSkhEX1E5MGZ1NnZUUy1zTGJ3YmExanFZS1BTNUpVME10WUJ6S1p3akE5cWJ4aU9JUGVvMXZ5TWVRVld2YlRSMlM5Wl93VWxFRlByNUVhTjlpbkh4YTREallWZHBjOGFpTTEtZHRoTkE0LTBfdVo2OXpySXVWSjRpRnM0ZWhF0gHHAUFVX3lxTE1hRlRxb0lOSEpjNEpxVDJKbGt0blhIZkJEVHdZeWVnTWhReHNVZVZuaHZfMWZyeVE2MnVMT2FIcTFUY252M1pQak5KSERfUTkwZnU2dlRTLXNMYndiYTFqcVlLUFM1SlUwTXRZQnpLWndqQTlxYnhpT0lQZW8xdnlNZVFWV3ZiVFIyUzlaX3dVbEVGUHI1RWFOOWluSHhhNERqWVZkcGM4YWlNMS1kdGhOQTQtMF91WjY5enJJdVZKNGlGczRlaEU?oc=5",
-   "source": "Social Samosa",
-   "provider": "Google",
-   "published": "2026-12-09T13:11:12+00:00",
    "snippet": ""
   },
   {
@@ -1643,6 +1635,22 @@
    "snippet": ""
   },
   {
+   "title": "Tech Mahindra (TECHM) Partners With HPE on Industry-Specific Agentic AI",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbzRfb3lrS096TGZMZGtyU1NHUENuWW9fRjlzb2o4US1pcEpUT25EVEg4TFNoYXdYNnRjbE95VVpTc1RkQ1RwOEQ3WGxSYXhlUkhWWFRyLTRuMWpkZS1UUnV6ZVVVMUtHOWpmUEtpOUs4b0pFaTZZQVpXZjRNaFNXUlRBaHFPNlBSbGMzcy01cUh5V21iUktMYlJBSFJKTHo3RFZIRWhJaTN3bkF3b2FBY05wSWxQWW1rc1NvVGh4dXZzR2J0enkyamFQcw?oc=5",
+   "source": "TradingView",
+   "provider": "Google",
+   "published": "2026-12-09T11:24:00+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Tech Mahindra Partners with HPE to Take Agentic AI From Pilot to Production Across Industries",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUHVidk5sVXBpeGNOOE1tN0FtWFJZSjNUMmFJVUhiZmVnbEVxaEtfLTZyZE9YX0lHQVh5a0JTM0p0UkZEQXQ1VlFJdTkteWFZMEhUSzRIVUpSb25ad1lGVXRDamZWbERDd1lhVUo1Zm1wX2ZKQ1ZqOXJiNFpfTlZaVDJJMDc3VDJMR2R6Wnk0akhtT2Rja0FDVUJicTRDVVE?oc=5",
+   "source": "Yahoo Finance",
+   "provider": "Google",
+   "published": "2026-12-09T11:24:00+00:00",
+   "snippet": ""
+  },
+  {
    "title": "Also read: NIFTY IT tumbles 2%: Infosys, TCS, Tech Mahindra slide; Mphasis block deal adds to focus",
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQN3Vab0p4ZFJRTjFaWnR6QWR2UkNDcXdIUFQxVDNfOGxvd0xaaVpSai02eXdydGpIRlZGZFJQVDZJMWx5QlAzcEJqZk9TSXJ5MXpuRVExTzQtMUxPZFdQVjdYdjE5VXBrbV94aUtWaFVzcU1UYThVOVI2cXZvMUFfR2hJNjBQTnNsTkU3cXFXcVRTN2psZktPeWNJSFRQeG1WUmJVU1ZDemZuWXRjZXRfdFlHcGk0Wnh0YUVib0QxMHZMZE9TUVRPYXZxa0RvbEc3VWtZNXZKQm9PZw?oc=5",
    "source": "Upstox",
@@ -1651,9 +1659,9 @@
    "snippet": ""
   },
   {
-   "title": "Tech Mahindra, ITI should be able to provide 5G ecosystem: Official",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSW9WLWNLMG1JTkFfWWJXRXNWQ2JjdWJKX1N6aUFYTmNfYkRNOTVKQkRCZGlkMUk4RG5NdFlfSXdCaDE1OFdfYW03cUNfZkJJS25fV0JicWp6NHBZUFJ1cXhMTEtFcWV3OW1iVHRJS2VNWHRsNGJzZF9WRk1pTHkybmo0WklBUTBHQ2pIb1A1X0dMSnd6aW5PWlRtc2hpWmxDUEk2cDNqMG0wYldjME9RVy0xb1JfNTB3aVdUSk9GWQ?oc=5",
-   "source": "HT Tech",
+   "title": "Tech Mahindra and Mahindra Racing renew partnership ahead of 2027 Formula E season",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYUZUcW9JTkhKYzRKcVQySmxrdG5YSGZCRFR3WXllZ01oUXhzVWVWbmh2XzFmcnlRNjJ1TE9hSHExVGNudjNaUGpOSkhEX1E5MGZ1NnZUUy1zTGJ3YmExanFZS1BTNUpVME10WUJ6S1p3akE5cWJ4aU9JUGVvMXZ5TWVRVld2YlRSMlM5Wl93VWxFRlByNUVhTjlpbkh4YTREallWZHBjOGFpTTEtZHRoTkE0LTBfdVo2OXpySXVWSjRpRnM0ZWhF0gHHAUFVX3lxTE1hRlRxb0lOSEpjNEpxVDJKbGt0blhIZkJEVHdZeWVnTWhReHNVZVZuaHZfMWZyeVE2MnVMT2FIcTFUY252M1pQak5KSERfUTkwZnU2dlRTLXNMYndiYTFqcVlLUFM1SlUwTXRZQnpLWndqQTlxYnhpT0lQZW8xdnlNZVFWV3ZiVFIyUzlaX3dVbEVGUHI1RWFOOWluSHhhNERqWVZkcGM4YWlNMS1kdGhOQTQtMF91WjY5enJJdVZKNGlGczRlaEU?oc=5",
+   "source": "Social Samosa",
    "provider": "Google",
    "published": "2026-12-09T08:00:00+00:00",
    "snippet": ""
@@ -1667,11 +1675,27 @@
    "snippet": ""
   },
   {
+   "title": "Tech Mahindra, ITI should be able to provide 5G ecosystem: Official",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSW9WLWNLMG1JTkFfWWJXRXNWQ2JjdWJKX1N6aUFYTmNfYkRNOTVKQkRCZGlkMUk4RG5NdFlfSXdCaDE1OFdfYW03cUNfZkJJS25fV0JicWp6NHBZUFJ1cXhMTEtFcWV3OW1iVHRJS2VNWHRsNGJzZF9WRk1pTHkybmo0WklBUTBHQ2pIb1A1X0dMSnd6aW5PWlRtc2hpWmxDUEk2cDNqMG0wYldjME9RVy0xb1JfNTB3aVdUSk9GWQ?oc=5",
+   "source": "HT Tech",
+   "provider": "Google",
+   "published": "2026-12-09T08:00:00+00:00",
+   "snippet": ""
+  },
+  {
    "title": "Tech Mahindra and Mahindra Racing Extend Formula E Partnership",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ3dqTjM3dl9fc0JXekp1TDJQMk9zX2ZjcVF4bnlWRHJfNWs2b2ZFUGdhTzFzRUtsWHQweXRuSmw5ZGlsem9OME1LRkF5Qy1GNUxtQWg1TjZpLW12OEU2cTNHRE1sMHozM1JNZlhybW5pak5ialhGaXZRMGlUdkZXdWJqbmZFNzVaZVotbERfbVUyVWZPTVpUTXk4S2xaMm5qMWfSAaoBQVVfeXFMT3pTZzEwR1pZYTVLYnpSdFA3VXBMbTB0d0V1NGFaaTB0djh2aGlUZzVxS1Vvdm12ZWRscVVEbzV3SDJOdmxySDcycG9FM1FpbGlJTWhXWF90RzFkVlNMVkJ2Y1Z4MHhVWTFQZFRHSDhPVG9CTHJYelYtZkVkNWtTU0VkMWtSbFc2Ym5NU1pEQVh5aUhXaUZBYk1sZU5feEZnVjRNZ3lnNjRKTEE?oc=5",
    "source": "Autocar Professional",
    "provider": "Google",
    "published": "2026-12-08T14:35:15+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Tech Mahindra shares fall 4% after firm’s AI day. Here’s what Motilal Oswal, Emkay, others are saying",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOcW1Cdk93Z3c0WFFxRVF2U2tkdmlTOXZZcEpEdkRXYU5FMkVvMEl5RmZlWXhoRTctb0x2NEV5aHBGdzU5N1VQOTlDZFVNTTZUZ0kzZTlja2xfMXB1QzFXWjNPNzczMy01ZTFpcnN6R3ZrcVJyTU1JSjVLTERnUlN4a2pPMElSQUV0d3pDQjlqX2lxZXZCUGZYVVFqcTBsSGN6aEd0azJvQ0lGcFBMTFZnbnZZdG4zcUFaMWl4dUVTcmN5dGNDR3hHbGhLRjBPMmRFRG1ZeFpTZ21QT0F1eXZkaWdKdGlQQmhZb2kxc29NcDM3em1LTEhlblNKb1MxUdIBgwJBVV95cUxQUlVFWi1DQy1BMlc2cUo0YVdiTzNzMldOcnpra2NhU2RXcUd5WTM2T0ZBbmZ0MjZqNFBleTJxbThqUnpua3gxWlBHRHdGbG1EczNnR0dxMlYxVUhjWE41cUhMWllweTZyVWxyOE1na1JPeFNocWRrdE9mUzBDTl9iRk1aUW1NUy1NYjF2eTVJZmlsd1hIRmZaNVlYQXVOcndkNGRST2RDcDBFei16OGtBYk1VX3Axb3hHWUtnUU1aYVRYcVBGSTRKTnNfcXZBeXIwYWxJdDE2U2xnX2dkMlo3R0lmZ0xHT0h4TjR3VVJCMXJuVXZINzUwWkFZcFhIeURLWl9R?oc=5",
+   "source": "The Economic Times",
+   "provider": "Google",
+   "published": "2026-12-08T08:00:00+00:00",
    "snippet": ""
   },
   {
@@ -1723,33 +1747,9 @@
    "snippet": ""
   },
   {
-   "title": "Tech Mahindra rewrites jobs, rewards as AI transforms work",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRWdCWTViYjc4TzhyT1ZVRG9meGtJdUlGbU1YTU9rU3YySE15cUdfZmI4THJ4X01KNkVQdlMwN3ZCdnJkWmc4SUlRZXJDblpfaFhRV1cyZzZOeDlLdDU5NWJXUE1vRmN0ekZZT21rWkFpVVJjeG5xeTl1amstZklrNlhUVVNJdlFhLTNaX1lSc1FGQkg3ZnU0N3pQMHVDNlhDLV9mYkJBMXphN3R5bzBVUHpscmZqdzVC0gG-AUFVX3lxTFBocWJxU1ZDTlFvTmxacnVXOEowTXg1SUppemxhbTdEeXNEWDJxSU96YlFrUTZoVFhHa00zRzktamdLR1F1MkpKTFRGc3kxMHR1bTQwNHFDLTNyNkhHelVkVXRaS3JsUm9rRHFyU0FodmtnRFNTWlN2Q012a2tDNXZIRk9UX0g2N1psRlFMUUVlSmQydUpUcmtmYW5OQXotOE9IT0UtNWhseWVYQXByRG0wd01vVGRMMEdIV0ZHdFE?oc=5",
-   "source": "Livemint",
-   "provider": "Google",
-   "published": "2026-12-07T08:00:00+00:00",
-   "snippet": ""
-  },
-  {
-   "title": "Mohit Joshi’s three-year reset at TechM: From removing double hats to measuring AI revenue",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPNWN3ZW9FaDZPRnl2NDhkTHpmOUpPV1ZULTJJa0pKSFpWMGtJRkh1a09BOURXUnZKRzBxWEQ4OUhmV0plb3E2X29ncThaYVBVMnpfVk4wWjViLTdlVWlxQU9CaFlZYmRhY0NRYVZVbGp2Y0xRMFk4OC1TYUhoUGZZRHJjcDZ1NlNkQnJwUl9BNHRhY1B2NnFHNmV3VkVUaFo4SFcxZjVCc2MxV3NrN3ZXMEpoQzBZQk1ZTzNYVUdhRXdwZWdOeGlFUkFsU3J6X00yUWhNeE9qMFZIMDkzV0FmUUJvMHNGOGhkRUQ0WXVnZDlQM0xCYXYwRHNIeU5FcDc1cUZtONIBigJBVV95cUxQSVExMHg1VUFMTDhYU3FDQW5ZdjhsRkJDbE5ZT01HWGVUams2Vi1ZUm1hMGpNam5MV2tKYllLVzRrR2NsdzhkcUNjeXY3OXBha0NnVlBDTXAyRWREb3U5R2o0b3ozdTVRajFTTEU4cExXTkcteHJBdnZYbkdTbFNpYUxiRk4yMjEtTTVKbmdzNmpCWk5QVmJNRnRKYVZEWFpaNVNseThGa3FvUWpMUE1vNDhMbUZYTVhrZ1l4NHZzNS1nZHBGSW90Mk9IbFdwT0Y2QU5sN3BiSTZnYU5KOU0tbWxhVjk3YXBaQlhBdFBEdWpqMGZrTzhaUEYzcGlyR3dJMFdhaWYwdDdidw?oc=5",
-   "source": "The Times of India",
-   "provider": "Google",
-   "published": "2026-12-07T08:00:00+00:00",
-   "snippet": ""
-  },
-  {
-   "title": "Tech Mahindra launches FDE unit, plans to deploy over 2,000 AI specialists",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOGV6SEUyRTJRODU0QU0tNGVvTGZVTl9HZFRlMW9PbVlJQ29KZFFLb0dycElCX2pVamxTWXJDaWZzSGRlZXJ3SG82TXNuenY3aXA4XzRNWlh3VU5fRHV2bVRaZVJuQnNOdFZhaW9XOGJFVURjMXRaVDgzLVQyN3RPaW9acmVYQlVvemFzRzludU5SZWUxeXp5SzhVMjUyYzdmeG5QY1h6TGV4ZnQtZHBjMTB6QjhINVdhcTRxWW1pdlBhclk2Qm1vOE5RRWZvRENwUGVoSXVIS3VSQjhBNmU4bE1R0gHnAUFVX3lxTE0td2pVWmlQX0FRaFpGSF9reDlRMXYzbmZfbmh1YkZhemM3TXJmVk80ZUJVU2xabWZZUHVSTnBHOTg5V09QZnBOTkFCRzhRWVRRU2xka3FoNlVxakwzeVVGNDNIQnFYSV85YWg5dnVHZWtyQURXVGNYZ0ZJV3Z2OUt3eTRBbnphM28wcElvRHFlMlpUNGdkZ21oclVWUDFwckc0VTdWcTJicU9iYzNZLUNLd2VUVU1ia2RsLW9XVHZNc0NZRDVtN3RnWk1fNEFYcEdSdGNNT1JGaFFKWGV6R2l6WlZEMjIzTQ?oc=5",
-   "source": "Business Standard",
-   "provider": "Google",
-   "published": "2026-12-07T08:00:00+00:00",
-   "snippet": ""
-  },
-  {
-   "title": "Tech Mahindra FDE unit to embed engineers with clients",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaG9keU1FWEMzcGxTaThVSi11N0t6R1V3bmpRcDVNeTlUckE2U3A0eDNGS0E1ZjNFbjZhazZDRm1zbXBHMGtMTTYxdTVhOGx5ZTN6Z2dadnRrUUVxTGlLcmRKU3kzQWtQcGtsVm51a3c5UzJWWV9xOVBUMFprbmJxM1RwSEIzZVgtSFFPTmJycWIzZEhVMmpqX3FXUTVhWkU?oc=5",
-   "source": "MediaBrief",
+   "title": "Tech Mahindra AI Day 2026: Key Investor Presentation Highlights",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZHdmczlJaUdGNHc1Z2FlX3FvRU1iUXhRMmozUjB3d1JabTdBak9xM0Z1REtqTmF3bTFpMUJkNGd6MXgzRGU4UjRXT21ObVAwM0lSdGJ4VGhIWmRjeFJqWlZMUUdwbDlpb1NmSEFCWHZkMFJSbGFZbi1lRkhtOGNucE5UMHl6eU1YT1V6QUpleHNnVXY1YVUyb1J4cUdUUm9XNm8yY245dTFWRFlsTi13ZmREaVZwdw?oc=5",
+   "source": "Kalkine India",
    "provider": "Google",
    "published": "2026-12-07T08:00:00+00:00",
    "snippet": ""
@@ -1763,14 +1763,6 @@
    "provider": "Bing",
    "published": "2026-12-18T02:09:00+00:00",
    "snippet": "Oracle Financial Services Software Limited is an India-based company, which is engaged in the business of providing products and services to the financial services industry. The Company's segments ..."
-  },
-  {
-   "title": "Oracle Financial Services Software publishes Q1FY27 results in newspapers",
-   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOMFhTTVMzZHdpczZiTk90Zm5CTlh5X0lvLThXWUZCTXRNUHRIaFdWZzloUzhnUUI2MUN3UE45TjdOM1dqdThWTHMwakREenhQUVlNSEJVbHZKZlUzLU1kR2RGMXV5TjJlSk9VY3ZObndBczRJQ3dOdVJCVUluRDE0QUhXYnZpWXl4SU1RRlpUR1pPTEtLXzRId2s5dVk3Yld1MW80a0dPYzhaeVJRV3RrZUdCSlpUclJlQlc0WC1XWlJuc19TTWRlOWZLQ2NWbnlySGExb0VsT0lrbGRrRDltX01wNjJqS0tLcHZGOFFibjd1UjROanlhN0pNUThzR2hwcHFwdU9leTNEY3JmVXFlN0FZOWZmQQ?oc=5",
-   "source": "scanx.trade",
-   "provider": "Google",
-   "published": "2026-12-18T01:13:59+00:00",
-   "snippet": ""
   },
   {
    "title": "Oracle Financial Services Software announces 37th AGM via VC",
@@ -1834,14 +1826,6 @@
    "source": "The Economic Times",
    "provider": "Google",
    "published": "2026-12-08T08:00:00+00:00",
-   "snippet": ""
-  },
-  {
-   "title": "Oracle Financial Services Software, Coal India, Infosys Top Dividend Stocks",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPT3lKWEJnb0N6ajhicHRCSEFST1VWYm5EcWQwd3FzWGVZRi1PanVmRm5xTTgybWN6di1VVWlIOGQ4OThjVV9Ib1RybXpsQXFDTFlNdnJNLVQ3c1h0WWZyOGVKLUNLTnZiQkJGOFB6ckltU2c1WEx0N1pSTTQtWVBVV2ZNYWhSQ0RqN0xFUDZfZ0NlbU5WdEFiOTh0ZkNhVlhzNFhOd0dOSXlaelpvc2Z5TnFNenJXUndlUGxPbzdsSEU5X2FHYmxlY2ZIbkVoU29NMjR0M0F1Y1NjdmlIZWJtaDRCSDBnQklH?oc=5",
-   "source": "RS Web Solutions",
-   "provider": "Google",
-   "published": "2026-12-06T17:00:00+00:00",
    "snippet": ""
   },
   {
@@ -1959,12 +1943,28 @@
    "snippet": ""
   },
   {
+   "title": "Persistent Systems share price",
+   "link": "https://www.livemint.com/market/market-stats/stocks-persistent-systems-share-price-nse-bse-s0003437",
+   "source": "livemint.com",
+   "provider": "Bing",
+   "published": "2026-12-18T02:23:00+00:00",
+   "snippet": "Persistent Systems Limited is a holding company, which is engaged in the business of providing software products, services and technology innovation. Its segments include Banking, Financial Services, ..."
+  },
+  {
    "title": "Persistent Systems accepts resignation of senior admin executive",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWXhRUXkxRXNHc1kwTTZzbmd3Skl3UDlFVm5NUDZVc3NaR3BFSXl3SE9iMVdqZFdwVDRpMzlocktaN0s3dlczdU9oQ1BVVUlXNG1BZDVIWXNRNkhHWWZtRUd5d0JIZjJQRHY3ZXpveXVvQkFkV1YxQjV5OURMU3ZjRjcyUXNjTkpDc3hnRHFOTVUyQURKZVNrUDJrSnBpZ1ZKOXJZS0FOTXVjYWQwYkJvbi1ueWsxVV9aLUE?oc=5",
    "source": "scanx.trade",
    "provider": "Google",
    "published": "2026-12-18T01:55:34+00:00",
    "snippet": ""
+  },
+  {
+   "title": "Persistent systems Q2 results",
+   "link": "https://economictimes.indiatimes.com/markets/persistent-system-q2-results",
+   "source": "economictimes.indiatimes.com",
+   "provider": "Bing",
+   "published": "2026-12-17T16:00:00+00:00",
+   "snippet": "Persistent Systems shares fell 5% despite 7.8% sequential constant-currency revenue growth in Q2FY27, as margin contraction and a sharp decline in profit weighed on sentiment. Brokerages remained ..."
   },
   {
    "title": "Persistent Systems (NSE:PERSISTENT) ESOP Trust Plans Additional Secondary Market Share Purchases to Meet Vesting",
@@ -2207,14 +2207,6 @@
    "snippet": ""
   },
   {
-   "title": "Persistent Systems Stock Signals to Watch This Week",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTWtRQ2s1QjRyd1hlbzJhVDdwSElTLWNoZml3OXJwMUVkQmQyRGJYdXRvcUMzZGs5QTRSTDRMSlc4UHU5Ui0tM1RzbmFuWlFEQ2VCSVZsbjI4cC0zQ2ViYms3ZTBoSFFsMFJkdzhXLWFrUXlHSTVUWGVuSjMwR1FIR2Q5cXhiTlU?oc=5",
-   "source": "Univest",
-   "provider": "Google",
-   "published": "2026-11-23T08:00:00+00:00",
-   "snippet": ""
-  },
-  {
    "title": "Persistent Systems Data Breach: IT Firm Says Employee Data Likely To Have Been Stolen In US Law Firm Cyberattack",
    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWmNOdnQzdE94RVl0dDBpNi1YMDViSE9kZjNxWHJuSnpGMkRvRjVJaVVaTHlTNmk5bm05NEg1U29fMlVOTG9qRTRuRlNXTnZJdjYwUVJIajU1S0txSjBTS096TmFCbnJ5MUJRY2VnZWxxakhXbXpCS3lVSThTNXkwQkdWWm1DQVV0U3RZeHVWUS13NFk4cTAtcnBPWDdzWnFRQzI4cnBXUkdZZWF0cnI2S2xNbUhQRHdCMEdrem9XRHM5d0w5aklOR0J4a0ppUXMtS1pXVkloU0VhOWtkU3ZXVVBQeWdKX3BvMDQxZ9IB9AFBVV95cUxQR3VuX0F3U1puNTBoRjNzdkdPYnJFN3BCd0Noams4Y1h1SEhtYXE0djFNMXR1VEM4UEFNRkhXVkRUVkY2UmNiVHVURE9OcmdaWlAtWDNJQjVQNUtNQTJhc2tjdkpPU1N3dGhiNnF2dThKRl8wY2JOdVNBTllfaUEySWhKT2JGQndxVVRWX2lGNWhwOWFCWG1LdTZwLWlScFBtendFaXpPQW1McUx5LWVZRVIxdnhKcktOU3BlQVRMNE01dXJTOWoyNE5rNjNMLXh5bDhFOWY5R002cnl5d0RXTnpIdFZWN3F0SUhzUlo0RWZsUEg1?oc=5",
    "source": "NDTV Profit",
@@ -2237,14 +2229,6 @@
    "provider": "Google",
    "published": "2026-11-23T08:00:00+00:00",
    "snippet": ""
-  },
-  {
-   "title": "Persistent Systems says employee data may have been leaked in law firm cyber incident",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQTkI1TktpZTNUVE9ia0ItX1dIekxtLVptYU9EQ2ZsNEVNWWl2bmM0U1lNSFMzOVRDeER6TVJZSElKR1pFSUl2UHJFbWVzd2lDdkNWbmJxdTVDUGdENmNyb1FpOUxkTjJDRVFRVnp2RTBkbmFqa1hyWGF2cUZTckxHYmhxRXQ1a0hPYktLeWVXdXp0cDBtdTZBYkNIZWVIdkhmZ1FIcmcwUlpIZjBtenB4QzBiX21FT3c0ZlFkcDY0ZG9qVExURWxhSDlSdUk0YVdEbDFVRFd3SWQtaWF5bDMzdVdQZFM1SHNyczlVZGhqOUVpQ2U20gH6AUFVX3lxTE5RbGNxejdtb2Z4TU5aQUFabVA0T1JLcTI2N3BPdTVTNnctQ3I1R016SVhkOTFJWWJmN3lfNENOVGFtMmRPcHBwUERZQnlnVDZJcE01cUwtMnRDLXZ6ZC0zTmdnaU56OWg1ZWI3cG9sVGZWdXZ0Z3lzUDdOWFBMb1dRZHJyc09TaXhWbEVseDhRUndnUFhrSG1uNUZtNHJUbUNGT2JoOVpsQ2hYcXFPOGRTS2pZMDJ6cEg3OWRxX3Q5VEFDeXBlVkQxSWR6ellXNUxCR2RjVG85ZkNXdjlfdlZCSXhMX204eWNDNTdla3FRN2VNTkd2eDBzalE?oc=5",
-   "source": "ETLegalWorld",
-   "provider": "Google",
-   "published": "2026-11-23T08:00:00+00:00",
-   "snippet": ""
   }
  ],
  "Coforge": [
@@ -2255,22 +2239,6 @@
    "provider": "Google",
    "published": "2026-12-18T10:17:45+00:00",
    "snippet": ""
-  },
-  {
-   "title": "Accenture Q1 results impact: Nifty IT snaps 6-day losing streak, rises 1%; Tech Mahindra, Persistent Systems, Coforge lead gains; what brokerages say",
-   "link": "https://www.moneycontrol.com/news/business/markets/accenture-q1-results-impact-nifty-it-snaps-6-day-losing-streak-rises-1-tech-mahindra-persistent-systems-coforge-lead-gains-what-brokerages-say-14106890.html",
-   "source": "moneycontrol.com",
-   "provider": "Bing",
-   "published": "2026-12-18T03:16:00+00:00",
-   "snippet": "CLSA reiterated its ‘Underperform’ ratings on TCS, Infosys, HCL Technologies, Tech Mahindra and Wipro, flagging further downside risks to earnings estimates, particularly in rupee terms."
-  },
-  {
-   "title": "IT Stocks In 2026: AI Disruption Wreaks Havoc; Coforge, OFSS and Tech Mahindra Buck The Downturn",
-   "link": "https://hdfcsky.com/news/it-stocks-in-2026-ai-disruption-wreaks-havoc-coforge-ofss-and-tech-mahindra-buck-the-downturn",
-   "source": "hdfcsky.com",
-   "provider": "Bing",
-   "published": "2026-12-17T20:49:00+00:00",
-   "snippet": "Nifty IT fell 15.49% in 2026 as Infosys, TCS and Wipro declined. Check the best and worst-performing IT stocks and the 2027 outlook."
   },
   {
    "title": "Broker’s Call: Coforge (Buy)",
@@ -2303,14 +2271,6 @@
    "provider": "Google",
    "published": "2026-12-17T04:08:11+00:00",
    "snippet": ""
-  },
-  {
-   "title": "HDFC Securities | Initiating Coverage | Coforge: The execution engine - BUY",
-   "link": "https://www.equitybulls.com/news/380836/hdfc-securities-initiating-coverage-coforge-execution",
-   "source": "equitybulls.com",
-   "provider": "Bing",
-   "published": "2026-12-17T03:17:00+00:00",
-   "snippet": "HDFC Securities has initiated coverage on Coforge with a BUY and a target price of INR 2,675, based on 30x Dec-28E EPS, implying ~17% upside."
   },
   {
    "title": "Stocks to buy, sell or hold today, December 17: Coforge, BPCL, L&T Finance, Bank of India, Arvind and more",
@@ -2351,14 +2311,6 @@
    "provider": "Google",
    "published": "2026-12-16T04:06:10+00:00",
    "snippet": ""
-  },
-  {
-   "title": "Coforge targets 17% EBIT margins in FY28; can AI-led operating leverage reshape its growth economics?",
-   "link": "https://www.msn.com/en-in/money/economy/coforge-targets-17-ebit-margins-in-fy28-can-ai-led-operating-leverage-reshape-its-growth-economics/ar-AA2jBLsa",
-   "source": "msn.com",
-   "provider": "Bing",
-   "published": "2026-12-15T13:50:34+00:00",
-   "snippet": "India, Dec. 15 -- Despite potentially having a reduced headcount, the company suggested that it is able to still show good revenue growth for Q3 FY27. And despite the on-going issue of pressure on ..."
   },
   {
    "title": "Coforge Targets 17% EBIT Margins in FY28; Can AI-Led Operating Leverage Reshape Its Growth Economics?",
@@ -2449,6 +2401,14 @@
    "snippet": ""
   },
   {
+   "title": "Coforge Target Price: Brokerages Bullish After AI Day, See Up to Rs 2,720 on AI Demand and Margin Expansion",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQS0FjYU8zdVhNVlFCNUt5dkJCeFVETjMtOC1fSjRkZXgtcnAzOTRXbmJHNExvM1RKM3lUT241NWNSMlp1enh3UzNtVmxUXzJSR2F2Qzg3bkF0RXJYeXNYeVpVemx5VnJvSEtFUWcxTmk4bEI2Nkx3bTVSellVX2NINjBqT2ozQzZIcUNoRi1QVjVnYjdBRnozZzUtQnlRYy1jelNhTg?oc=5",
+   "source": "Univest",
+   "provider": "Google",
+   "published": "2026-12-10T08:00:00+00:00",
+   "snippet": ""
+  },
+  {
    "title": "Coforge May See Headcount Decline in Q3 Despite Revenue Growth",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZEFkRUx2V1NrZmR4WThRZEhlM2JOZm1LR2pzUFRqT1EyVVFUWWl3ZzM3ejZreGFGV1lFcWE3YXZLZ0UzZ1ZxTTNTanRlcDJEdndNTDhZZnhtRWZvemt3ck5oTWF5Qmw1V0ktVWlWcmp4cUxaekY1Y3FjZVRQVFVQY0xzREpmUW43Rk1JXzBJcTB0THdENm5ZUmtKWkEyaUQ1NVE?oc=5",
    "source": "Analytics India Magazine",
@@ -2484,14 +2444,6 @@
    "title": "Coforge analyst day: IT major eyes $1 trillion AI opportunity but stock gets three downgrades",
    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZFFyM3dSeVZ5QXJXRXM3b19RNlNIaVBhY3dvU2Y4c19HSDhnc0JVVzJjemMwc0dnVTh3ejhwR25Ydmd3MUZtLXlzR2t3UEw4WERVUkRtLWV5WGd3N3hUaVBrTy1Va3RPQ1lRLTR3b29WdlZ0U2c0NzNRaDR4MEY0Q0xVSTBxT2VyeElZMmhUS3lhblppcnNKSTVYY2JmNHFQZkxDV2dONmZ1elVHMmcyWTZIVThzeFRiaGZFdktKZTNaNFJNMEJoNm1UYks2TGFodGlpMkFDSmNFa0xQbHktbWVsc0ZzZV80SWY1SkFtcVXSAfYBQVVfeXFMTnpocE9zNXNTY2lDX1hxaEJzZkN4Z1NJVjVSbDFrS1BOczAtb1pxczhCSl83bzFmQkx6R1Z4QlgtNTlHN0lSdkJQWXhpVU5jRGdVS0R5Q0xtU0lmWTYySjRCbHp3eFZ6dFhNZFZ1M3NDQTh2YlBQajdURmJReGIzUWxiRmttN2xMT1k0alA3WE5kX0swNm8zTkVUM1RtamI3cXpKTUY4X2poOHlNSlFGUEgza3cySzJWZXRiTEJ4REV0dlZ2bl9xblVPdnMxd2VTZWUzckVINWpkWVhfS19OeDRNOUVYRVFJZ25jaTRLcExjVkxkVmlR?oc=5",
    "source": "Business Today",
-   "provider": "Google",
-   "published": "2026-12-10T08:00:00+00:00",
-   "snippet": ""
-  },
-  {
-   "title": "Coforge Target Price: Brokerages Bullish After AI Day, See Up to Rs 2,720 on AI Demand and Margin Expansion",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQS0FjYU8zdVhNVlFCNUt5dkJCeFVETjMtOC1fSjRkZXgtcnAzOTRXbmJHNExvM1RKM3lUT241NWNSMlp1enh3UzNtVmxUXzJSR2F2Qzg3bkF0RXJYeXNYeVpVemx5VnJvSEtFUWcxTmk4bEI2Nkx3bTVSellVX2NINjBqT2ozQzZIcUNoRi1QVjVnYjdBRnozZzUtQnlRYy1jelNhTg?oc=5",
-   "source": "Univest",
    "provider": "Google",
    "published": "2026-12-10T08:00:00+00:00",
    "snippet": ""
@@ -2567,6 +2519,38 @@
    "provider": "Google",
    "published": "2026-12-10T04:54:01+00:00",
    "snippet": ""
+  },
+  {
+   "title": "Coforge Ltd Hits All-Time High of Rs 2,317.65 as Momentum Builds Across Timeframes",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMmxObk15eDdVTFd5WlpJNE9zcjV4dVNMM21pd18yYTltbU9zUmtXc292TVlRRHVNZnJ0Y2dTZDlPSWVMeEk3OXpoby1IZ1dQbUVtemVyQVRLLTQ3UHNsMVhQVHZhcElGZ01Ea1UyckpLV3BmTHdVLVdWa3VVNTZRS1ZkUUlsMF93OEh2eWlYMk1rdmhrWnJXX1FFMTduNkRqZVB4NDNPck1BS1BJQUd0UFM4dWhONU81cnFOdGZqcmU2YkdIRkE?oc=5",
+   "source": "MarketsMojo",
+   "provider": "Google",
+   "published": "2026-12-10T04:04:39+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Coforge: Motilal, Nomura see up to 26% upside but Jefferies flags execution concerns",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOX2FobDBOcjA5VWdUVlJpanQ5X2c3RFhlSzdvTU42dFppVmRIN2xZcE9VenZTQUd2S3RNWlY3b3hoTm1GY05SUG9wUzBvR1BDb1Nrd2FCbHdVT2hKb0lZeGlaWUNUMkdUMkFwSE1oV3dkMTAya3NWdEFsSE1PZkVlMUIzaDVlRnZvQjh0M2R2dGR6OE5UcnRiazM0cWNZYzVXdDJka0JMQ0J5b19YRUlNaUFiTFJBS3Z0TEl2WWRQXzJBdVUwbzdDdDNn0gHQAUFVX3lxTE13VzM2V0RJYi0xZFU3cFhldGJnc01nbnRKaUI2UjRDTkpBMXVMMzBrTDk0aVl5RW9NT0ZvXzV5SDljdHRHSzhZY2RiWUMzVXphU3hHbmdnRHMtVWpuS0NDZDhBNUY1ZjJPemxFNlFnTVNrbzdqTHhXanZlVEtVUW5CRjNzWUk5S3llTm9adEdvX0lYcllmaVlEN1paUDRHY25lZmRwd1ZJQ3NORXhuTlhsdDQzVGNUWUhPWEZEWnpyWW5XNnRWeGJLd2tKZGVUb3c?oc=5",
+   "source": "The Financial Express",
+   "provider": "Google",
+   "published": "2026-12-10T04:00:16+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Coforge Q2FY27 consolidated net profit up 42.2% YoY to ₹604.9 crore",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWmFQS3RQM0J3aW1tVkRqd3BLcmoxQmRMNUFPQk8xcnhLcWdlNWllcm9jQzNZOHp6VXkxS19ZU3Q5ZWl5aWZHVEFvQ0RTTFNsaDFESWFVTmRkNXVGWUJSajRoQnV5Wk9VWDU1bXBFLWRMZmROVktKSWw0OWxFM0hnMTJjdDdiVmtrZjFMNG02ZTV5ZTdGOFBvMU1BSmJxcS1Rek9PaGxheWp6S0dQdGdubFFKa2ZzUzNsbWxCYQ?oc=5",
+   "source": "scanx.trade",
+   "provider": "Google",
+   "published": "2026-12-09T22:51:23+00:00",
+   "snippet": ""
+  },
+  {
+   "title": "Coforge expects strong performance in the quarters ahead; analysts see stock testing ₹2,700 levels",
+   "link": "https://www.cnbctv18.com/market/coforge-share-price-ai-day-strong-performance-in-quarters-ahead-analysts-see-stock-testing-2700-levels-20051858.htm",
+   "source": "cnbctv18.com",
+   "provider": "Bing",
+   "published": "2026-12-09T19:00:00+00:00",
+   "snippet": "Coforge expects robust revenue growth in Q3 FY27 despite the shorter quarter and has reiterated its 16% FY27 and 17% FY28 EBIT margin targets. Morgan Stanley, HSBC and Nomura remain positive on the ..."
   }
  ],
  "Mphasis": [
@@ -2609,6 +2593,14 @@
    "provider": "Google",
    "published": "2026-12-15T03:22:41+00:00",
    "snippet": ""
+  },
+  {
+   "title": "Mphasis promoter cuts stake from 30.53% to 18.68%, yet shares rally 3%",
+   "link": "https://www.msn.com/en-in/money/other/mphasis-shares-jump-3-amid-promoter-stake-sale-pledge-release/ar-AA2jzLtC",
+   "source": "msn.com",
+   "provider": "Bing",
+   "published": "2026-12-14T20:24:17+00:00",
+   "snippet": "BCP Topco sold 22.63 million Mphasis shares on December 10, reducing its holding to 35.67 million shares, or 18.68%, from 58.30 million shares, or 30.53%."
   },
   {
    "title": "Mphasis: Catalyst Trustee Re-Pledges 7.37 Lakh Unsold Shares Post Block Sale",
@@ -2731,6 +2723,14 @@
    "snippet": ""
   },
   {
+   "title": "Blackstone Offers USD 450 Mn Worth of Mphasis Shares Through Block Deal",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOY0tIMDZObGZoYTA4R2pBdUxrbXpYRmRhMTdvRnhfQ25GYjJaNVNmOEdGaXRheEtWbFphdG1vY0hFU29NcmM4bENKVnNMd0NHcWUweDhhbWFmSzlhOC00RTh2Qk9YOEVVeERJV0UtLUV2NzdyemRUMTJRU0RfcjdpOF81OGx5NUtDVWxqZWJMSGZUdWVzdllWZXkzN1hfamRRNjB1dkp5OWFnR3pGMHppOE5ELS1CbktONzlldjgwMkdvdw?oc=5",
+   "source": "Entrepreneur India",
+   "provider": "Google",
+   "published": "2026-12-10T08:00:00+00:00",
+   "snippet": ""
+  },
+  {
    "title": "Mphasis leads nearly ₹10,000 crore block deal rush in pre-open window; Details here",
    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZGpYU3hEMmk2cTBrNWNyM0pDZnVBc1BCVnB1Nk9hUjVuZko5WXh6Sk9BeVJzVnAxcEJJbVdCRHhhNDZac1IwWGN1eVYyMExXRWdrOEdCZ2txZmp1Y1l3cTE2NTFDRmdrZTFSSWlZdWNhc0VBS2lYUzJnRU1VNkdwWXhrTkFROWpOUlVROTJiVWpFUUFzcTM3SmFpU09hY2VBZ1hjTTZyNklRaGZYZnJVdmJHNG1kRHJHbkNWOWxiNFl5ZHFZc1FCdnJnY0dUSFJ5SWU3M1ZvZGc2Qk12WnBMR21GQdIB6AFBVV95cUxOQ0JELTVqbExGT3pNaFYxWnBwTGR2eTJaekFsTGhObTRoaDQyTFVhMHFfRUlvbFlVclotOW1DQldLODJtazJRR1BhRkFlbVVDSXAxOGpndGRLRG5adTZ3dThSS1hPWkQzMkdLbjNRNXZ0bHBBSlZ6SlRtQnRobDNVQXlCal9kQ09IVEt6Z08wVjJTakY5TzZ1RXZLLUc3QWdwU1NYZWVMeWo3bW5pMTNMNjBXWTVnWDUtVS1kM1h3VGwwQnVreWg4dnMza3ltT2JFVl9VZFlqLXZIYkFfZ19pWE9oNmtLRWls?oc=5",
    "source": "CNBC TV18",
@@ -2811,6 +2811,14 @@
    "snippet": ""
   },
   {
+   "title": "Stocks to Watch Today (Dec 10): SAIL, Coal India, HAL, Mphasis, Groww, Meesho and more",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcEo5WUY2U0Zfd0RCN1cxei1aTWYxUVNWelozNW1iUXMtT1NoNjdzSHNfRGdXMlZUOVFPZzRWakFHa19JQl9SckJYcHgtU2FmWVl0U3lhTjlhbGtvQ2IyMlJwOEtlT0hPUjZMUnBlSDdCb1JpZGc1d0xGTHRjV0pDRTlFaVBtb2ZSNHRPVWpUQVhzMjNzRV9PRUJXS0haOVVMZFFTR09jZlJCVU5WOWhQVkpYOGR0NDZnQjdFcEFJNFpWTUE?oc=5",
+   "source": "Zee Business",
+   "provider": "Google",
+   "published": "2026-12-10T08:00:00+00:00",
+   "snippet": ""
+  },
+  {
    "title": "Mphasis vs Persistent Systems Share: P/E, ROE and Q2 FY27",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04Q1M3cVl5S0tPVlhnZkFTNTRXN25OQ0s2Zzcwd2FvS0hoQWd2N25nbzhjT09YaXU3QURsNHNYM3Jqb2M2eVMtM3BRZGhYQlVWdzdHYXlZWTVweE5QaFhGX05PcUN6LXdYMzc4ag?oc=5",
    "source": "Univest",
@@ -2864,30 +2872,6 @@
    "source": "Moneycontrol.com",
    "provider": "Google",
    "published": "2026-12-10T04:34:42+00:00",
-   "snippet": ""
-  },
-  {
-   "title": "Mphasis shares fall 3% as Blackstone plans 9.5% stake sale worth Rs 4,158 crore",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSHJPekVJSzhjN2lBUDBtbUxnRElGbGVoaW5DdXJJZDYyZGI3eFhwbXFHNEN6dDlVOU54blYyOHRWN0NYWjJzTXQ3UWRpSXhlOW4wWjBua3R3TWxZZWVtcHZId3RzbGZVQ1JLeXluYUpyVk8yOVBzdFc1c1pJTmhDNy1JWV90NUVVOUxjRkpRR1g3SGdBYWk1a0N0QnRiUXJQWWpodE9wSndrem9qNy1GNlloa3hwTzh1ZFpVNUExMUpvUmozbFh5YXNlUDRDdWZIbDFEV3pHaG9fMlBWc3FYYlNUOTnSAeoBQVVfeXFMTTlrWnNCZzBYN0JaYlhMQVl2Uy13ZUFWOEwxdUVCWlJFTng5ZF9qQWFNRmptNUZxdUpnUnNTbExVUDA4eTY1U3ZIVDFQN0hkVFhMRlB2LVNGVDE2S1l4YmRyZ0J2QXMwdmk4NWEyTi1Db1BycWpvWHlWLWJHRDFTYjBtdURvRVd2T3loSU11Qk4wNE8yT2txRHJ0QTUxbzctcktzLW1MV1pWTlVqZ1JFTjh4UkRPUklZaGhGdjlGV3I3eEZwbWZTd3VMUVBOczdsUG1FVkVxUml6OVJPUTlBRGpEVGhpc1ZxcXdR?oc=5",
-   "source": "The Economic Times",
-   "provider": "Google",
-   "published": "2026-12-10T04:17:01+00:00",
-   "snippet": ""
-  },
-  {
-   "title": "Mphasis shares fall 4% after ₹5,545 crore worth of shares change hands",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdk9wUnVVd09LUXFvRkswRzNJdGozTDE3ZG9zMUxKckdyNHM3ZHF5M0lMRlJlWG1YR29UaVkyUEhaNUYxbkJSeHJyU2J6VzJUaEs2c1ZUQ19sNkExYkduZGhsbWZZTmR5SnNmaHZBckZnUkxack02LW9OQVNQRnRZVWRnZkNid01lU0hCUk4xZWpBVGVUVGQxN084ci1PblJoQjhtX25UNVI3Vm9CVmhyMDFFajNNM3JqTXh6alpiQzdPaGUwUV9yVkltdW5NV2840gHWAUFVX3lxTE9kSnVjTGJXbWk5X1ctWWJ1MGx5R0dmel9SYmp3eVk1Mmxua0tYemplQVpvdWNKTG9wTkRNNWVrUW5lRFlUOHJSRkI1VndXQmtTM2Z3UzdqUVNlWE1SN2dLV1hQcHp6aWNwRXRzQ0g3eVczMlFuLWh3b1VaTnR4VGdEWm9hbDRZTHBvMVpxY01jell3bTVGQ3FzYVBqTVkwOVlCV0hFa19CeDVPZkx3SGsyTkNiM29Ud1h2a21GWWoySFd4c2thQ3l1MFlZTlNYYzRod3V2NUE?oc=5",
-   "source": "Business Standard",
-   "provider": "Google",
-   "published": "2026-12-10T04:08:00+00:00",
-   "snippet": ""
-  },
-  {
-   "title": "Mphasis Block Deal: 2.26 crore shares worth Rs 5,544 crore change hands at 2.9% discount | Key details",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdlJ1ZkRnVVJ5SGxxRFVqRTR4bUhJX1RFMlpyY3pNSUhlb1VSazBJci1EZVdZdlZNbF9YTEZsdEQ0UTVIem9tMGF3MmRkeEhHTEJMOVlkR2hlVzN0Y1RtNC1VdWtla2wzM1YzSksxVEt6RjZTQ1lRSzQ0c3kxcjVBLWwzXzZnR3l5cGhfRE9xTXp5VkhPdEMtdlJabU5aZzdyLXRsRkNEaHVEdWFUR2VLaFdzODM4dXdUeHRxN2xUQ2gyMElvOXRGekl3RUtLUmZqUkF2RVRhR3R2QQ?oc=5",
-   "source": "Zee Business",
-   "provider": "Google",
-   "published": "2026-12-10T03:33:42+00:00",
    "snippet": ""
   }
  ]
