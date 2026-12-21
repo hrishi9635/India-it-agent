@@ -825,16 +825,16 @@
  },
  "Persistent": {
   "results_found": false,
-  "results_date": "2026-12-18",
-  "headline": "Persistent Systems posts 17.7% YoY revenue rise to ₹2411.67 cr in Q2 FY27",
+  "results_date": null,
+  "headline": null,
   "metrics": {
-   "revenue_inr_cr": 2411.67,
-   "revenue_usd_m": 291.71,
-   "revenue_growth_yoy_pct": 17.7,
-   "cc_growth_qoq_pct": 7.8,
+   "revenue_inr_cr": null,
+   "revenue_usd_m": null,
+   "revenue_growth_yoy_pct": null,
+   "cc_growth_qoq_pct": null,
    "cc_growth_yoy_pct": null,
-   "net_profit_inr_cr": 325,
-   "net_profit_growth_yoy_pct": 23.4,
+   "net_profit_inr_cr": null,
+   "net_profit_growth_yoy_pct": null,
    "operating_margin_pct": null,
    "deal_wins_usd_bn": null,
    "headcount": null,
@@ -843,18 +843,9 @@
    "dividend_per_share_inr": null
   },
   "guidance": null,
-  "guidance_change": "unknown",
-  "highlights": [
-   "Consolidated revenue rose 17.7% YoY to ₹2411.67 cr",
-   "Constant‑currency revenue grew 7.8% sequentially",
-   "PAT increased 23.4% YoY to ₹325 cr",
-   "EBITDA reported at ₹480.73 cr",
-   "Shares fell 5% on margin contraction concerns"
-  ],
-  "risks": [
-   "Margin contraction despite revenue growth",
-   "Sharp decline in profit affecting sentiment"
-  ],
+  "guidance_change": "none",
+  "highlights": [],
+  "risks": [],
   "verticals": [],
   "media_vertical": {
    "name": "Software, Hi-Tech & Emerging Industries",
@@ -866,46 +857,32 @@
   },
   "megep_mentions": [],
   "ai_signals": null,
-  "management_view": "CEO Sandeep Kalra said demand was very strong across all verticals, delivering broad‑based growth.",
-  "sentiment": "Negative",
-  "sentiment_reason": "Share price fell 5% as investors flagged margin pressure and profit decline.",
+  "management_view": null,
+  "sentiment": "Neutral",
+  "sentiment_reason": "No actual Q2 FY27 results were found in the provided sources.",
   "missing": [
+   "results_date",
+   "revenue_inr_cr",
+   "revenue_usd_m",
+   "revenue_growth_yoy_pct",
+   "cc_growth_qoq_pct",
+   "net_profit_inr_cr",
    "operating_margin_pct",
    "deal_wins_usd_bn",
    "headcount",
-   "net_headcount_change",
-   "attrition_pct",
-   "dividend_per_share_inr",
-   "guidance",
-   "guidance_change",
-   "cc_growth_yoy_pct",
-   "media_vertical revenue_share_pct",
-   "media_vertical growth_qoq_pct",
-   "media_vertical growth_yoy_pct",
-   "media_vertical growth_cc_yoy_pct",
-   "verticals",
-   "megep_mentions",
-   "ai_signals"
+   "media_vertical details"
   ],
   "unverified_dropped": [],
-  "sources": [
-   {
-    "title": "Persistent systems Q2 results",
-    "link": "https://economictimes.indiatimes.com/markets/persistent-system-q2-results",
-    "source": "economictimes.indiatimes.com",
-    "published": "2026-12-18T15:48:00+00:00",
-    "official": false
-   }
-  ],
+  "sources": [],
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Persistent",
-  "analysed_at": "2026-12-20T20:41:30+00:00"
+  "analysed_at": "2026-12-21T17:59:19+00:00"
  },
  "Mphasis": {
   "results_found": false,
   "results_date": null,
-  "headline": "Mphasis Q2 FY27 results have not been disclosed in the available sources",
+  "headline": "Mphasis has not released its Q2 FY27 results in the provided sources",
   "metrics": {
    "revenue_inr_cr": null,
    "revenue_usd_m": null,
@@ -938,9 +915,8 @@
   "ai_signals": null,
   "management_view": null,
   "sentiment": "Neutral",
-  "sentiment_reason": "No results data available to assess sentiment",
+  "sentiment_reason": "No results data available",
   "missing": [
-   "results_date",
    "revenue_inr_cr",
    "revenue_usd_m",
    "revenue_growth_yoy_pct",
@@ -955,19 +931,15 @@
    "attrition_pct",
    "dividend_per_share_inr",
    "guidance",
-   "guidance_change",
    "highlights",
    "risks",
-   "media_vertical details",
-   "megep_mentions",
-   "ai_signals",
-   "management_view"
+   "media_vertical details"
   ],
   "unverified_dropped": [],
   "sources": [],
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Mphasis",
-  "analysed_at": "2026-12-20T20:42:22+00:00"
+  "analysed_at": "2026-12-21T18:00:11+00:00"
  }
 }
