@@ -826,7 +826,7 @@
  "Persistent": {
   "results_found": false,
   "results_date": "2026-12-18",
-  "headline": "Persistent Systems posted 17.7% YoY revenue growth but profit fell sharply, sending shares down 5%",
+  "headline": "Persistent Systems posted 17.7% YoY revenue growth but profit fell sharply, sending the stock down 5%",
   "metrics": {
    "revenue_inr_cr": 2411.67,
    "revenue_usd_m": 291.71,
@@ -845,15 +845,15 @@
   "guidance": null,
   "guidance_change": "none",
   "highlights": [
-   "Consolidated revenue rose 17.7% YoY to Rs 2,411.67 crore",
+   "Revenue rose 17.7% YoY to Rs 2,411.67 crore",
    "Constant‑currency revenue grew 7.8% sequentially",
-   "Profit after tax increased 23.4% YoY to Rs 325 crore",
-   "EBITDA reported at Rs 480.73 crore",
-   "Shares fell 5% on margin contraction concerns"
+   "PAT increased 23.4% YoY to Rs 325 crore but margin contracted",
+   "EBITDA was Rs 480.73 crore",
+   "Shares fell 5% on the results"
   ],
   "risks": [
-   "Margin compression despite revenue growth",
-   "Higher expenses offset profit gains"
+   "Margin pressure and higher expenses hurt profit",
+   "Profit decline despite revenue growth may weigh on valuation"
   ],
   "verticals": [],
   "media_vertical": {
@@ -866,16 +866,18 @@
   },
   "megep_mentions": [],
   "ai_signals": null,
-  "management_view": "CEO Sandeep Kalra said demand was strong across all verticals, delivering broad‑based growth.",
+  "management_view": "CEO Sandeep Kalra said demand was strong across all verticals, supporting broad‑based growth",
   "sentiment": "Negative",
-  "sentiment_reason": "Share price fell 5% as investors worried about margin contraction and profit decline.",
+  "sentiment_reason": "Stock slipped 5% as margin contraction and profit drop offset revenue gains",
   "missing": [
-   "operating margin",
-   "deal wins in USD",
-   "headcount and attrition data",
-   "dividend per share",
-   "guidance details",
-   "media vertical revenue share and growth"
+   "operating_margin_pct",
+   "deal_wins_usd_bn",
+   "headcount",
+   "net_headcount_change",
+   "attrition_pct",
+   "dividend_per_share_inr",
+   "media_vertical revenue_share_pct",
+   "media_vertical growth figures"
   ],
   "unverified_dropped": [],
   "sources": [
@@ -890,7 +892,7 @@
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Persistent",
-  "analysed_at": "2026-12-22T15:57:37+00:00"
+  "analysed_at": "2026-12-22T18:45:45+00:00"
  },
  "Mphasis": {
   "results_found": false,
