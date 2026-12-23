@@ -826,7 +826,7 @@
  "Persistent": {
   "results_found": false,
   "results_date": "2026-12-18",
-  "headline": "Persistent Systems posted 17.7% YoY revenue growth in Q2 FY27 but profit fell sharply",
+  "headline": "Persistent Systems posted 17.7% YoY revenue growth and 23.4% PAT increase in Q2 FY27, but margin pressure hurt sentiment",
   "metrics": {
    "revenue_inr_cr": 2411.67,
    "revenue_usd_m": 291.71,
@@ -843,17 +843,17 @@
    "dividend_per_share_inr": null
   },
   "guidance": null,
-  "guidance_change": "none",
+  "guidance_change": "unknown",
   "highlights": [
    "Revenue rose 17.7% YoY to Rs 2,411.67 cr",
    "Constant‑currency revenue grew 7.8% sequentially",
-   "Profit after tax jumped 23.4% YoY to Rs 325 cr",
+   "PAT jumped 23.4% YoY to Rs 325 cr",
    "EBITDA was Rs 480.73 cr",
-   "Shares fell 5% on margin contraction concerns"
+   "Dollar revenue reached $291.71 m"
   ],
   "risks": [
-   "Margin compression and higher expenses weighed on profit",
-   "Profit decline despite revenue growth may pressure valuation"
+   "Margin contraction flagged by analysts",
+   "Profit decline versus expectations weighed on sentiment"
   ],
   "verticals": [],
   "media_vertical": {
@@ -868,7 +868,7 @@
   "ai_signals": null,
   "management_view": "CEO Sandeep Kalra said demand was strong across all verticals, delivering broad‑based growth in the quarter",
   "sentiment": "Negative",
-  "sentiment_reason": "Profit fell sharply and margins contracted despite solid revenue growth",
+  "sentiment_reason": "Shares fell 5% as investors worried about margin pressure despite revenue and profit gains",
   "missing": [
    "operating_margin_pct",
    "deal_wins_usd_bn",
@@ -876,7 +876,11 @@
    "net_headcount_change",
    "attrition_pct",
    "dividend_per_share_inr",
-   "media_vertical revenue share and growth"
+   "guidance",
+   "verticals details",
+   "media_vertical revenue share and growth",
+   "megep_mentions",
+   "ai_signals"
   ],
   "unverified_dropped": [],
   "sources": [
@@ -891,7 +895,7 @@
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Persistent",
-  "analysed_at": "2026-12-22T22:22:22+00:00"
+  "analysed_at": "2026-12-23T15:52:13+00:00"
  },
  "Mphasis": {
   "results_found": false,
@@ -929,7 +933,7 @@
   "ai_signals": null,
   "management_view": null,
   "sentiment": "Neutral",
-  "sentiment_reason": "No results data available to assess sentiment",
+  "sentiment_reason": "No actual results were reported in the sources",
   "missing": [
    "revenue_inr_cr",
    "revenue_usd_m",
@@ -945,19 +949,13 @@
    "attrition_pct",
    "dividend_per_share_inr",
    "guidance",
-   "media_vertical revenue_share_pct",
-   "media_vertical growth_qoq_pct",
-   "media_vertical growth_yoy_pct",
-   "media_vertical growth_cc_yoy_pct",
-   "megep_mentions",
-   "ai_signals",
-   "management_view"
+   "media_vertical details"
   ],
   "unverified_dropped": [],
   "sources": [],
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Mphasis",
-  "analysed_at": "2026-12-22T22:23:14+00:00"
+  "analysed_at": "2026-12-23T15:53:05+00:00"
  }
 }
