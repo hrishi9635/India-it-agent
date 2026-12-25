@@ -825,16 +825,16 @@
  },
  "Persistent": {
   "results_found": false,
-  "results_date": "2026-12-18",
-  "headline": "Persistent Systems posted Q2 FY27 revenue of Rs 2,411.67 crore, up 17.7% YoY, but margin pressure hurt profit",
+  "results_date": null,
+  "headline": "No Q2 FY27 results for Persistent Systems were found in the provided sources",
   "metrics": {
-   "revenue_inr_cr": 2411.67,
-   "revenue_usd_m": 291.71,
-   "revenue_growth_yoy_pct": 17.7,
-   "cc_growth_qoq_pct": 7.8,
+   "revenue_inr_cr": null,
+   "revenue_usd_m": null,
+   "revenue_growth_yoy_pct": null,
+   "cc_growth_qoq_pct": null,
    "cc_growth_yoy_pct": null,
-   "net_profit_inr_cr": 325,
-   "net_profit_growth_yoy_pct": 23.4,
+   "net_profit_inr_cr": null,
+   "net_profit_growth_yoy_pct": null,
    "operating_margin_pct": null,
    "deal_wins_usd_bn": null,
    "headcount": null,
@@ -844,17 +844,8 @@
   },
   "guidance": null,
   "guidance_change": "none",
-  "highlights": [
-   "Revenue rose 17.7% YoY to Rs 2,411.67 crore",
-   "Constant‑currency revenue grew 7.8% sequentially",
-   "US‑dollar revenue increased 14.1% YoY to $291.71 million",
-   "PAT jumped 23.4% YoY to Rs 325 crore",
-   "EBITDA reported at Rs 480.73 crore"
-  ],
-  "risks": [
-   "Margin contraction noted despite revenue growth",
-   "Profitability pressure from higher expenses"
-  ],
+  "highlights": [],
+  "risks": [],
   "verticals": [],
   "media_vertical": {
    "name": "Software, Hi-Tech & Emerging Industries",
@@ -866,35 +857,37 @@
   },
   "megep_mentions": [],
   "ai_signals": null,
-  "management_view": "Management said demand was strong across all verticals, delivering broad‑based growth.",
-  "sentiment": "Negative",
-  "sentiment_reason": "Profit margins fell even as revenue rose, causing share price weakness.",
+  "management_view": null,
+  "sentiment": "Neutral",
+  "sentiment_reason": "No results data available to assess sentiment",
   "missing": [
-   "operating margin",
-   "deal wins in USD bn",
-   "headcount and attrition",
-   "dividend per share",
-   "media segment revenue share and growth"
+   "revenue_inr_cr",
+   "revenue_usd_m",
+   "revenue_growth_yoy_pct",
+   "cc_growth_qoq_pct",
+   "cc_growth_yoy_pct",
+   "net_profit_inr_cr",
+   "net_profit_growth_yoy_pct",
+   "operating_margin_pct",
+   "deal_wins_usd_bn",
+   "headcount",
+   "net_headcount_change",
+   "attrition_pct",
+   "dividend_per_share_inr",
+   "guidance",
+   "media_vertical revenue share and growth"
   ],
   "unverified_dropped": [],
-  "sources": [
-   {
-    "title": "Persistent systems Q2 results",
-    "link": "https://economictimes.indiatimes.com/markets/persistent-system-q2-results",
-    "source": "economictimes.indiatimes.com",
-    "published": "2026-12-18T15:48:00+00:00",
-    "official": false
-   }
-  ],
+  "sources": [],
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Persistent",
-  "analysed_at": "2026-12-25T15:48:17+00:00"
+  "analysed_at": "2026-12-25T18:20:23+00:00"
  },
  "Mphasis": {
   "results_found": false,
   "results_date": null,
-  "headline": "Mphasis Q2 FY27 results were not disclosed in the available sources",
+  "headline": null,
   "metrics": {
    "revenue_inr_cr": null,
    "revenue_usd_m": null,
@@ -927,7 +920,7 @@
   "ai_signals": null,
   "management_view": null,
   "sentiment": "Neutral",
-  "sentiment_reason": "No results data were found in the sources",
+  "sentiment_reason": "No actual results data available in the provided sources.",
   "missing": [
    "revenue_inr_cr",
    "revenue_usd_m",
@@ -950,6 +943,6 @@
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Mphasis",
-  "analysed_at": "2026-12-25T15:49:09+00:00"
+  "analysed_at": "2026-12-25T18:21:15+00:00"
  }
 }
