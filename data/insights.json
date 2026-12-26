@@ -825,16 +825,16 @@
  },
  "Persistent": {
   "results_found": false,
-  "results_date": null,
-  "headline": "Persistent Systems has not released its Q2 FY27 results in the available sources",
+  "results_date": "2026-12-18",
+  "headline": "Persistent Systems posted 17.7% YoY revenue growth in Q2 FY27 but saw margin contraction and profit decline",
   "metrics": {
-   "revenue_inr_cr": null,
-   "revenue_usd_m": null,
-   "revenue_growth_yoy_pct": null,
-   "cc_growth_qoq_pct": null,
+   "revenue_inr_cr": 2411.67,
+   "revenue_usd_m": 291.71,
+   "revenue_growth_yoy_pct": 17.7,
+   "cc_growth_qoq_pct": 7.8,
    "cc_growth_yoy_pct": null,
-   "net_profit_inr_cr": null,
-   "net_profit_growth_yoy_pct": null,
+   "net_profit_inr_cr": 325,
+   "net_profit_growth_yoy_pct": 23.4,
    "operating_margin_pct": null,
    "deal_wins_usd_bn": null,
    "headcount": null,
@@ -844,8 +844,17 @@
   },
   "guidance": null,
   "guidance_change": "none",
-  "highlights": [],
-  "risks": [],
+  "highlights": [
+   "Revenue rose 17.7% YoY to Rs 2,411.67 crore",
+   "Constant‑currency revenue grew 7.8% sequentially",
+   "Profit after tax increased 23.4% YoY to Rs 325 crore",
+   "Margin contraction weighed on sentiment despite strong demand",
+   "Average deal wins of $225‑300 million reported over the past four quarters"
+  ],
+  "risks": [
+   "Margin pressure and profit decline",
+   "Potential valuation concerns amid higher acquisition costs"
+  ],
   "verticals": [],
   "media_vertical": {
    "name": "Software, Hi-Tech & Emerging Industries",
@@ -857,47 +866,35 @@
   },
   "megep_mentions": [],
   "ai_signals": null,
-  "management_view": null,
+  "management_view": "Management said demand was strong across all verticals, delivering broad‑based growth",
   "sentiment": "Neutral",
-  "sentiment_reason": "No results data were found in the provided sources",
+  "sentiment_reason": "Revenue growth was solid but margin contraction and profit decline dampened outlook",
   "missing": [
-   "revenue_inr_cr",
-   "revenue_usd_m",
-   "revenue_growth_yoy_pct",
-   "cc_growth_qoq_pct",
-   "cc_growth_yoy_pct",
-   "net_profit_inr_cr",
-   "net_profit_growth_yoy_pct",
-   "operating_margin_pct",
-   "deal_wins_usd_bn",
-   "headcount",
-   "net_headcount_change",
-   "attrition_pct",
-   "dividend_per_share_inr",
-   "guidance",
-   "highlights",
-   "risks",
-   "verticals",
-   "media_vertical.revenue_share_pct",
-   "media_vertical.growth_qoq_pct",
-   "media_vertical.growth_yoy_pct",
-   "media_vertical.growth_cc_yoy_pct",
-   "media_vertical.commentary",
-   "megep_mentions",
-   "ai_signals",
-   "management_view"
+   "operating margin",
+   "deal wins in USD billions",
+   "headcount and attrition data",
+   "media vertical revenue share and growth",
+   "guidance details"
   ],
   "unverified_dropped": [],
-  "sources": [],
+  "sources": [
+   {
+    "title": "Persistent systems Q2 results",
+    "link": "https://economictimes.indiatimes.com/markets/persistent-system-q2-results",
+    "source": "economictimes.indiatimes.com",
+    "published": "2026-12-18T15:48:00+00:00",
+    "official": false
+   }
+  ],
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Persistent",
-  "analysed_at": "2026-12-25T22:08:12+00:00"
+  "analysed_at": "2026-12-26T14:58:20+00:00"
  },
  "Mphasis": {
   "results_found": false,
   "results_date": null,
-  "headline": "Mphasis Q2 FY27 results have not been disclosed in the available sources",
+  "headline": "Mphasis Q2 FY27 results have not been announced yet",
   "metrics": {
    "revenue_inr_cr": null,
    "revenue_usd_m": null,
@@ -930,7 +927,7 @@
   "ai_signals": null,
   "management_view": null,
   "sentiment": "Neutral",
-  "sentiment_reason": "No performance data or commentary available in the sources",
+  "sentiment_reason": "No results data available",
   "missing": [
    "revenue_inr_cr",
    "revenue_usd_m",
@@ -946,17 +943,23 @@
    "attrition_pct",
    "dividend_per_share_inr",
    "guidance",
-   "media_vertical revenue_share_pct",
-   "media_vertical growth_qoq_pct",
-   "media_vertical growth_yoy_pct",
-   "media_vertical growth_cc_yoy_pct",
-   "media_vertical commentary"
+   "highlights",
+   "risks",
+   "verticals",
+   "media_vertical.revenue_share_pct",
+   "media_vertical.growth_qoq_pct",
+   "media_vertical.growth_yoy_pct",
+   "media_vertical.growth_cc_yoy_pct",
+   "media_vertical.commentary",
+   "megep_mentions",
+   "ai_signals",
+   "management_view"
   ],
   "unverified_dropped": [],
   "sources": [],
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Mphasis",
-  "analysed_at": "2026-12-25T22:09:04+00:00"
+  "analysed_at": "2026-12-26T14:59:12+00:00"
  }
 }
