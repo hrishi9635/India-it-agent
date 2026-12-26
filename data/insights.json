@@ -826,7 +826,7 @@
  "Persistent": {
   "results_found": false,
   "results_date": "2026-12-18",
-  "headline": "Persistent Systems posted 17.7% YoY revenue growth but margin pressure led to a 5% share decline in Q2 FY27",
+  "headline": "Persistent Systems posted ₹2,411.67 cr revenue in Q2 FY27, up 17.7% YoY with 7.8% constant‑currency sequential growth",
   "metrics": {
    "revenue_inr_cr": 2411.67,
    "revenue_usd_m": 291.71,
@@ -843,18 +843,17 @@
    "dividend_per_share_inr": null
   },
   "guidance": null,
-  "guidance_change": "unknown",
+  "guidance_change": "none",
   "highlights": [
-   "Revenue rose 17.7% YoY to Rs 2,411.67 crore",
+   "Revenue rose 17.7% YoY to ₹2,411.67 cr",
    "Constant‑currency revenue grew 7.8% sequentially",
-   "Dollar‑denominated revenue increased 14.1% YoY to $291.71 million",
-   "PAT jumped 23.4% YoY to Rs 325 crore",
-   "EBITDA reported at Rs 480.73 crore"
+   "PAT increased 23.4% YoY to ₹325 cr",
+   "EBITDA reported at ₹480.73 cr",
+   "Dollar‑denominated revenue reached $291.71 m, up 14.1% YoY"
   ],
   "risks": [
-   "Margin contraction weighed on profitability",
-   "Higher acquisition‑related costs impacted earnings",
-   "Share price fell 5% on profit decline"
+   "Margin contraction noted despite revenue growth",
+   "Profit decline weighed on sentiment"
   ],
   "verticals": [],
   "media_vertical": {
@@ -866,20 +865,17 @@
    "commentary": null
   },
   "megep_mentions": [],
-  "ai_signals": "Management highlighted strong demand for AI‑led software development across all verticals",
-  "management_view": "CEO Sandeek Kalra said demand was very strong across all verticals, ensuring broad‑based growth",
-  "sentiment": "Negative",
-  "sentiment_reason": "Shares slipped 5% due to margin contraction and profit decline despite revenue growth",
+  "ai_signals": null,
+  "management_view": "Management said demand was strong across all verticals, delivering broad‑based growth.",
+  "sentiment": "Neutral",
+  "sentiment_reason": "Revenue beat but profit margin fell, leading to mixed market reaction.",
   "missing": [
-   "operating_margin_pct",
-   "deal_wins_usd_bn",
-   "headcount",
-   "net_headcount_change",
-   "attrition_pct",
-   "dividend_per_share_inr",
-   "guidance",
-   "verticals details",
-   "media_vertical revenue share and growth"
+   "operating margin",
+   "deal wins in USD",
+   "headcount and attrition data",
+   "dividend per share",
+   "media vertical revenue share and growth",
+   "guidance details"
   ],
   "unverified_dropped": [],
   "sources": [
@@ -894,12 +890,12 @@
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Persistent",
-  "analysed_at": "2026-12-26T17:19:45+00:00"
+  "analysed_at": "2026-12-26T19:03:03+00:00"
  },
  "Mphasis": {
   "results_found": false,
   "results_date": null,
-  "headline": "Mphasis has not released its Q2 FY27 results in the available sources",
+  "headline": "No concrete Q2 FY27 financial numbers for Mphasis were disclosed in the available sources.",
   "metrics": {
    "revenue_inr_cr": null,
    "revenue_usd_m": null,
@@ -917,8 +913,15 @@
   },
   "guidance": null,
   "guidance_change": "none",
-  "highlights": [],
-  "risks": [],
+  "highlights": [
+   "Analysts discussed Mphasis' deal‑mix and growth prospects.",
+   "Blackstone reduced its stake in Mphasis during the quarter.",
+   "Media, Technology & Telecom segment was mentioned as a focus area."
+  ],
+  "risks": [
+   "Uncertainty around actual quarterly performance due to lack of official filing.",
+   "Potential impact of stake sale on share price."
+  ],
   "verticals": [],
   "media_vertical": {
    "name": "Technology, Media & Telecom",
@@ -932,7 +935,7 @@
   "ai_signals": null,
   "management_view": null,
   "sentiment": "Neutral",
-  "sentiment_reason": "No results data available to assess sentiment",
+  "sentiment_reason": "No quantitative results were provided, only qualitative commentary.",
   "missing": [
    "revenue_inr_cr",
    "revenue_usd_m",
@@ -947,14 +950,63 @@
    "net_headcount_change",
    "attrition_pct",
    "dividend_per_share_inr",
-   "guidance",
-   "media_vertical details"
+   "guidance"
   ],
   "unverified_dropped": [],
-  "sources": [],
+  "sources": [
+   {
+    "title": "Mphasis vs E2E Networks Share: Q2 FY27 Compared",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE41U1VBVU91MW5KcnlqcDhTQ1BpMWpRTVNtbzdpTF9pNUgwTGJyQjVZMzd3emVoeERPbkRtdEN6dmxGVmpRNHZQUkgxOTFETXRzU1JkNUtZTDhWRlRFX2FWTlctODVJb2cxeDd2S0dtNUFqeTI1amNnXzNB?oc=5",
+    "source": "Univest",
+    "published": "2026-12-23T06:52:00+00:00",
+    "official": false
+   },
+   {
+    "title": "TCS, Infosys, HCLTech, Wipro: IT Stocks Face A Tough Q3, ICICI Securities Prefers Mphasis, Coforge And Persistent",
+    "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOWmt6a2ZmaVdJTG1NWUFwZHRCOWRIUm0zamYyM1QydXRNaV8zTE8ya21qUjlPWFdEZllza2VxNTE3cGlmNC1xSEtveVJfaHFtdmNLWWZnc0lSaHlBZmJyNlZFamcxcjE2cDdYVHRIamlfQWlXWkRBazdSZ3pSbmZMN21jMEs2TllqZFRCUXRTeFFBaVhmOHQtdnJYUThlS0hhSGRWekpNeW9McFpqQk1ETXhnQ0NTWWxVMWFWNUhpZnlZRUlWaEJGcEpjOEpIcUVwRkxMWWZPN01VTWpVcUJyVkl3YTFQS3ZZanZNOFVQV3l2U3ZVaGZWX01BaFBESm80U1ozemgyZzQ2VHk5bXY4SVp6bUlQUjAxYWc4OXZKSdIBpwJBVV95cUxQQlp3WVhaQTFSa21KdTlYd0NXT0RyZnpZV3E4dzBGbnEycVloek9nNGREaTNOeXloZEhUV1BfWURFcjNtQkxlaVlsSGNJN2lJanc5eDBJQ2RKZXhwSEhxQjZvZjYtakpPLU1TWTc3eVhmQzk0T21tYTNZX0xyZnpXSkJCSjVnam5sNE9oeWw0aG52UGtKV3d1b05VajQ4empUN0kxYzBreUY1cU5qYkF3dHNzbjBTX2NiMFQwMVhDSlhfazhUYS1BRmIwVlFIM3VBc1c4c0x4bS00UHRzN3VZMXdDZS1NMzNkZVJpVVFOOTFWUE1GSXFtTnlRaUFTZUlVTXp2Y0ZCVVBNRkc3SnVlcjdDRC11Y2pZTS1PNDJ5RW1uQXVSc2JB?oc=5",
+    "source": "NDTV Profit",
+    "published": "2026-12-23T06:12:03+00:00",
+    "official": false
+   },
+   {
+    "title": "Mphasis: Is the changing deal-mix setting the stage for stronger growth?",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZ05mZndDQU1CTG4yX2lvel9jV211dXRoNFBJc3ltdmV0eVdQcHJhMkN2R01SSE9vVkthZk1Zb212TkZ2MjRuSG1EcEkwSjJ5WXE3a2FsNFgtelVKNHgwenYtQWJ1RFlSQ09CUFpVQWlDYy1TbXpfby1pXzVNN0NMM3oyUFI4X3RHTXFJcGtBTnFOTTZGTUV3eXJEcGV2cUl1bWRpMHJ5RTc3U0V6SWdCU2d5TVFJTE9SY2YwWVFKMXRmUm9tdGNYNVc3aVVwSEJZcEHSAdcBQVVfeXFMT2pvVEhtNWhyV3BhQm1XWUo3WXduNHJfN0hubjhHZk8wNElXN1gyeHY3QkcxUk5xc3M1bWJ1RUVKVS1ISFRxM29rdWRuN0pIaWRYdTNVSGItbmdEMnJ5RWdJTUdlZlQxX0EtQlVlN2JHNlVXUjlZMXdlcjIyR1o3b0NkNmMwa2s0TGJRLTg2V2poVy04RE5tTVpvQlJ6LW1oZlVVYVdGVmZwWUNQY2hleFZldUVEemhFOGNKS2tZUWYyVUxzdXNBSVZKcGtZbU82dTVpYmZ6QTQ?oc=5",
+    "source": "Moneycontrol.com",
+    "published": "2026-12-23T05:31:50+00:00",
+    "official": false
+   },
+   {
+    "title": "Tech Mahindra vs Mphasis Share: Returns, P/E, ROE and Q2 FY27 Profit",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80djhkTzZUMDJrMzB2Y2ludnhIUDBrN2JlcmZQTjVVMWI0Y1h4TXM4M1NrZzV2dXIzUzZaSVZvSDQwd29ZS2ZOMlhlSXBZR25yWjJBZ3ZjdndTZTBHd292Yk1uWFVoeDJkR2JqUkNCbUxVMklX?oc=5",
+    "source": "Univest",
+    "published": "2026-12-16T05:10:00+00:00",
+    "official": false
+   },
+   {
+    "title": "Mphasis vs Persistent Systems Share: P/E, ROE and Q2 FY27",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04Q1M3cVl5S0tPVlhnZkFTNTRXN25OQ0s2Zzcwd2FvS0hoQWd2N25nbzhjT09YaXU3QURsNHNYM3Jqb2M2eVMtM3BRZGhYQlVWdzdHYXlZWTVweE5QaFhGX05PcUN6LXdYMzc4ag?oc=5",
+    "source": "Univest",
+    "published": "2026-12-10T08:00:00+00:00",
+    "official": false
+   },
+   {
+    "title": "Wipro vs Mphasis Share: Which Is Better? Q2 FY27 IT Check",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91SWVTQV83Vm50ZHFLVHlrMWNYMXRuTVhyYUpidWt5NmN0dHZ6ekRGdTF1ZWhOdFJiOGlXWnNFQXlEVFFVVjkwX1oyX0xpWkdKa2hkYTRLUldHTlFQU01teklBQmtwVE9tN0ZvXzJiVHc?oc=5",
+    "source": "Univest",
+    "published": "2026-12-02T08:38:00+00:00",
+    "official": false
+   },
+   {
+    "title": "Wipro vs Mphasis Share: Which Is Better? Q2 FY27 IT Check",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91SWVTQV83Vm50ZHFLVHlrMWNYMXRuTVhyYUpidWt5NmN0dHZ6ekRGdTF1ZWhOdFJiOGlXWnNFQXlEVFFVVjkwX1oyX0xpWkdKa2hkYTRLUldHTlFQU01teklBQmtwVE9tN0ZvXzJiVHc?oc=5",
+    "source": "Univest",
+    "published": "2026-12-02T08:38:00+00:00",
+    "official": false
+   }
+  ],
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Mphasis",
-  "analysed_at": "2026-12-26T17:20:37+00:00"
+  "analysed_at": "2026-12-26T19:03:55+00:00"
  }
 }
