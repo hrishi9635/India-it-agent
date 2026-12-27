@@ -1,44 +1,63 @@
 {
- "headline": "Quarterly growth was uneven, with a few firms posting strong top‑line expansion while others saw modest or slowing performance.",
- "summary": "Coforge led the pack with 53.6% YoY revenue growth and raised its EBIT margin guidance. Mid‑tier players such as LTM, Tech Mahindra and HCLTech delivered double‑digit growth, supported by AI‑related wins. Infosys trimmed its FY27 revenue outlook to 1‑2% and posted only 1.5% YoY revenue growth, the weakest among the major peers. Profit trends were mixed, with HCLTech and OFSS posting double‑digit profit jumps, while Infosys and Wipro saw modest or declining profit growth.",
+ "headline": "Indian IT services showed mixed revenue growth with AI driving upside for several firms.",
+ "summary": "Revenue growth ranged from modest (Infosys 1.5% YoY) to strong (Coforge 53.6% YoY). Profit growth was uneven, with HCLTech up 21% YoY while Infosys and Wipro saw profit margins compress. AI contributions were highlighted across the sector, but few firms disclosed specific AI revenue figures. Guidance remained cautious, with most companies keeping outlooks unchanged.",
  "themes": [
   {
    "title": "AI‑driven revenue",
-   "detail": "Several firms highlighted AI contributions, with Infosys reporting 29% AI revenue growth and HCLTech’s AI revenue reaching $219 m.",
+   "detail": "Several firms cited AI as a key growth driver, with Infosys reporting 29% AI revenue growth and HCLTech noting $219 m AI revenue.",
    "companies": [
     "Infosys",
     "HCLTech",
-    "TCS",
-    "LTM"
+    "TCS"
    ]
   },
   {
-   "title": "Guidance tightening",
-   "detail": "Infosys cut its FY27 revenue guidance to 1‑2%; HCLTech introduced a modest 2.5‑4% FY27 outlook.",
+   "title": "Margin expansion",
+   "detail": "Coforge raised its EBIT margin guidance to 16% and HCLTech maintained an operating margin above 18%.",
    "companies": [
-    "Infosys",
+    "Coforge",
     "HCLTech"
    ]
   },
   {
-   "title": "Margin pressure and improvement",
-   "detail": "Coforge lifted its EBIT margin target to 16%; OFSS posted a high operating margin of 47.8% while others hovered around mid‑teens.",
+   "title": "Dividend continuity",
+   "detail": "Most companies declared or maintained dividends, signaling cash flow stability.",
    "companies": [
-    "Coforge",
-    "OFSS"
+    "Infosys",
+    "LTM",
+    "Tech Mahindra",
+    "HCLTech",
+    "Wipro",
+    "TCS"
    ]
   }
  ],
  "leaders": [
   {
    "company": "Coforge",
-   "why": "53.6% YoY revenue growth and raised FY27 EBIT margin guidance to 16%."
+   "why": "Revenue surged 53.6% YoY and margin guidance was raised."
+  },
+  {
+   "company": "HCLTech",
+   "why": "Profit jumped 21% YoY, supported by strong AI revenue."
+  },
+  {
+   "company": "Tech Mahindra",
+   "why": "Revenue grew 15.6% YoY with solid profit expansion."
   }
  ],
  "laggards": [
   {
    "company": "Infosys",
-   "why": "Revenue grew only 1.5% YoY and FY27 guidance was cut to a 1‑2% range."
+   "why": "Revenue growth slowed to 1.5% YoY and profit grew only 6% YoY."
+  },
+  {
+   "company": "Wipro",
+   "why": "Profit fell 1.9% YoY despite revenue growth."
+  },
+  {
+   "company": "Persistent",
+   "why": "Profit declined while revenue growth was modest."
   }
  ],
  "domain_outlook": [
@@ -74,12 +93,12 @@
   }
  ],
  "watch_next": [
-  "AI revenue share and its impact on margins",
-  "Any further guidance revisions, especially from Infosys and HCLTech",
-  "Profit margin trends at high‑margin players like OFSS",
-  "Headcount and attrition dynamics at large firms",
-  "Deal win volumes, particularly large AI‑led contracts"
+  "AI revenue disclosures and its share of total revenue",
+  "Margin trends for high‑growth firms like Coforge",
+  "Guidance revisions for FY27 from Infosys and other majors",
+  "Impact of headcount changes on cost structures",
+  "Quarter‑on‑quarter revenue trends in constant currency"
  ],
  "quarter": "Q2 FY27",
- "written_at": "2026-12-26T21:05:43+00:00"
+ "written_at": "2026-12-27T15:27:03+00:00"
 }
