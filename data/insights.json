@@ -859,7 +859,7 @@
   "ai_signals": null,
   "management_view": null,
   "sentiment": "Neutral",
-  "sentiment_reason": "No actual Q2 FY27 results were reported in the provided sources.",
+  "sentiment_reason": "No results data available in the provided sources.",
   "missing": [
    "results_date",
    "revenue_inr_cr",
@@ -885,12 +885,12 @@
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Persistent",
-  "analysed_at": "2026-12-28T21:59:30+00:00"
+  "analysed_at": "2026-12-28T23:56:40+00:00"
  },
  "Mphasis": {
   "results_found": false,
   "results_date": null,
-  "headline": "Mphasis Q2 FY27 results have not been announced in the available sources",
+  "headline": "Mphasis Q2 FY27 results were not disclosed in the available sources",
   "metrics": {
    "revenue_inr_cr": null,
    "revenue_usd_m": null,
@@ -923,21 +923,22 @@
   "ai_signals": null,
   "management_view": null,
   "sentiment": "Neutral",
-  "sentiment_reason": "No results data available",
+  "sentiment_reason": "No results data were found in the provided sources",
   "missing": [
    "revenue",
    "net profit",
    "operating margin",
-   "growth metrics",
+   "growth rates",
    "headcount",
    "dividend",
-   "guidance"
+   "guidance",
+   "media vertical share and growth"
   ],
   "unverified_dropped": [],
   "sources": [],
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Mphasis",
-  "analysed_at": "2026-12-28T22:00:18+00:00"
+  "analysed_at": "2026-12-28T23:57:32+00:00"
  }
 }
