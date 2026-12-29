@@ -826,7 +826,7 @@
  "Persistent": {
   "results_found": false,
   "results_date": "2026-12-18",
-  "headline": "Persistent Systems posted 17.7% YoY revenue growth to Rs 2,411.67 crore in Q2 FY27 but profit fell short, dragging the share price down 5%",
+  "headline": "Persistent Systems posts 17.7% YoY revenue growth but sees margin pressure",
   "metrics": {
    "revenue_inr_cr": 2411.67,
    "revenue_usd_m": 291.71,
@@ -845,15 +845,15 @@
   "guidance": null,
   "guidance_change": "none",
   "highlights": [
-   "Revenue rose 17.7% YoY to Rs 2,411.67 crore",
+   "Revenue rose 17.7% YoY to Rs 2411.67 cr",
    "Constant‑currency revenue grew 7.8% sequentially",
-   "Profit after tax increased 23.4% YoY to Rs 325 crore",
-   "Dollar‑denominated revenue climbed 14.1% to $291.71 million",
-   "Shares fell 5% on the day of the results"
+   "Dollar revenue reached $291.71 m, up 14.1% YoY",
+   "PAT increased 23.4% to Rs 325 cr",
+   "EBITDA was Rs 480.73 cr"
   ],
   "risks": [
-   "Margin contraction despite top‑line growth",
-   "Higher expenses and acquisition‑related costs"
+   "Margin contraction noted despite revenue growth",
+   "Profit pressure could affect sentiment"
   ],
   "verticals": [],
   "media_vertical": {
@@ -866,15 +866,21 @@
   },
   "megep_mentions": [],
   "ai_signals": null,
-  "management_view": "CEO Sandeep Kalra said demand was very strong across all verticals, delivering broad‑based growth in the quarter.",
+  "management_view": "CEO Sandeep Kalra said demand was strong across all verticals, delivering broad‑based growth",
   "sentiment": "Negative",
-  "sentiment_reason": "Share price slipped 5% as investors worried about margin pressure despite revenue growth.",
+  "sentiment_reason": "Shares fell and margin contraction flagged despite revenue gains",
   "missing": [
-   "operating margin",
-   "deal wins in USD",
-   "headcount and attrition data",
-   "dividend per share",
-   "media vertical revenue share and growth"
+   "operating_margin_pct",
+   "deal_wins_usd_bn",
+   "headcount",
+   "net_headcount_change",
+   "attrition_pct",
+   "dividend_per_share_inr",
+   "guidance",
+   "verticals details",
+   "media_vertical revenue share and growth",
+   "megep_mentions",
+   "ai_signals"
   ],
   "unverified_dropped": [],
   "sources": [
@@ -889,12 +895,12 @@
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Persistent",
-  "analysed_at": "2026-12-29T21:28:59+00:00"
+  "analysed_at": "2026-12-29T22:57:53+00:00"
  },
  "Mphasis": {
   "results_found": false,
   "results_date": null,
-  "headline": "Mphasis has not released its Q2 FY27 financial results in the available sources",
+  "headline": "Mphasis has not disclosed Q2 FY27 results in the available sources",
   "metrics": {
    "revenue_inr_cr": null,
    "revenue_usd_m": null,
@@ -927,37 +933,48 @@
   "ai_signals": null,
   "management_view": null,
   "sentiment": "Neutral",
-  "sentiment_reason": "No actual results were reported, so no sentiment can be derived",
+  "sentiment_reason": "No results data provided",
   "missing": [
-   "revenue_inr_cr",
-   "revenue_usd_m",
-   "revenue_growth_yoy_pct",
-   "cc_growth_qoq_pct",
-   "cc_growth_yoy_pct",
-   "net_profit_inr_cr",
-   "net_profit_growth_yoy_pct",
-   "operating_margin_pct",
-   "deal_wins_usd_bn",
-   "headcount",
-   "net_headcount_change",
-   "attrition_pct",
-   "dividend_per_share_inr",
-   "guidance",
-   "media_vertical revenue share and growth"
+   "revenue",
+   "net profit",
+   "operating margin",
+   "media vertical share and growth",
+   "guidance"
   ],
   "unverified_dropped": [],
   "sources": [
    {
-    "title": "Mphasis vs E2E Networks Share: Q2 FY27 Compared",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE41U1VBVU91MW5KcnlqcDhTQ1BpMWpRTVNtbzdpTF9pNUgwTGJyQjVZMzd3emVoeERPbkRtdEN6dmxGVmpRNHZQUkgxOTFETXRzU1JkNUtZTDhWRlRFX2FWTlctODVJb2cxeDd2S0dtNUFqeTI1amNnXzNB?oc=5",
-    "source": "Univest",
-    "published": "2026-12-23T06:52:00+00:00",
+    "title": "Mphasis Q3 Results: Board meeting scheduled for January 21",
+    "link": "https://scanx.trade/stock-market-news/companies/mphasis-q3-results-board-meeting-scheduled-january-21/60091094",
+    "source": "scanx.trade",
+    "published": "2026-12-28T19:57:00+00:00",
+    "official": false
+   },
+   {
+    "title": "Blackstone sells neary 12% stake in Mphasis for Rs 5,545 crore; ICICI Pru among buyers",
+    "link": "https://economictimes.indiatimes.com/markets/stocks/news/blackstone-sells-neary-12-stake-in-mphasis-for-rs-5545-crore-icici-pru-among-buyers/articleshow/136632315.cms",
+    "source": "economictimes.indiatimes.com",
+    "published": "2026-12-10T09:13:00+00:00",
+    "official": false
+   },
+   {
+    "title": "Blackstone Seeks to Raise $450 Million From Mphasis Share Sale",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-09/blackstone-seeks-to-raise-450-million-from-mphasis-share-sale",
+    "source": "bloomberg.com",
+    "published": "2026-12-09T03:40:00+00:00",
+    "official": false
+   },
+   {
+    "title": "Mphasis employees pay the price for weak margins",
+    "link": "https://www.livemint.com/companies/news/mphasis-withholds-variable-pay-for-all-employees-margin-pressure-11796063462656.html",
+    "source": "livemint.com",
+    "published": "2026-11-30T23:36:00+00:00",
     "official": false
    }
   ],
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Mphasis",
-  "analysed_at": "2026-12-29T21:29:50+00:00"
+  "analysed_at": "2026-12-29T22:58:21+00:00"
  }
 }
