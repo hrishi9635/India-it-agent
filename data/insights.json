@@ -826,7 +826,7 @@
  "Persistent": {
   "results_found": false,
   "results_date": null,
-  "headline": null,
+  "headline": "Persistent Systems has not released its Q2 FY27 results in the provided sources",
   "metrics": {
    "revenue_inr_cr": null,
    "revenue_usd_m": null,
@@ -859,37 +859,35 @@
   "ai_signals": null,
   "management_view": null,
   "sentiment": "Neutral",
-  "sentiment_reason": "No actual Q2 FY27 results were found in the provided sources.",
+  "sentiment_reason": "No results data available to assess sentiment",
   "missing": [
    "revenue_inr_cr",
    "revenue_usd_m",
    "revenue_growth_yoy_pct",
    "cc_growth_qoq_pct",
+   "cc_growth_yoy_pct",
    "net_profit_inr_cr",
+   "net_profit_growth_yoy_pct",
    "operating_margin_pct",
    "deal_wins_usd_bn",
    "headcount",
+   "net_headcount_change",
+   "attrition_pct",
+   "dividend_per_share_inr",
+   "guidance",
    "media_vertical details"
   ],
   "unverified_dropped": [],
-  "sources": [
-   {
-    "title": "Persistent systems Q2 results",
-    "link": "https://economictimes.indiatimes.com/markets/persistent-system-q2-results",
-    "source": "economictimes.indiatimes.com",
-    "published": "2026-12-18T15:48:00+00:00",
-    "official": false
-   }
-  ],
+  "sources": [],
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Persistent",
-  "analysed_at": "2026-12-30T16:12:57+00:00"
+  "analysed_at": "2026-12-30T19:02:34+00:00"
  },
  "Mphasis": {
   "results_found": false,
   "results_date": null,
-  "headline": "Mphasis Q2 FY27 results have not been disclosed in the available sources",
+  "headline": "Mphasis Q2 FY27 results have not been disclosed in the provided sources",
   "metrics": {
    "revenue_inr_cr": null,
    "revenue_usd_m": null,
@@ -922,7 +920,7 @@
   "ai_signals": null,
   "management_view": null,
   "sentiment": "Neutral",
-  "sentiment_reason": "No actual results were reported, so no sentiment can be derived",
+  "sentiment_reason": "No results data available in the sources",
   "missing": [
    "revenue_inr_cr",
    "revenue_usd_m",
@@ -938,49 +936,15 @@
    "attrition_pct",
    "dividend_per_share_inr",
    "guidance",
-   "media_vertical revenue share and growth"
+   "highlights",
+   "risks",
+   "media_vertical details"
   ],
   "unverified_dropped": [],
-  "sources": [
-   {
-    "title": "Mphasis vs E2E Networks Share: Q2 FY27 Compared",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE41U1VBVU91MW5KcnlqcDhTQ1BpMWpRTVNtbzdpTF9pNUgwTGJyQjVZMzd3emVoeERPbkRtdEN6dmxGVmpRNHZQUkgxOTFETXRzU1JkNUtZTDhWRlRFX2FWTlctODVJb2cxeDd2S0dtNUFqeTI1amNnXzNB?oc=5",
-    "source": "Univest",
-    "published": "2026-12-23T06:52:00+00:00",
-    "official": false
-   },
-   {
-    "title": "TCS, Infosys, HCLTech, Wipro: IT Stocks Face A Tough Q3, ICICI Securities Prefers Mphasis, Coforge And Persistent",
-    "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOWmt6a2ZmaVdJTG1NWUFwZHRCOWRIUm0zamYyM1QydXRNaV8zTE8ya21qUjlPWFdEZllza2VxNTE3cGlmNC1xSEtveVJfaHFtdmNLWWZnc0lSaHlBZmJyNlZFamcxcjE2cDdYVHRIamlfQWlXWkRBazdSZ3pSbmZMN21jMEs2TllqZFRCUXRTeFFBaVhmOHQtdnJYUThlS0hhSGRWekpNeW9McFpqQk1ETXhnQ0NTWWxVMWFWNUhpZnlZRUlWaEJGcEpjOEpIcUVwRkxMWWZPN01VTWpVcUJyVkl3YTFQS3ZZanZNOFVQV3l2U3ZVaGZWX01BaFBESm80U1ozemgyZzQ2VHk5bXY4SVp6bUlQUjAxYWc4OXZKSdIBpwJBVV95cUxQQlp3WVhaQTFSa21KdTlYd0NXT0RyZnpZV3E4dzBGbnEycVloek9nNGREaTNOeXloZEhUV1BfWURFcjNtQkxlaVlsSGNJN2lJanc5eDBJQ2RKZXhwSEhxQjZvZjYtakpPLU1TWTc3eVhmQzk0T21tYTNZX0xyZnpXSkJCSjVnam5sNE9oeWw0aG52UGtKV3d1b05VajQ4empUN0kxYzBreUY1cU5qYkF3dHNzbjBTX2NiMFQwMVhDSlhfazhUYS1BRmIwVlFIM3VBc1c4c0x4bS00UHRzN3VZMXdDZS1NMzNkZVJpVVFOOTFWUE1GSXFtTnlRaUFTZUlVTXp2Y0ZCVVBNRkc3SnVlcjdDRC11Y2pZTS1PNDJ5RW1uQXVSc2JB?oc=5",
-    "source": "NDTV Profit",
-    "published": "2026-12-23T06:12:03+00:00",
-    "official": false
-   },
-   {
-    "title": "Mphasis: Is the changing deal-mix setting the stage for stronger growth?",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZ05mZndDQU1CTG4yX2lvel9jV211dXRoNFBJc3ltdmV0eVdQcHJhMkN2R01SSE9vVkthZk1Zb212TkZ2MjRuSG1EcEkwSjJ5WXE3a2FsNFgtelVKNHgwenYtQWJ1RFlSQ09CUFpVQWlDYy1TbXpfby1pXzVNN0NMM3oyUFI4X3RHTXFJcGtBTnFOTTZGTUV3eXJEcGV2cUl1bWRpMHJ5RTc3U0V6SWdCU2d5TVFJTE9SY2YwWVFKMXRmUm9tdGNYNVc3aVVwSEJZcEHSAdcBQVVfeXFMT2pvVEhtNWhyV3BhQm1XWUo3WXduNHJfN0hubjhHZk8wNElXN1gyeHY3QkcxUk5xc3M1bWJ1RUVKVS1ISFRxM29rdWRuN0pIaWRYdTNVSGItbmdEMnJ5RWdJTUdlZlQxX0EtQlVlN2JHNlVXUjlZMXdlcjIyR1o3b0NkNmMwa2s0TGJRLTg2V2poVy04RE5tTVpvQlJ6LW1oZlVVYVdGVmZwWUNQY2hleFZldUVEemhFOGNKS2tZUWYyVUxzdXNBSVZKcGtZbU82dTVpYmZ6QTQ?oc=5",
-    "source": "Moneycontrol.com",
-    "published": "2026-12-23T05:31:50+00:00",
-    "official": false
-   },
-   {
-    "title": "Tech Mahindra vs Mphasis Share: Returns, P/E, ROE and Q2 FY27 Profit",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80djhkTzZUMDJrMzB2Y2ludnhIUDBrN2JlcmZQTjVVMWI0Y1h4TXM4M1NrZzV2dXIzUzZaSVZvSDQwd29ZS2ZOMlhlSXBZR25yWjJBZ3ZjdndTZTBHd292Yk1uWFVoeDJkR2JqUkNCbUxVMklX?oc=5",
-    "source": "Univest",
-    "published": "2026-12-16T08:00:00+00:00",
-    "official": false
-   },
-   {
-    "title": "Mphasis vs Persistent Systems Share: P/E, ROE and Q2 FY27",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04Q1M3cVl5S0tPVlhnZkFTNTRXN25OQ0s2Zzcwd2FvS0hoQWd2N25nbzhjT09YaXU3QURsNHNYM3Jqb2M2eVMtM3BRZGhYQlVWdzdHYXlZWTVweE5QaFhGX05PcUN6LXdYMzc4ag?oc=5",
-    "source": "Univest",
-    "published": "2026-12-10T08:00:00+00:00",
-    "official": false
-   }
-  ],
+  "sources": [],
   "official": false,
   "quarter": "Q2 FY27",
   "company": "Mphasis",
-  "analysed_at": "2026-12-30T16:13:45+00:00"
+  "analysed_at": "2026-12-30T19:03:25+00:00"
  }
 }
